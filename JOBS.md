@@ -1,6 +1,6 @@
 # Job radar
 
-Last checked 2026-12-19 19:00 UTC. **675** open postings match, **675** first seen in the last 7 days.
+Last checked 2026-12-19 21:27 UTC. **677** open postings match, **677** first seen in the last 7 days.
 
 ## New in the last 7 days
 
@@ -96,6 +96,7 @@ Last checked 2026-12-19 19:00 UTC. **675** open postings match, **675** first se
 | Squarepoint Capital | [Software Developer Intern](https://go.vansh.nyc/1Tw?s=y) | Montreal, Canada | 2026-12-19 |
 | Sony | [Research Engineer Intern, Ethical Creative and Protective AI Lab](https://go.vansh.nyc/cP?s=y) | Remote in USA | 2026-12-19 |
 | Snap | [Software Engineer Intern - Summer 2027](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI?utm_source=Simplify&ref=Simplify) | LA, NYC, Bellevue, WA, Sunnyvale, CA | 2026-12-19 |
+| Skyworks | [Data Engineering Co-op](https://go.vansh.nyc/260?s=y) | Remote, United States | 2026-12-19 |
 | Simons Foundation | [Software Engineer Intern](https://simonsfoundation.wd1.myworkdayjobs.com/en-US/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-19 |
 | Simons Foundation | [HPC Benchmarking Intern](https://go.vansh.nyc/1O5?s=y) | New York, NY | 2026-12-19 |
 | Silna Health | [Applied AI Engineer Intern](https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f/application?embed=true&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-19 |
@@ -116,6 +117,7 @@ Last checked 2026-12-19 19:00 UTC. **675** open postings match, **675** first se
 | Scotiabank | [Data Analytics Co-op, Wealth Management](https://go.vansh.nyc/1ZC?s=y) | Toronto, Canada | 2026-12-19 |
 | Scotiabank | [Canadian Banking – Technology & Analysis Co-op Intern](https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Technology-&-Analysis-InternshipCo-op-Summer-2027-ON/608957617/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
 | Schonfeld | [Cybersecurity Operations Intern](https://go.vansh.nyc/1Aj?s=y) | New York, NY | 2026-12-19 |
+| Schonfeld | [Business Analytics Intern](https://go.vansh.nyc/261?s=y) | New York, NY | 2026-12-19 |
 | Schonfeld | [2027 Cybersecurity Operations Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8171696) | New York, New York, United States | 2026-12-19 |
 | Schonfeld | [2027 Compensation Accounting Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8171705) | New York, New York, United States | 2026-12-19 |
 | Schonfeld | [2027 Business Analytics Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8171703) | New York, New York, United States | 2026-12-19 |
@@ -296,7 +298,6 @@ Last checked 2026-12-19 19:00 UTC. **675** open postings match, **675** first se
 | OpenSesame | [Product Intern](https://boards.greenhouse.io/opensesame/jobs/8418204?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-19 |
 | OpenSesame | [AI Product Builder Intern](https://go.vansh.nyc/fx?s=y) | Remote, United States | 2026-12-19 |
 | OpenSesame | [AI Intern](https://boards.greenhouse.io/opensesame/jobs/8435502?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-19 |
-| OneEthos | [Research and Development Intern](https://job-boards.greenhouse.io/oneethos/jobs/4459193009?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-19 |
 | OneEthos | [Product Management Intern](https://job-boards.greenhouse.io/oneethos/jobs/4459298009?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-19 |
 | Old Mission | [Software Engineer Intern](https://go.vansh.nyc/4C?s=y) | Chicago, IL | 2026-12-19 |
 | Oil-Dri Corporation of America | [Application Delivery Intern](https://jobs.dayforcehcm.com/en-US/odc/jobboards/jobs/12878?utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-12-19 |
@@ -419,6 +420,7 @@ Last checked 2026-12-19 19:00 UTC. **675** open postings match, **675** first se
 | ICONIQ Capital | [Data & Analytics Intern](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8391973?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-19 |
 | ICONIQ Capital | [AI Engineer Intern](https://go.vansh.nyc/1KM?s=y) | New York, NY | 2026-12-19 |
 | Hyphenate | [Software Engineering Intern](https://go.vansh.nyc/17t?s=y) | New York, NY | 2026-12-19 |
+| Hudson River Trading | [Software Engineer Intern, C++ or Python](https://go.vansh.nyc/25Z?s=y) | Austin, TX, Chicago, IL, New York, NY | 2026-12-19 |
 | Hudson River Trading | [Software Engineer Intern](https://go.vansh.nyc/3F?s=y) | Austin, TX, Chicago, IL, New York, NY | 2026-12-19 |
 | Hudson River Trading | [Intern](https://go.vansh.nyc/3G?s=y) | New York, NY | 2026-12-19 |
 | Hudson River Trading | [FPGA Verification and Developer Intern](https://go.vansh.nyc/QI?s=y) | New York, NY | 2026-12-19 |

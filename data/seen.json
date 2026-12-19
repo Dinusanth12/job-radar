@@ -1600,11 +1600,12 @@
   "url": "https://job-boards.greenhouse.io/oneethos/jobs/4459298009?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:oneethos-research-and-development-intern-remote-in-usa": {
+  "closed": "2026-12-19",
   "company": "OneEthos",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:oneethos-research-and-development-intern-remote-in-usa",
   "location": "Remote in USA",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Research and Development Intern",
   "url": "https://job-boards.greenhouse.io/oneethos/jobs/4459193009?utm_source=Simplify&ref=Simplify"
@@ -4479,6 +4480,16 @@
   "title": "Software Engineer Intern",
   "url": "https://go.vansh.nyc/3F?s=y"
  },
+ "list:vanshb03/Summer2027-Internships:hudson-river-trading-software-engineer-intern-c-or-python-austin-tx-chicago-il-new-york-ny": {
+  "company": "Hudson River Trading",
+  "first_seen": "2026-12-19",
+  "id": "list:vanshb03/Summer2027-Internships:hudson-river-trading-software-engineer-intern-c-or-python-austin-tx-chicago-il-new-york-ny",
+  "location": "Austin, TX, Chicago, IL, New York, NY",
+  "open": true,
+  "posted": "",
+  "title": "Software Engineer Intern, C++ or Python",
+  "url": "https://go.vansh.nyc/25Z?s=y"
+ },
  "list:vanshb03/Summer2027-Internships:hyphenate-software-engineering-intern-new-york-ny": {
   "company": "Hyphenate",
   "first_seen": "2026-12-19",
@@ -6089,6 +6100,16 @@
   "title": "Machine Learning Research Intern",
   "url": "https://go.vansh.nyc/br?s=y"
  },
+ "list:vanshb03/Summer2027-Internships:schonfeld-business-analytics-intern-new-york-ny": {
+  "company": "Schonfeld",
+  "first_seen": "2026-12-19",
+  "id": "list:vanshb03/Summer2027-Internships:schonfeld-business-analytics-intern-new-york-ny",
+  "location": "New York, NY",
+  "open": true,
+  "posted": "",
+  "title": "Business Analytics Intern",
+  "url": "https://go.vansh.nyc/261?s=y"
+ },
  "list:vanshb03/Summer2027-Internships:schonfeld-cybersecurity-operations-intern-new-york-ny": {
   "company": "Schonfeld",
   "first_seen": "2026-12-19",
@@ -6218,6 +6239,16 @@
   "posted": "",
   "title": "ASIC Digital Verification Engineer Intern",
   "url": "https://go.vansh.nyc/1nc?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:skyworks-data-engineering-co-op-remote-united-states": {
+  "company": "Skyworks",
+  "first_seen": "2026-12-19",
+  "id": "list:vanshb03/Summer2027-Internships:skyworks-data-engineering-co-op-remote-united-states",
+  "location": "Remote, United States",
+  "open": true,
+  "posted": "",
+  "title": "Data Engineering Co-op",
+  "url": "https://go.vansh.nyc/260?s=y"
  },
  "list:vanshb03/Summer2027-Internships:sony-research-engineer-intern-ethical-creative-and-protective-ai-lab-remote-in-usa": {
   "company": "Sony",

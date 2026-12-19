@@ -2,7 +2,8 @@
 """job-radar: watch company job boards and list the new postings that match you.
 
 Reads the public job-board APIs that Greenhouse, Lever and Ashby publish for their customers' career
-pages, keeps the postings whose title, location and exclusions match radar.toml, and writes:
+pages, plus the newest version of community job lists on GitHub (the big internship tables), keeps the
+postings whose title, location and exclusions match the config, and writes:
 
   JOBS.md         every open match, newest first, with the ones first seen this week on top
   feed.xml        an RSS feed of new matches, for any feed reader
@@ -15,6 +16,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import html
 import json
 import os
 import re
@@ -83,6 +85,92 @@ def read_ashby(board: str, data=None) -> list[dict]:
 READERS = {"greenhouse": read_greenhouse, "lever": read_lever, "ashby": read_ashby}
 
 
+# ---------------------------------------------------------------- community lists
+# A list is a GitHub repo whose README holds a table of postings (Company | Role | Location | Link).
+# It is read fresh on every run, so job-radar always works from the list's newest version: a fork
+# that never goes stale, with this repo's own search, history and alerts layered on top.
+
+def fetch_text(url: str, timeout: int = 30) -> str:
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read().decode("utf-8", "replace")
+
+
+def _text(cell: str) -> str:
+    cell = re.sub(r"</?br\s*/?>", ", ", cell, flags=re.I)
+    cell = re.sub(r"<summary>.*?</summary>", "", cell, flags=re.I | re.S)
+    cell = re.sub(r"<[^>]+>", " ", cell)
+    cell = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", cell)
+    cell = html.unescape(cell.replace("**", "").replace("__", ""))
+    return re.sub(r"\s+", " ", cell).strip(" ,")
+
+
+def _href(cell: str) -> str:
+    m = re.search(r'href="(https?://[^"]+)"', cell) or re.search(r"\]\((https?://[^)\s]+)\)", cell)
+    return html.unescape(m.group(1)) if m else ""
+
+
+def _tables(text: str):
+    """Yield (header cells, body rows) for every HTML and markdown table in the text."""
+    for t in re.findall(r"<table.*?</table>", text, re.I | re.S):
+        rows = [re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", r, re.I | re.S) for r in re.findall(r"<tr[^>]*>(.*?)</tr>", t, re.I | re.S)]
+        rows = [r for r in rows if r]
+        if rows:
+            yield rows[0], rows[1:]
+    block = []
+    for line in text.splitlines() + [""]:
+        if line.lstrip().startswith("|"):
+            block.append(line.strip())
+            continue
+        if len(block) >= 2:
+            cells = [[c.strip() for c in row.strip("|").split("|")] for row in block]
+            body = [c for c in cells[1:] if not all(re.fullmatch(r":?-{2,}:?", x) for x in c if x)]
+            yield cells[0], body
+        block = []
+
+
+COLUMNS = {"company": ("company",), "title": ("role", "position", "title"), "location": ("location",),
+           "url": ("application", "link", "apply")}
+
+
+def _columns(header: list[str]) -> dict | None:
+    cols = {}
+    for i, h in enumerate(header):
+        h = _text(h).lower()
+        for key, names in COLUMNS.items():
+            if key not in cols and any(n in h for n in names):
+                cols[key] = i
+                break
+    return cols if {"company", "title"} <= cols.keys() else None
+
+
+def read_list(repo: str, branch: str = "HEAD", path: str = "README.md", text: str | None = None) -> list[dict]:
+    text = text if text is not None else fetch_text(f"https://raw.githubusercontent.com/{repo}/{branch}/{path}")
+    out, last = [], ""
+    for header, rows in _tables(text):
+        cols = _columns(header)
+        if not cols:
+            continue
+        for cells in rows:
+            if len(cells) <= max(cols.values()):
+                continue
+            raw = " ".join(cells)
+            company = _text(cells[cols["company"]])
+            if not company or company.startswith("\u21b3"):      # the arrow means "same company as the row above"
+                company = last
+            else:
+                company = re.sub(r"^[^\w(]+", "", company).strip()
+                last = company
+            title = _text(cells[cols["title"]])
+            if "\U0001f512" in raw or not title or not company:   # a lock marks a closed posting
+                continue
+            loc = _text(cells[cols["location"]]) if "location" in cols else ""
+            url = _href(cells[cols["url"]]) if "url" in cols else _href(raw)
+            key = re.sub(r"[^a-z0-9]+", "-", f"{company} {title} {loc}".lower()).strip("-")
+            out.append({"id": f"list:{repo}:{key}", "title": title, "location": loc, "url": url, "posted": "", "company": company})
+    return out
+
+
 # ---------------------------------------------------------------- config and matching
 
 @dataclass
@@ -90,6 +178,7 @@ class Search:
     keywords: list[str] = field(default_factory=list)
     exclude: list[str] = field(default_factory=list)
     locations: list[str] = field(default_factory=list)
+    skip_marks: list[str] = field(default_factory=list)   # symbols lists put in titles, e.g. "requires U.S. citizenship"
 
     def __post_init__(self):
         # Whole words, with an optional plural: "intern" matches "Intern" and "Interns", not "Internal".
@@ -100,6 +189,8 @@ class Search:
 
     def matches(self, job: dict) -> bool:
         title, loc = job["title"].lower(), job["location"].lower()
+        if any(m in job["title"] for m in self.skip_marks):
+            return False
         if self._kw and not any(p.search(title) for p in self._kw):
             return False
         if any(p.search(title) for p in self._ex):
@@ -113,12 +204,28 @@ def load_config(path: Path) -> tuple[Search, list[dict], dict]:
     cfg = tomllib.loads(path.read_text(encoding="utf-8"))
     s = cfg.get("search", {})
     search = Search([k for k in s.get("keywords", [])], [x for x in s.get("exclude", [])],
-                    [l for l in s.get("locations", [])])
+                    [l for l in s.get("locations", [])], [m for m in s.get("skip_marks", [])])
     companies = cfg.get("company", [])
     for c in companies:
         if c.get("ats") not in READERS:
             raise SystemExit(f"{c.get('name')}: ats must be one of {', '.join(READERS)}, got {c.get('ats')!r}")
-    return search, companies, cfg.get("output", {})
+    lists = cfg.get("list", [])
+    for li in lists:
+        if not re.fullmatch(r"[\w.-]+/[\w.-]+", li.get("repo", "")):
+            raise SystemExit(f"{li.get('name')}: repo must look like owner/name, got {li.get('repo')!r}")
+        li["ats"] = "list"
+        li.setdefault("name", li["repo"])
+    return search, companies + lists, cfg.get("output", {})
+
+
+def source_prefix(c: dict) -> str:
+    return f"list:{c['repo']}:" if c["ats"] == "list" else f"{c['ats']}:{c['board']}:"
+
+
+def read_source(c: dict) -> list[dict]:
+    if c["ats"] == "list":
+        return read_list(c["repo"], c.get("branch", "HEAD"), c.get("path", "README.md"))
+    return READERS[c["ats"]](c["board"])
 
 
 # ---------------------------------------------------------------- the scan
@@ -127,29 +234,38 @@ def scan(search: Search, companies: list[dict], seen: dict, today: str, fetch=No
     """Pure apart from `fetch`. Returns new, open and failed lists and updates `seen` in place."""
     first_run = not seen
     open_now, new, failed = [], [], []
+    taken = set()   # (company, title) already listed this run: a board's own link beats a list's copy
     for c in companies:
         try:
-            jobs = fetch(c) if fetch else READERS[c["ats"]](c["board"])
+            jobs = fetch(c) if fetch else read_source(c)
         except (urllib.error.URLError, TimeoutError, ValueError, KeyError) as e:
             failed.append({"company": c["name"], "error": str(e)[:120]})
             continue
-        live = set()
+        prefix = source_prefix(c)
+        # A source with nothing recorded yet (first run, or a company or list just added to the config)
+        # records a silent baseline, so adding a 2,000-row list never fires 2,000 alerts.
+        baseline = not any(k.startswith(prefix) for k in seen)
+        live, mine = set(), set()
         for j in jobs:
-            if not search.matches(j):
+            if j["id"] in live or not search.matches(j):
                 continue
-            j = {**j, "company": c["name"]}
+            j = {**j, "company": j.get("company") or c["name"]}
+            dup = (j["company"].lower(), j["title"].lower())
+            if dup in taken and j["id"] not in seen:   # an earlier source already lists this role
+                continue
+            mine.add(dup)
             live.add(j["id"])
             rec = seen.get(j["id"])
             if rec is None:
                 rec = seen[j["id"]] = {**j, "first_seen": today, "open": True}
-                if not first_run:
+                if not baseline:
                     new.append(rec)
             else:
                 rec.update({k: j[k] for k in ("title", "location", "url")}, open=True)
                 rec.pop("closed", None)
             open_now.append(rec)
+        taken |= mine
         # A posting that left a board we read successfully has closed.
-        prefix = f"{c['ats']}:{c['board']}:"
         for jid, rec in seen.items():
             if jid.startswith(prefix) and rec.get("open") and jid not in live:
                 rec["open"], rec["closed"] = False, today
@@ -220,19 +336,23 @@ def notify(new: list[dict], topic: str, server: str, link: str) -> None:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--config", default=str(ROOT / "radar.toml"))
+    # radar.local.toml wins when present: a copy that syncs code from upstream keeps its own search there,
+    # in a file upstream never touches, so updates never conflict with it.
+    local = ROOT / "radar.local.toml"
+    ap.add_argument("--config", default=str(local if local.exists() else ROOT / "radar.toml"))
     ap.add_argument("--dry-run", action="store_true", help="print the matches, write nothing, send nothing")
     ap.add_argument("--no-notify", action="store_true")
     args = ap.parse_args(argv)
 
     search, companies, out_cfg = load_config(Path(args.config))
-    seen_path = ROOT / "data" / "seen.json"
+    out_dir = (ROOT / out_cfg.get("dir", ".")).resolve()
+    seen_path = out_dir / "data" / "seen.json"
     seen = json.loads(seen_path.read_text(encoding="utf-8")) if seen_path.exists() else {}
     now = dt.datetime.now(dt.timezone.utc)
     today = now.date().isoformat()
     res = scan(search, companies, seen, today)
 
-    print(f"{len(companies)} boards, {len(res['open'])} open matches, {len(res['new'])} new, {len(res['failed'])} failed")
+    print(f"{len(companies)} sources, {len(res['open'])} open matches, {len(res['new'])} new, {len(res['failed'])} failed")
     for r in res["new"]:
         print(f"  NEW  {r['company']}: {r['title']} [{r['location']}] {r['url']}")
     for f in res["failed"]:
@@ -243,10 +363,10 @@ def main(argv=None) -> int:
         return 0
 
     link = out_cfg.get("link", "https://github.com/Dinusanth12/job-radar/blob/main/JOBS.md")
-    seen_path.parent.mkdir(exist_ok=True)
+    seen_path.parent.mkdir(parents=True, exist_ok=True)
     seen_path.write_text(json.dumps(seen, indent=1, sort_keys=True), encoding="utf-8")
-    (ROOT / "JOBS.md").write_text(render_markdown(res, now.strftime("%Y-%m-%d %H:%M UTC"), today), encoding="utf-8")
-    (ROOT / "feed.xml").write_text(render_rss(seen, now.strftime("%a, %d %b %Y %H:%M:%S +0000"), link), encoding="utf-8")
+    (out_dir / "JOBS.md").write_text(render_markdown(res, now.strftime("%Y-%m-%d %H:%M UTC"), today), encoding="utf-8")
+    (out_dir / "feed.xml").write_text(render_rss(seen, now.strftime("%a, %d %b %Y %H:%M:%S +0000"), link), encoding="utf-8")
 
     topic = os.environ.get("NTFY_TOPIC", "").strip()
     if res["new"] and topic and not args.no_notify:

@@ -6,10 +6,25 @@ keywords = ["intern", "internship", "co-op", "coop", "new grad", "summer 2027"]
 exclude = ["senior", "staff", "principal", "manager", "director", "lead", "phd", "head"]
 # The location must contain one of these. Leave the list empty to accept any location.
 locations = ["toronto", "new york", "nyc", "chicago", "remote", "canada"]
+# Community lists tag some titles with symbols. Skip a posting whose title carries any of these:
+# U+1F1FA U+1F1F8 is the US flag (requires U.S. citizenship), U+1F393 is the cap (advanced degree required).
+skip_marks = ["\U0001F1FA\U0001F1F8", "\U0001F393"]
 
 [output]
 # Where the phone push and the RSS feed link to.
 link = "https://github.com/Dinusanth12/job-radar/blob/main/JOBS.md"
+# Folder for JOBS.md, feed.xml and data/seen.json. A second search in the same repo uses its own folder.
+dir = "."
+
+# Community lists. Each run reads the newest version of the list's README table, so this works like a
+# fork that never goes stale: their updates arrive every run, and your search, history and alerts stay yours.
+[[list]]
+name = "Summer 2027 internships (Simplify)"
+repo = "SimplifyJobs/Summer2027-Internships"
+
+[[list]]
+name = "Summer 2027 internships (vanshb03)"
+repo = "vanshb03/Summer2027-Internships"
 
 # One block per company. ats is greenhouse, lever or ashby; board is the name in the company's
 # careers URL, e.g. boards.greenhouse.io/<board>, jobs.lever.co/<board>, jobs.ashbyhq.com/<board>.

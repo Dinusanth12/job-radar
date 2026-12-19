@@ -1,0 +1,41 @@
+name: sync
+
+# Keeps a copy of job-radar up to date with the original while keeping the copy's own search.
+# Does nothing until you set a repository variable UPSTREAM_REPO (for example Dinusanth12/job-radar).
+# Your search lives in radar.local.toml and your results in your output folder; the original has
+# neither, so updates never touch them. Workflow files are left alone (Dependabot updates those).
+
+on:
+  schedule:
+    - cron: "41 6 * * 1"   # Mondays
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    if: vars.UPSTREAM_REPO != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Take the newest code from the original
+        run: |
+          git fetch --depth 1 "https://github.com/${{ vars.UPSTREAM_REPO }}.git" main
+          git checkout FETCH_HEAD -- . ':!.github' ':!JOBS.md' ':!feed.xml' ':!data' ':!radar.local.toml'
+      - name: Test it before keeping it
+        run: |
+          pipx run pytest -q
+          python radar.py --dry-run --no-notify > /dev/null
+      - name: Save
+        run: |
+          git config user.name "job-radar"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- . ':!.github'
+          if git diff --cached --quiet; then echo "Already up to date"; exit 0; fi
+          git commit -m "sync: newest job-radar from ${{ vars.UPSTREAM_REPO }}"
+          git push

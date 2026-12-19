@@ -92,6 +92,77 @@ def test_outputs_render_and_escape():
 
 
 def test_bundled_config_loads():
-    search, companies, out = radar.load_config(Path(radar.ROOT / "radar.toml"))
-    assert companies and all(c["ats"] in radar.READERS for c in companies)
+    search, sources, out = radar.load_config(Path(radar.ROOT / "radar.toml"))
+    boards = [c for c in sources if c["ats"] != "list"]
+    lists = [c for c in sources if c["ats"] == "list"]
+    assert boards and all(c["ats"] in radar.READERS for c in boards)
+    assert lists and all(radar.source_prefix(c).startswith("list:") for c in lists)
     assert out["link"].startswith("https://")
+
+
+MD_LIST = """Intro text
+
+| Company | Role | Location | Application/Link | Date Posted |
+| ------- | ---- | -------- | ---------------- | ----------- |
+| Acme | Software Engineering Intern | Toronto, ON, Canada | <a href="https://go.example/1?s=y"><img alt="Apply"></a> | Dec 18 |
+| \u21b3 | Data Intern | New York, NY | <a href="https://go.example/2"><img alt="Apply"></a> | Dec 18 |
+| **Beta Co** | Senior Engineer | Remote | <a href="https://go.example/3">x</a> | Dec 17 |
+| Gamma | Quant Intern | Chicago, IL | \U0001f512 | Dec 10 |
+"""
+
+HTML_LIST = """<table>
+<thead><tr><th>Company</th><th>Role</th><th>Location</th><th>Application</th><th>Age</th></tr></thead>
+<tbody>
+<tr>
+<td>\U0001f525 <strong><a href="https://simplify.jobs/c/Delta">Delta</a></strong></td>
+<td>Trading Intern</td>
+<td><details><summary><strong>2 locations</strong></summary>Chicago, IL</br>New York, NY</details></td>
+<td><div align="center"><a href="https://delta.example/apply"><img alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr><td>\u21b3</td><td>Developer Co-op</td><td>Toronto, ON</td><td><a href="https://delta.example/coop">Apply</a></td><td>1d</td></tr>
+</tbody></table>"""
+
+
+def test_list_reader_reads_markdown_and_html_tables():
+    md = radar.read_list("someone/list", text=MD_LIST)
+    assert [(j["company"], j["title"]) for j in md] == [("Acme", "Software Engineering Intern"), ("Acme", "Data Intern"), ("Beta Co", "Senior Engineer")]
+    assert md[0]["url"] == "https://go.example/1?s=y" and md[0]["location"] == "Toronto, ON, Canada"
+    assert md[0]["id"] == "list:someone/list:acme-software-engineering-intern-toronto-on-canada"
+    ht = radar.read_list("other/list", text=HTML_LIST)
+    assert [(j["company"], j["title"]) for j in ht] == [("Delta", "Trading Intern"), ("Delta", "Developer Co-op")]
+    assert ht[0]["location"] == "Chicago, IL, New York, NY" and ht[0]["url"] == "https://delta.example/apply"
+    assert SEARCH.matches(ht[0]) and not SEARCH.matches(md[2])   # senior is excluded
+
+
+def lister(texts):
+    def fetch(c):
+        return radar.read_list(c["repo"], text=texts[c["repo"]]) if c["ats"] == "list" else radar.read_greenhouse(c["board"], texts[c["board"]])
+    return fetch
+
+
+def test_adding_a_list_records_a_silent_baseline_then_alerts_on_new_rows():
+    board = [{"name": "Acme", "ats": "greenhouse", "board": "acme"}]
+    seen = {}
+    radar.scan(SEARCH, board, seen, "2026-12-17", lister({"acme": GH}))
+    lst = board + [{"name": "list", "ats": "list", "repo": "someone/list"}]
+    res = radar.scan(SEARCH, lst, seen, "2026-12-18", lister({"acme": GH, "someone/list": MD_LIST}))
+    assert res["new"] == [] and any(k.startswith("list:someone/list:") for k in seen)
+    res = radar.scan(SEARCH, lst, seen, "2026-12-19", lister({"acme": GH, "someone/list": MD_LIST.replace("| Gamma", "| Epsilon | Co-op Developer | Remote | <a href=\"https://e/1\">a</a> | Dec 19 |\n| Gamma")}))
+    assert [r["company"] for r in res["new"]] == ["Epsilon"]
+
+
+def test_a_list_copy_of_a_board_posting_is_not_listed_twice():
+    copy = MD_LIST.replace("| Acme | Software Engineering Intern | Toronto, ON, Canada |", "| Acme | Software Engineer Intern | Toronto, ON, Canada |")
+    srcs = [{"name": "Acme", "ats": "greenhouse", "board": "acme"}, {"name": "list", "ats": "list", "repo": "someone/list"}]
+    res = radar.scan(SEARCH, srcs, {}, "2026-12-19", lister({"acme": GH, "someone/list": copy}))
+    titles = [(r["company"], r["title"], r["id"].split(":")[0]) for r in res["open"]]
+    assert titles.count(("Acme", "Software Engineer Intern", "greenhouse")) == 1
+    assert not any(t[2] == "list" and t[1] == "Software Engineer Intern" for t in titles)
+    assert ("Acme", "Data Intern", "list") in titles   # a role the board does not have still comes through
+
+
+def test_skip_marks_drop_flagged_titles():
+    s = radar.Search(["intern"], [], [], ["\U0001F1FA\U0001F1F8"])
+    assert not s.matches({"title": "Software Intern \U0001F1FA\U0001F1F8", "location": "New York"})
+    assert s.matches({"title": "Software Intern \U0001F6C2", "location": "New York"})

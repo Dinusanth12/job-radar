@@ -1,0 +1,79 @@
+# What to look for. Matching is case-insensitive.
+[search]
+# The title must contain one of these as a whole word ("intern" also matches "Interns", not "Internal").
+keywords = ["intern", "internship", "co-op", "coop", "new grad", "summer 2027"]
+# Skip titles with any of these.
+exclude = ["senior", "staff", "principal", "manager", "director", "lead", "phd", "head"]
+# The location must contain one of these. Leave the list empty to accept any location.
+locations = ["toronto", "new york", "nyc", "chicago", "remote", "canada"]
+
+[output]
+# Where the phone push and the RSS feed link to.
+link = "https://github.com/Dinusanth12/job-radar/blob/main/JOBS.md"
+
+# One block per company. ats is greenhouse, lever or ashby; board is the name in the company's
+# careers URL, e.g. boards.greenhouse.io/<board>, jobs.lever.co/<board>, jobs.ashbyhq.com/<board>.
+[[company]]
+name = "Jump Trading"
+ats = "greenhouse"
+board = "jumptrading"
+
+[[company]]
+name = "AQR"
+ats = "greenhouse"
+board = "aqr"
+
+[[company]]
+name = "Squarepoint"
+ats = "greenhouse"
+board = "squarepointcapital"
+
+[[company]]
+name = "Schonfeld"
+ats = "greenhouse"
+board = "schonfeld"
+
+[[company]]
+name = "Vatic Labs"
+ats = "greenhouse"
+board = "vaticlabs"
+
+[[company]]
+name = "Geneva Trading"
+ats = "greenhouse"
+board = "genevatrading"
+
+[[company]]
+name = "Headlands Technologies"
+ats = "greenhouse"
+board = "headlandstechnologiesllc"
+
+[[company]]
+name = "Ramp"
+ats = "ashby"
+board = "ramp"
+
+[[company]]
+name = "Plaid"
+ats = "ashby"
+board = "plaid"
+
+[[company]]
+name = "Wealthsimple"
+ats = "ashby"
+board = "wealthsimple"
+
+[[company]]
+name = "Voleon"
+ats = "ashby"
+board = "voleon"
+
+[[company]]
+name = "Belvedere Trading"
+ats = "lever"
+board = "belvederetrading"
+
+[[company]]
+name = "Valkyrie Trading"
+ats = "lever"
+board = "valkyrietrading"

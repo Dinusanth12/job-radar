@@ -1,0 +1,182 @@
+{
+ "ashby:ramp:59d37975-3e84-4d55-adb7-11dccf97ad88": {
+  "company": "Ramp",
+  "first_seen": "2026-12-19",
+  "id": "ashby:ramp:59d37975-3e84-4d55-adb7-11dccf97ad88",
+  "location": "New York, NY (HQ) / San Francisco, CA / Remote (US) / Miami, FL / Remote",
+  "open": true,
+  "posted": "2026-12-16",
+  "title": "Sales Development Representative | New Grad",
+  "url": "https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88"
+ },
+ "ashby:ramp:a13ae586-f4cb-4385-8822-c42b9b54ed74": {
+  "company": "Ramp",
+  "first_seen": "2026-12-19",
+  "id": "ashby:ramp:a13ae586-f4cb-4385-8822-c42b9b54ed74",
+  "location": "New York, NY (HQ) / Remote",
+  "open": true,
+  "posted": "2026-09-24",
+  "title": "Software Engineering Intern, Frontend",
+  "url": "https://jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74"
+ },
+ "ashby:ramp:acf6b28d-767f-483f-8ff2-114620cd7e04": {
+  "company": "Ramp",
+  "first_seen": "2026-12-19",
+  "id": "ashby:ramp:acf6b28d-767f-483f-8ff2-114620cd7e04",
+  "location": "New York, NY (HQ)",
+  "open": true,
+  "posted": "2026-04-09",
+  "title": "Software Engineering Intern, Backend",
+  "url": "https://jobs.ashbyhq.com/ramp/acf6b28d-767f-483f-8ff2-114620cd7e04"
+ },
+ "ashby:ramp:b39ceb08-a0a7-4f8b-a760-2fb88e209956": {
+  "company": "Ramp",
+  "first_seen": "2026-12-19",
+  "id": "ashby:ramp:b39ceb08-a0a7-4f8b-a760-2fb88e209956",
+  "location": "New York, NY (HQ) / Remote",
+  "open": true,
+  "posted": "2026-09-15",
+  "title": "Applied Scientist Intern",
+  "url": "https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956"
+ },
+ "ashby:ramp:b87e898f-8d8b-447d-b3d5-9073ccf7d109": {
+  "company": "Ramp",
+  "first_seen": "2026-12-19",
+  "id": "ashby:ramp:b87e898f-8d8b-447d-b3d5-9073ccf7d109",
+  "location": "New York, NY (HQ) / Remote",
+  "open": true,
+  "posted": "2026-11-13",
+  "title": "Risk Strategy Intern",
+  "url": "https://jobs.ashbyhq.com/ramp/b87e898f-8d8b-447d-b3d5-9073ccf7d109"
+ },
+ "ashby:ramp:fc971889-db1d-4a20-a25e-f282f9296936": {
+  "company": "Ramp",
+  "first_seen": "2026-12-19",
+  "id": "ashby:ramp:fc971889-db1d-4a20-a25e-f282f9296936",
+  "location": "New York, NY (HQ) / San Francisco, CA / Remote (US) / Remote",
+  "open": true,
+  "posted": "2026-11-06",
+  "title": "Customer Experience Associate | New Grad",
+  "url": "https://jobs.ashbyhq.com/ramp/fc971889-db1d-4a20-a25e-f282f9296936"
+ },
+ "ashby:ramp:fcf118cc-521a-4a62-9d13-945e5b6e3cb8": {
+  "company": "Ramp",
+  "first_seen": "2026-12-19",
+  "id": "ashby:ramp:fcf118cc-521a-4a62-9d13-945e5b6e3cb8",
+  "location": "New York, NY (HQ)",
+  "open": true,
+  "posted": "2026-09-24",
+  "title": "Software Engineering Intern, Android",
+  "url": "https://jobs.ashbyhq.com/ramp/fcf118cc-521a-4a62-9d13-945e5b6e3cb8"
+ },
+ "ashby:voleon:e182a100-56cb-4949-9f33-3c26786b41d9": {
+  "company": "Voleon",
+  "first_seen": "2026-12-19",
+  "id": "ashby:voleon:e182a100-56cb-4949-9f33-3c26786b41d9",
+  "location": "Berkeley, CA / New York City, NY / Remote",
+  "open": true,
+  "posted": "2026-08-07",
+  "title": "Research Intern",
+  "url": "https://jobs.ashbyhq.com/voleon/e182a100-56cb-4949-9f33-3c26786b41d9"
+ },
+ "ashby:voleon:ef2b0892-1772-4240-a535-4043d66d848e": {
+  "company": "Voleon",
+  "first_seen": "2026-12-19",
+  "id": "ashby:voleon:ef2b0892-1772-4240-a535-4043d66d848e",
+  "location": "London / Remote",
+  "open": true,
+  "posted": "2026-09-16",
+  "title": "Research Intern (London)",
+  "url": "https://jobs.ashbyhq.com/voleon/ef2b0892-1772-4240-a535-4043d66d848e"
+ },
+ "greenhouse:genevatrading:5242196007": {
+  "company": "Geneva Trading",
+  "first_seen": "2026-12-19",
+  "id": "greenhouse:genevatrading:5242196007",
+  "location": "Chicago Office",
+  "open": true,
+  "posted": "2026-10-28",
+  "title": "Python Developer Intern",
+  "url": "https://job-boards.greenhouse.io/genevatrading/jobs/5242196007"
+ },
+ "greenhouse:genevatrading:5242246007": {
+  "company": "Geneva Trading",
+  "first_seen": "2026-12-19",
+  "id": "greenhouse:genevatrading:5242246007",
+  "location": "Chicago Office",
+  "open": true,
+  "posted": "2026-10-28",
+  "title": "Systems Support Analyst Intern",
+  "url": "https://job-boards.greenhouse.io/genevatrading/jobs/5242246007"
+ },
+ "greenhouse:headlandstechnologiesllc:4227566009": {
+  "company": "Headlands Technologies",
+  "first_seen": "2026-12-19",
+  "id": "greenhouse:headlandstechnologiesllc:4227566009",
+  "location": "Amsterdam; Chicago; London; New York",
+  "open": true,
+  "posted": "2026-09-21",
+  "title": "Quantitative Researcher \u2013 New Grad",
+  "url": "https://job-boards.greenhouse.io/headlandstechnologiesllc/jobs/4227566009"
+ },
+ "greenhouse:headlandstechnologiesllc:4336806009": {
+  "company": "Headlands Technologies",
+  "first_seen": "2026-12-19",
+  "id": "greenhouse:headlandstechnologiesllc:4336806009",
+  "location": "Amsterdam; Chicago",
+  "open": true,
+  "posted": "2026-10-27",
+  "title": "C++ Software Developer - New Grad",
+  "url": "https://job-boards.greenhouse.io/headlandstechnologiesllc/jobs/4336806009"
+ },
+ "greenhouse:jumptrading:8002998": {
+  "company": "Jump Trading",
+  "first_seen": "2026-12-19",
+  "id": "greenhouse:jumptrading:8002998",
+  "location": "Chicago",
+  "open": true,
+  "posted": "2026-08-14",
+  "title": "Campus Data Engineer (Intern)",
+  "url": "https://www.jumptrading.com/hr/job?gh_jid=8002998"
+ },
+ "greenhouse:jumptrading:8007788": {
+  "company": "Jump Trading",
+  "first_seen": "2026-12-19",
+  "id": "greenhouse:jumptrading:8007788",
+  "location": "Chicago",
+  "open": true,
+  "posted": "2026-08-18",
+  "title": "Campus Systems Engineer (Intern)",
+  "url": "https://www.jumptrading.com/hr/job?gh_jid=8007788"
+ },
+ "greenhouse:schonfeld:8171696": {
+  "company": "Schonfeld",
+  "first_seen": "2026-12-19",
+  "id": "greenhouse:schonfeld:8171696",
+  "location": "New York, New York, United States",
+  "open": true,
+  "posted": "2026-12-17",
+  "title": "2027 Cybersecurity Operations Intern",
+  "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171696"
+ },
+ "greenhouse:schonfeld:8171703": {
+  "company": "Schonfeld",
+  "first_seen": "2026-12-19",
+  "id": "greenhouse:schonfeld:8171703",
+  "location": "New York, New York, United States",
+  "open": true,
+  "posted": "2026-12-17",
+  "title": "2027 Business Analytics Intern",
+  "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171703"
+ },
+ "greenhouse:schonfeld:8171705": {
+  "company": "Schonfeld",
+  "first_seen": "2026-12-19",
+  "id": "greenhouse:schonfeld:8171705",
+  "location": "New York, New York, United States",
+  "open": true,
+  "posted": "2026-12-17",
+  "title": "2027 Compensation Accounting Intern",
+  "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171705"
+ }
+}

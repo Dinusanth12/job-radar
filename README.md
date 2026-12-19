@@ -1,6 +1,6 @@
 # job-radar
 
-[![tests](https://github.com/Dinusanth12/job-radar/actions/workflows/tests.yml/badge.svg)](https://github.com/Dinusanth12/job-radar/actions/workflows/tests.yml)
+[![ci](https://github.com/Dinusanth12/job-radar/actions/workflows/ci.yml/badge.svg)](https://github.com/Dinusanth12/job-radar/actions/workflows/ci.yml)
 [![radar](https://github.com/Dinusanth12/job-radar/actions/workflows/radar.yml/badge.svg)](https://github.com/Dinusanth12/job-radar/actions/workflows/radar.yml)
 
 Watches the career pages of the companies you care about and tells you the moment a matching job goes up. It runs on GitHub Actions every six hours, so it keeps working when your laptop is off, and it costs nothing.

@@ -1601,11 +1601,12 @@
   "url": "https://jobs.dayforcehcm.com/en-US/odc/jobboards/jobs/12878?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:oneethos-product-management-intern-remote-in-usa": {
+  "closed": "2026-12-20",
   "company": "OneEthos",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:oneethos-product-management-intern-remote-in-usa",
   "location": "Remote in USA",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Product Management Intern",
   "url": "https://job-boards.greenhouse.io/oneethos/jobs/4459298009?utm_source=Simplify&ref=Simplify"
@@ -3740,6 +3741,56 @@
   "posted": "",
   "title": "Software Engineer Intern",
   "url": "https://go.vansh.nyc/5b?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:chicago-transit-authority-project-and-data-analytics-intern-chicago-il": {
+  "company": "Chicago Transit Authority",
+  "first_seen": "2026-12-20",
+  "id": "list:vanshb03/Summer2027-Internships:chicago-transit-authority-project-and-data-analytics-intern-chicago-il",
+  "location": "Chicago, IL",
+  "open": true,
+  "posted": "",
+  "title": "Project and Data Analytics Intern",
+  "url": "https://go.vansh.nyc/26o?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:chicago-transit-authority-safety-computer-asset-data-analysis-intern-chicago-il": {
+  "company": "Chicago Transit Authority",
+  "first_seen": "2026-12-20",
+  "id": "list:vanshb03/Summer2027-Internships:chicago-transit-authority-safety-computer-asset-data-analysis-intern-chicago-il",
+  "location": "Chicago, IL",
+  "open": true,
+  "posted": "",
+  "title": "Safety Computer Asset/Data Analysis Intern",
+  "url": "https://go.vansh.nyc/26m?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:chicago-transit-authority-safety-data-analyst-intern-chicago-il": {
+  "company": "Chicago Transit Authority",
+  "first_seen": "2026-12-20",
+  "id": "list:vanshb03/Summer2027-Internships:chicago-transit-authority-safety-data-analyst-intern-chicago-il",
+  "location": "Chicago, IL",
+  "open": true,
+  "posted": "",
+  "title": "Safety Data Analyst Intern",
+  "url": "https://go.vansh.nyc/26n?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:chicago-transit-authority-transit-data-analyst-intern-chicago-il": {
+  "company": "Chicago Transit Authority",
+  "first_seen": "2026-12-20",
+  "id": "list:vanshb03/Summer2027-Internships:chicago-transit-authority-transit-data-analyst-intern-chicago-il",
+  "location": "Chicago, IL",
+  "open": true,
+  "posted": "",
+  "title": "Transit Data Analyst Intern",
+  "url": "https://go.vansh.nyc/26l?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:chicago-transit-authority-transportation-planning-analytics-intern-chicago-il": {
+  "company": "Chicago Transit Authority",
+  "first_seen": "2026-12-20",
+  "id": "list:vanshb03/Summer2027-Internships:chicago-transit-authority-transportation-planning-analytics-intern-chicago-il",
+  "location": "Chicago, IL",
+  "open": true,
+  "posted": "",
+  "title": "Transportation Planning Analytics Intern",
+  "url": "https://go.vansh.nyc/26r?s=y"
  },
  "list:vanshb03/Summer2027-Internships:chicago-white-sox-research-development-intern-chicago-il": {
   "company": "Chicago White Sox",
@@ -6101,6 +6152,16 @@
   "title": "Robotics Research Co-op, Physical AI",
   "url": "https://go.vansh.nyc/1Zx?s=y"
  },
+ "list:vanshb03/Summer2027-Internships:saint-gobain-manufacturing-data-business-intelligence-intern-new-york-ny": {
+  "company": "Saint-Gobain",
+  "first_seen": "2026-12-20",
+  "id": "list:vanshb03/Summer2027-Internships:saint-gobain-manufacturing-data-business-intelligence-intern-new-york-ny",
+  "location": "New York, NY",
+  "open": true,
+  "posted": "",
+  "title": "Manufacturing Data & Business Intelligence Intern",
+  "url": "https://go.vansh.nyc/26p?s=y"
+ },
  "list:vanshb03/Summer2027-Internships:scale-ai-machine-learning-research-intern-new-york-ny-san-francisco-ca": {
   "company": "Scale AI",
   "first_seen": "2026-12-19",
@@ -6590,6 +6651,16 @@
   "posted": "",
   "title": "AI Builder Intern",
   "url": "https://go.vansh.nyc/26g?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:unanet-ai-data-strategy-intern-remote-united-states": {
+  "company": "Unanet",
+  "first_seen": "2026-12-20",
+  "id": "list:vanshb03/Summer2027-Internships:unanet-ai-data-strategy-intern-remote-united-states",
+  "location": "Remote, United States",
+  "open": true,
+  "posted": "",
+  "title": "AI Data Strategy Intern",
+  "url": "https://go.vansh.nyc/26h?s=y"
  },
  "list:vanshb03/Summer2027-Internships:united-wholesale-mortgage-technology-intern-program-remote-united-states": {
   "company": "United Wholesale Mortgage",

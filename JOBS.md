@@ -1,11 +1,13 @@
 # Job radar
 
-Last checked 2026-12-20 05:15 UTC. **676** open postings match, **676** first seen in the last 7 days.
+Last checked 2026-12-20 12:34 UTC. **678** open postings match, **678** first seen in the last 7 days.
 
 ## New in the last 7 days
 
 | Company | Role | Location | First seen |
 |---|---|---|---|
+| Unanet | [AI Builder Intern](https://go.vansh.nyc/26g?s=y) | Remote, United States | 2026-12-20 |
+| Asana | [Software Engineer Intern](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370&utm_source=Simplify&ref=Simplify) | Vancouver, BC, Canada | 2026-12-20 |
 | iHeartMedia | [Sales Research Insights Intern](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Sales-Research-Insights-Intern_Req39769-3?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-19 |
 | iHeartMedia | [Digital Product Management Intern](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-19 |
 | iCapital Network | [SI and Annuities Intern](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958714002?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-19 |

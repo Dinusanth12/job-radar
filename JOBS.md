@@ -1,12 +1,19 @@
 # Job radar
 
-Last checked 2026-12-20 12:34 UTC. **678** open postings match, **678** first seen in the last 7 days.
+Last checked 2026-12-20 21:44 UTC. **684** open postings match, **684** first seen in the last 7 days.
 
 ## New in the last 7 days
 
 | Company | Role | Location | First seen |
 |---|---|---|---|
+| Unanet | [AI Data Strategy Intern](https://go.vansh.nyc/26h?s=y) | Remote, United States | 2026-12-20 |
 | Unanet | [AI Builder Intern](https://go.vansh.nyc/26g?s=y) | Remote, United States | 2026-12-20 |
+| Saint-Gobain | [Manufacturing Data & Business Intelligence Intern](https://go.vansh.nyc/26p?s=y) | New York, NY | 2026-12-20 |
+| Chicago Transit Authority | [Transportation Planning Analytics Intern](https://go.vansh.nyc/26r?s=y) | Chicago, IL | 2026-12-20 |
+| Chicago Transit Authority | [Transit Data Analyst Intern](https://go.vansh.nyc/26l?s=y) | Chicago, IL | 2026-12-20 |
+| Chicago Transit Authority | [Safety Data Analyst Intern](https://go.vansh.nyc/26n?s=y) | Chicago, IL | 2026-12-20 |
+| Chicago Transit Authority | [Safety Computer Asset/Data Analysis Intern](https://go.vansh.nyc/26m?s=y) | Chicago, IL | 2026-12-20 |
+| Chicago Transit Authority | [Project and Data Analytics Intern](https://go.vansh.nyc/26o?s=y) | Chicago, IL | 2026-12-20 |
 | Asana | [Software Engineer Intern](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370&utm_source=Simplify&ref=Simplify) | Vancouver, BC, Canada | 2026-12-20 |
 | iHeartMedia | [Sales Research Insights Intern](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Sales-Research-Insights-Intern_Req39769-3?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-19 |
 | iHeartMedia | [Digital Product Management Intern](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-19 |
@@ -300,7 +307,6 @@ Last checked 2026-12-20 12:34 UTC. **678** open postings match, **678** first se
 | OpenSesame | [Product Intern](https://boards.greenhouse.io/opensesame/jobs/8418204?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-19 |
 | OpenSesame | [AI Product Builder Intern](https://go.vansh.nyc/fx?s=y) | Remote, United States | 2026-12-19 |
 | OpenSesame | [AI Intern](https://boards.greenhouse.io/opensesame/jobs/8435502?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-19 |
-| OneEthos | [Product Management Intern](https://job-boards.greenhouse.io/oneethos/jobs/4459298009?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-19 |
 | Old Mission | [Software Engineer Intern](https://go.vansh.nyc/4C?s=y) | Chicago, IL | 2026-12-19 |
 | Oil-Dri Corporation of America | [Application Delivery Intern](https://jobs.dayforcehcm.com/en-US/odc/jobboards/jobs/12878?utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-12-19 |
 | Octaura | [Security Engineering Intern](https://go.vansh.nyc/1VZ?s=y) | New York, NY | 2026-12-19 |

@@ -1,6 +1,6 @@
 # Job radar
 
-Last checked 2026-12-19 21:27 UTC. **677** open postings match, **677** first seen in the last 7 days.
+Last checked 2026-12-20 05:15 UTC. **676** open postings match, **676** first seen in the last 7 days.
 
 ## New in the last 7 days
 
@@ -434,7 +434,6 @@ Last checked 2026-12-19 21:27 UTC. **677** open postings match, **677** first se
 | Hook Music | [AI Music Research Intern](https://go.vansh.nyc/1OQ?s=y) | Remote, United States | 2026-12-19 |
 | HighTower Advisors | [Enterprise Data Governance and Operations Intern](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9329?utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-12-19 |
 | HighTower Advisors | [Advisor Products and Enablement Intern](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9294?utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-12-19 |
-| Hewlett Packard Enterprise | [Software Development Intern - AI-Assisted Development](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/St-Laurent-Quebec-Canada/Software-Development-Intern--AI-Assisted-Development--Summer-2027------Stagiaire-en-dveloppement-de--logiciel--dveloppement-assist-par-l-IA--t-2027-_1214294?utm_source=Simplify&ref=Simplify) | Saint-Laurent, Montreal, QC, Canada | 2026-12-19 |
 | Helcim | [Software Intern](https://helcim.careers.hibob.com/jobs/dceff776-a311-4c0f-80e4-c93f6a5ab314?utm_source=Simplify&ref=Simplify) | Calgary, AB, Canada | 2026-12-19 |
 | Healthpeak Properties | [Forward Deployed Software Engineer Intern](https://go.vansh.nyc/aJ?s=y) | NYC | 2026-12-19 |
 | Headstarter | [Software Engineering Intern, Agents & FE](https://go.vansh.nyc/1qO?s=y) | New York, NY | 2026-12-19 |

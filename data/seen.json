@@ -1783,21 +1783,23 @@
   "url": "https://qualcomm.eightfold.ai/careers/job/446722470696?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:qualcomm-applied-ai-engineering-intern-hardware-systems-vancouver-bc-canada": {
+  "closed": "2026-12-21",
   "company": "Qualcomm",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:qualcomm-applied-ai-engineering-intern-hardware-systems-vancouver-bc-canada",
   "location": "Vancouver, BC, Canada",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Applied AI Engineering Intern - Hardware Systems",
   "url": "https://qualcomm.eightfold.ai/careers/job/446721678733?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:qualcomm-camera-design-implementation-intern-vancouver-bc-canada": {
+  "closed": "2026-12-21",
   "company": "Qualcomm",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:qualcomm-camera-design-implementation-intern-vancouver-bc-canada",
   "location": "Vancouver, BC, Canada",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Camera Design Implementation Intern",
   "url": "https://qualcomm.eightfold.ai/careers/job/446721678727?utm_source=Simplify&ref=Simplify"
@@ -1963,11 +1965,12 @@
   "url": "https://careers.roblox.com/jobs/8386080?gh_jid=8386080&utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:rockwell-automation-robotics-research-co-op-physical-ai-waterloo-on-canada": {
+  "closed": "2026-12-21",
   "company": "Rockwell Automation",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:rockwell-automation-robotics-research-co-op-physical-ai-waterloo-on-canada",
   "location": "Waterloo, ON, Canada",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Robotics Research Co-op - Physical AI",
   "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110?utm_source=Simplify&ref=Simplify"
@@ -2363,11 +2366,12 @@
   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/RICHMOND-HILL-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Data-Analyst--4-months-_R-0000195332?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:royal-bank-of-canada-wealth-management-technology-developer-intern-toronto-on-canada-vancouver-bc-canada": {
+  "closed": "2026-12-21",
   "company": "Royal Bank of Canada",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:royal-bank-of-canada-wealth-management-technology-developer-intern-toronto-on-canada-vancouver-bc-canada",
   "location": "Toronto, ON, Canada, Vancouver, BC, Canada",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Wealth Management Technology/Developer Intern",
   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752?utm_source=Simplify&ref=Simplify"
@@ -2383,11 +2387,12 @@
   "url": "https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/North-York/Summer-2027-Intern--Software-Engineering_R0020807-1?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:salesforce-ai-builder-intern-nyc": {
+  "closed": "2026-12-21",
   "company": "Salesforce",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:salesforce-ai-builder-intern-nyc",
   "location": "NYC",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "AI Builder Intern",
   "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300?utm_source=Simplify&ref=Simplify"
@@ -5762,6 +5767,26 @@
   "title": "Camera Design Engineering Intern",
   "url": "https://go.vansh.nyc/Yi?s=y"
  },
+ "list:vanshb03/Summer2027-Internships:qualcomm-camera-design-implementation-intern-markham-on-canada": {
+  "company": "Qualcomm",
+  "first_seen": "2026-12-21",
+  "id": "list:vanshb03/Summer2027-Internships:qualcomm-camera-design-implementation-intern-markham-on-canada",
+  "location": "Markham, ON, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Camera Design Implementation Intern",
+  "url": "https://go.vansh.nyc/ek?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:qualcomm-camera-design-implementation-intern-vancouver-bc-canada": {
+  "company": "Qualcomm",
+  "first_seen": "2026-12-21",
+  "id": "list:vanshb03/Summer2027-Internships:qualcomm-camera-design-implementation-intern-vancouver-bc-canada",
+  "location": "Vancouver, BC, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Camera Design Implementation Intern",
+  "url": "https://go.vansh.nyc/es?s=y"
+ },
  "list:vanshb03/Summer2027-Internships:qualcomm-camera-systems-intern-vancouver-canada": {
   "company": "Qualcomm",
   "first_seen": "2026-12-19",
@@ -6181,6 +6206,16 @@
   "posted": "",
   "title": "Manufacturing Data & Business Intelligence Intern",
   "url": "https://go.vansh.nyc/26p?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:salesforce-ai-builder-intern-new-york-ny": {
+  "company": "Salesforce",
+  "first_seen": "2026-12-21",
+  "id": "list:vanshb03/Summer2027-Internships:salesforce-ai-builder-intern-new-york-ny",
+  "location": "New York, NY",
+  "open": true,
+  "posted": "",
+  "title": "AI Builder Intern",
+  "url": "https://go.vansh.nyc/209?s=y"
  },
  "list:vanshb03/Summer2027-Internships:scale-ai-machine-learning-research-intern-new-york-ny-san-francisco-ca": {
   "company": "Scale AI",
@@ -6783,11 +6818,12 @@
   "url": "https://go.vansh.nyc/25r?s=y"
  },
  "list:vanshb03/Summer2027-Internships:vizo-financial-corporate-credit-union-software-development-intern-middletown-pa-remote-united-states": {
+  "closed": "2026-12-21",
   "company": "Vizo Financial Corporate Credit Union",
   "first_seen": "2026-12-19",
   "id": "list:vanshb03/Summer2027-Internships:vizo-financial-corporate-credit-union-software-development-intern-middletown-pa-remote-united-states",
   "location": "Middletown, PA, Remote, United States",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Software Development Intern",
   "url": "https://go.vansh.nyc/1Zt?s=y"

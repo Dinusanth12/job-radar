@@ -1,11 +1,14 @@
 # Job radar
 
-Last checked 2026-12-21 05:52 UTC. **686** open postings match, **686** first seen in the last 7 days.
+Last checked 2026-12-21 15:43 UTC. **683** open postings match, **683** first seen in the last 7 days.
 
 ## New in the last 7 days
 
 | Company | Role | Location | First seen |
 |---|---|---|---|
+| Salesforce | [AI Builder Intern](https://go.vansh.nyc/209?s=y) | New York, NY | 2026-12-21 |
+| Qualcomm | [Camera Design Implementation Intern](https://go.vansh.nyc/es?s=y) | Vancouver, BC, Canada | 2026-12-21 |
+| Qualcomm | [Camera Design Implementation Intern](https://go.vansh.nyc/ek?s=y) | Markham, ON, Canada | 2026-12-21 |
 | AbbVie | [Undergraduate Business Technology Solutions Intern, Data & Software Engineering](https://go.vansh.nyc/26u?s=y) | North Chicago, IL | 2026-12-21 |
 | AbbVie | [Business Technology Solutions Intern - Data & Software Engineering, Undergraduate](https://jobs.smartrecruiters.com/AbbVie/3743990017553036?utm_source=Simplify&ref=Simplify) | North Chicago, IL | 2026-12-21 |
 | Unanet | [AI Data Strategy Intern](https://go.vansh.nyc/26h?s=y) | Remote, United States | 2026-12-20 |
@@ -45,7 +48,6 @@ Last checked 2026-12-21 05:52 UTC. **686** open postings match, **686** first se
 | Voya Financial | [Technology Intern](https://go.vansh.nyc/1Rh?s=y) | Remote, United States | 2026-12-19 |
 | Voleon | [Research Intern (London)](https://jobs.ashbyhq.com/voleon/ef2b0892-1772-4240-a535-4043d66d848e) | London / Remote | 2026-12-19 |
 | Voleon | [Research Intern](https://jobs.ashbyhq.com/voleon/e182a100-56cb-4949-9f33-3c26786b41d9) | Berkeley, CA / New York City, NY / Remote | 2026-12-19 |
-| Vizo Financial Corporate Credit Union | [Software Development Intern](https://go.vansh.nyc/1Zt?s=y) | Middletown, PA, Remote, United States | 2026-12-19 |
 | Vizient | [Pharmacy Aggregation Intern](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Pharmacy-Aggregation_35995R-1?utm_source=Simplify&ref=Simplify) | Washington, DC, Centennial, CO, Remote in USA, Edina, MN, Chicago, IL, Alpharetta, GA, Cape Girardeau, MO, Irving, TX | 2026-12-19 |
 | Vizient | [Intern Revenue Intelligence - Revenue Intelligence](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Revenue-Intelligence_36048R-1?utm_source=Simplify&ref=Simplify) | Centennial, CO, Chicago, IL, Irving, TX | 2026-12-19 |
 | Virtu Financial | [Site Reliability Engineer Intern](https://go.vansh.nyc/25r?s=y) | New York, NY | 2026-12-19 |
@@ -135,11 +137,9 @@ Last checked 2026-12-21 05:52 UTC. **686** open postings match, **686** first se
 | Scale AI | [Machine Learning Research Intern](https://go.vansh.nyc/br?s=y) | New York, NY, San Francisco, CA | 2026-12-19 |
 | Santander | [Digital Product Management & Transformation Intern](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856?utm_source=Simplify&ref=Simplify) | Miami, FL, NYC | 2026-12-19 |
 | Salesforce | [Product & Program Management Intern](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1?utm_source=Simplify&ref=Simplify) | SF, NYC | 2026-12-19 |
-| Salesforce | [AI Builder Intern](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-19 |
 | SOTI | [Software Developer Intern, XSight](https://go.vansh.nyc/ZV?s=y) | Mississauga, Canada | 2026-12-19 |
 | SOTI | [Software Developer Intern](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10718?utm_source=Simplify&ref=Simplify) | Mississauga, ON, Canada | 2026-12-19 |
 | Ryan | [Software Engineer Intern](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/North-York/Summer-2027-Intern--Software-Engineering_R0020807-1?utm_source=Simplify&ref=Simplify) | North York, ON, Canada | 2026-12-19 |
-| Royal Bank of Canada | [Wealth Management Technology/Developer Intern](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada, Vancouver, BC, Canada | 2026-12-19 |
 | Royal Bank of Canada | [Wealth Management Summer Data Analyst Intern](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/RICHMOND-HILL-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Data-Analyst--4-months-_R-0000195332?utm_source=Simplify&ref=Simplify) | Richmond Hill, ON, Canada | 2026-12-19 |
 | Royal Bank of Canada | [Wealth Management Intern - Technology/Developer](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752-2?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada, Vancouver, BC, Canada | 2026-12-19 |
 | Royal Bank of Canada | [Wealth Management Data Analyst Intern](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759-1?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada, Vancouver, BC, Canada | 2026-12-19 |
@@ -180,7 +180,6 @@ Last checked 2026-12-21 05:52 UTC. **686** open postings match, **686** first se
 | Royal Bank of Canada | [AI Engineer Intern](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
 | Royal Bank of Canada | [AI & Data Scientist Intern](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
 | Rockwell Automation | [Robotics Research Co-op, Physical AI](https://go.vansh.nyc/1Zx?s=y) | Waterloo, Canada | 2026-12-19 |
-| Rockwell Automation | [Robotics Research Co-op - Physical AI](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110?utm_source=Simplify&ref=Simplify) | Waterloo, ON, Canada | 2026-12-19 |
 | Roblox | [Software Engineer Intern, Engine](https://go.vansh.nyc/1Cn?s=y) | Vancouver, Canada | 2026-12-19 |
 | Roblox | [Software Engineer Intern - Engine](https://careers.roblox.com/jobs/8386080?gh_jid=8386080&utm_source=Simplify&ref=Simplify) | Vancouver, BC, Canada | 2026-12-19 |
 | Rivian and Volkswagen Group Technologies | [Software Engineering Intern, Vehicle Controls](https://go.vansh.nyc/gx?s=y) | Vancouver, Canada | 2026-12-19 |
@@ -244,11 +243,9 @@ Last checked 2026-12-21 05:52 UTC. **686** open postings match, **686** first se
 | Qualcomm | [Deep Learning Research Intern](https://qualcomm.eightfold.ai/careers/job/446721913898?utm_source=Simplify&ref=Simplify) | Markham, ON, Canada | 2026-12-19 |
 | Qualcomm | [Camera Systems Intern](https://go.vansh.nyc/11v?s=y) | Vancouver, Canada | 2026-12-19 |
 | Qualcomm | [Camera HW ASIC Verification Intern](https://qualcomm.eightfold.ai/careers/job/446721829462?utm_source=Simplify&ref=Simplify) | Vancouver, BC, Canada | 2026-12-19 |
-| Qualcomm | [Camera Design Implementation Intern](https://qualcomm.eightfold.ai/careers/job/446721678727?utm_source=Simplify&ref=Simplify) | Vancouver, BC, Canada | 2026-12-19 |
 | Qualcomm | [Camera Design Engineering Intern](https://go.vansh.nyc/Yi?s=y) | Vancouver, Canada | 2026-12-19 |
 | Qualcomm | [Automotive Engineering Intern](https://go.vansh.nyc/aW?s=y) | Markham, ON, Canada | 2026-12-19 |
 | Qualcomm | [Applied AI Engineering Intern, Hardware Systems](https://go.vansh.nyc/et?s=y) | Vancouver, BC, Canada | 2026-12-19 |
-| Qualcomm | [Applied AI Engineering Intern - Hardware Systems](https://qualcomm.eightfold.ai/careers/job/446721678733?utm_source=Simplify&ref=Simplify) | Vancouver, BC, Canada | 2026-12-19 |
 | Qualcomm | [Applied AI Engineer Intern](https://go.vansh.nyc/el?s=y) | Markham, ON, Canada | 2026-12-19 |
 | Qualcomm | [AI/Machine Learning Intern - Interim Engineering Intern - SW](https://qualcomm.eightfold.ai/careers/job/446722176432?utm_source=Simplify&ref=Simplify) | Markham, ON, Canada | 2026-12-19 |
 | Qualcomm | [AI/Machine Learning Intern](https://go.vansh.nyc/1Bt?s=y) | Markham, Canada | 2026-12-19 |

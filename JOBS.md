@@ -1,11 +1,13 @@
 # Job radar
 
-Last checked 2026-12-20 21:44 UTC. **684** open postings match, **684** first seen in the last 7 days.
+Last checked 2026-12-21 05:52 UTC. **686** open postings match, **686** first seen in the last 7 days.
 
 ## New in the last 7 days
 
 | Company | Role | Location | First seen |
 |---|---|---|---|
+| AbbVie | [Undergraduate Business Technology Solutions Intern, Data & Software Engineering](https://go.vansh.nyc/26u?s=y) | North Chicago, IL | 2026-12-21 |
+| AbbVie | [Business Technology Solutions Intern - Data & Software Engineering, Undergraduate](https://jobs.smartrecruiters.com/AbbVie/3743990017553036?utm_source=Simplify&ref=Simplify) | North Chicago, IL | 2026-12-21 |
 | Unanet | [AI Data Strategy Intern](https://go.vansh.nyc/26h?s=y) | Remote, United States | 2026-12-20 |
 | Unanet | [AI Builder Intern](https://go.vansh.nyc/26g?s=y) | Remote, United States | 2026-12-20 |
 | Saint-Gobain | [Manufacturing Data & Business Intelligence Intern](https://go.vansh.nyc/26p?s=y) | New York, NY | 2026-12-20 |

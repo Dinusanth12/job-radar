@@ -550,11 +550,12 @@
   "url": "https://jobs.ashbyhq.com/basis-research/efc50ca5-c190-4ef7-ab8a-6b7310b5dd0c/application?embed=true&utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:biogen-real-world-data-analytics-intern-remote-in-usa": {
+  "closed": "2026-12-22",
   "company": "Biogen",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:biogen-real-world-data-analytics-intern-remote-in-usa",
   "location": "Remote in USA",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Real World Data Analytics Intern",
   "url": "https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750?utm_source=Simplify&ref=Simplify"
@@ -900,11 +901,12 @@
   "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4519886009?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:fanduel-research-insights-co-op-toronto-on-canada": {
+  "closed": "2026-12-22",
   "company": "FanDuel",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:fanduel-research-insights-co-op-toronto-on-canada",
   "location": "Toronto, ON, Canada",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Research & Insights Co-op",
   "url": "https://boards.greenhouse.io/embed/job_app?token=8496320&utm_source=Simplify&ref=Simplify"
@@ -968,6 +970,16 @@
   "posted": "",
   "title": "Software Intern",
   "url": "https://helcim.careers.hibob.com/jobs/dceff776-a311-4c0f-80e4-c93f6a5ab314?utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:henry-ford-health-product-operations-intern-government-products-remote-in-usa-troy-mi": {
+  "company": "Henry Ford Health",
+  "first_seen": "2026-12-22",
+  "id": "list:SimplifyJobs/Summer2027-Internships:henry-ford-health-product-operations-intern-government-products-remote-in-usa-troy-mi",
+  "location": "Remote in USA, Troy, MI",
+  "open": true,
+  "posted": "",
+  "title": "Product Operations Intern - Government Products",
+  "url": "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:hewlett-packard-enterprise-software-development-intern-ai-assisted-development-saint-laurent-montreal-qc-canada": {
   "closed": "2026-12-20",
@@ -1150,6 +1162,16 @@
   "title": "Embedded Systems Intern - Time-Sensitive Networks",
   "url": "https://apply.workable.com/infleqtion/j/08C5925B21/apply?utm_source=Simplify&ref=Simplify"
  },
+ "list:SimplifyJobs/Summer2027-Internships:insulet-product-analytics-intern-texas-florida-remote-in-uk-remote-in-mexico-lisbon-portugal-guadalajara-jalisco-mexico-massachusetts-remote-in-spain": {
+  "company": "Insulet",
+  "first_seen": "2026-12-22",
+  "id": "list:SimplifyJobs/Summer2027-Internships:insulet-product-analytics-intern-texas-florida-remote-in-uk-remote-in-mexico-lisbon-portugal-guadalajara-jalisco-mexico-massachusetts-remote-in-spain",
+  "location": "Texas, Florida, Remote in UK, Remote in Mexico, Lisbon, Portugal, Guadalajara, Jalisco, Mexico, Massachusetts, Remote in Spain",
+  "open": true,
+  "posted": "",
+  "title": "Product Analytics Intern",
+  "url": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171?utm_source=Simplify&ref=Simplify"
+ },
  "list:SimplifyJobs/Summer2027-Internships:intercept-analytics-intelligence-co-op-toronto-on-canada": {
   "company": "Intercept",
   "first_seen": "2026-12-19",
@@ -1271,11 +1293,12 @@
   "url": "https://careers.kpmg.ca/jobs/38679?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:lazard-data-governance-intern-nyc": {
+  "closed": "2026-12-22",
   "company": "Lazard",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:lazard-data-governance-intern-nyc",
   "location": "NYC",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Data Governance Intern",
   "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894?utm_source=Simplify&ref=Simplify"
@@ -1682,6 +1705,16 @@
   "title": "Software Engineer Intern",
   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043&utm_source=Simplify&ref=Simplify"
  },
+ "list:SimplifyJobs/Summer2027-Internships:port-authority-ny-nj-business-data-analytics-intern-nyc": {
+  "company": "Port Authority NY NJ",
+  "first_seen": "2026-12-22",
+  "id": "list:SimplifyJobs/Summer2027-Internships:port-authority-ny-nj-business-data-analytics-intern-nyc",
+  "location": "NYC",
+  "open": true,
+  "posted": "",
+  "title": "Business & Data Analytics Intern",
+  "url": "https://jobs.jobvite.com/panynj/job/on9dBfw4?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify"
+ },
  "list:SimplifyJobs/Summer2027-Internships:port-authority-ny-nj-summer-intern-data-analytics-business-intelligence-nyc": {
   "company": "Port Authority NY NJ",
   "first_seen": "2026-12-19",
@@ -2045,6 +2078,26 @@
   "title": "Capital Markets Intern - Quantitative Technology Services, Software Developer",
   "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037?utm_source=Simplify&ref=Simplify"
  },
+ "list:SimplifyJobs/Summer2027-Internships:royal-bank-of-canada-credit-modeling-intern-credit-modeling-methodology-toronto-on-canada": {
+  "company": "Royal Bank of Canada",
+  "first_seen": "2026-12-22",
+  "id": "list:SimplifyJobs/Summer2027-Internships:royal-bank-of-canada-credit-modeling-intern-credit-modeling-methodology-toronto-on-canada",
+  "location": "Toronto, ON, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Credit Modeling Intern - Credit Modeling & Methodology",
+  "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582-1?utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:royal-bank-of-canada-credit-modeling-methodology-intern-toronto-on-canada": {
+  "company": "Royal Bank of Canada",
+  "first_seen": "2026-12-22",
+  "id": "list:SimplifyJobs/Summer2027-Internships:royal-bank-of-canada-credit-modeling-methodology-intern-toronto-on-canada",
+  "location": "Toronto, ON, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Credit Modeling & Methodology Intern",
+  "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582?utm_source=Simplify&ref=Simplify"
+ },
  "list:SimplifyJobs/Summer2027-Internships:royal-bank-of-canada-data-analyst-co-op-intern-toronto-on-canada": {
   "company": "Royal Bank of Canada",
   "first_seen": "2026-12-19",
@@ -2155,6 +2208,16 @@
   "title": "Developer Co-op - Software Developer",
   "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Software-Developer--4-8-Months_R-0000194849-1?utm_source=Simplify&ref=Simplify"
  },
+ "list:SimplifyJobs/Summer2027-Internships:royal-bank-of-canada-genai-engineer-co-op-toronto-on-canada": {
+  "company": "Royal Bank of Canada",
+  "first_seen": "2026-12-22",
+  "id": "list:SimplifyJobs/Summer2027-Internships:royal-bank-of-canada-genai-engineer-co-op-toronto-on-canada",
+  "location": "Toronto, ON, Canada",
+  "open": true,
+  "posted": "",
+  "title": "GenAI Engineer Co-op",
+  "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-GenAI-Engineer-Co-op--4-months-_R-0000195701?utm_source=Simplify&ref=Simplify"
+ },
  "list:SimplifyJobs/Summer2027-Internships:royal-bank-of-canada-machine-learning-software-engineer-co-op-machine-learning-software-engineer-toronto-on-canada-vancouver-bc-canada": {
   "company": "Royal Bank of Canada",
   "first_seen": "2026-12-19",
@@ -2204,6 +2267,16 @@
   "posted": "",
   "title": "Product Management Analyst Intern - Chief Data Office",
   "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773?utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:royal-bank-of-canada-quantitative-risk-intern-group-risk-management-toronto-on-canada": {
+  "company": "Royal Bank of Canada",
+  "first_seen": "2026-12-22",
+  "id": "list:SimplifyJobs/Summer2027-Internships:royal-bank-of-canada-quantitative-risk-intern-group-risk-management-toronto-on-canada",
+  "location": "Toronto, ON, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Quantitative Risk Intern - Group Risk Management",
+  "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404-1?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:royal-bank-of-canada-quantitative-technology-services-co-op-capital-markets-toronto-on-canada": {
   "company": "Royal Bank of Canada",
@@ -2384,7 +2457,7 @@
   "open": true,
   "posted": "",
   "title": "Software Engineer Intern",
-  "url": "https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/North-York/Summer-2027-Intern--Software-Engineering_R0020807-1?utm_source=Simplify&ref=Simplify"
+  "url": "https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Summer-2027-Intern--Software-Engineering_R0020806-1?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:salesforce-ai-builder-intern-nyc": {
   "closed": "2026-12-21",
@@ -4088,11 +4161,12 @@
   "url": "https://go.vansh.nyc/1Oh?s=y"
  },
  "list:vanshb03/Summer2027-Internships:docusign-software-engineer-intern-chicago-il": {
+  "closed": "2026-12-22",
   "company": "DocuSign",
   "first_seen": "2026-12-19",
   "id": "list:vanshb03/Summer2027-Internships:docusign-software-engineer-intern-chicago-il",
   "location": "Chicago, IL",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Software Engineer Intern \ud83d\udec2",
   "url": "https://go.vansh.nyc/1YR?s=y"
@@ -6196,6 +6270,16 @@
   "posted": "",
   "title": "Robotics Research Co-op, Physical AI",
   "url": "https://go.vansh.nyc/1Zx?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:ryder-system-ai-intern-remote-united-states": {
+  "company": "Ryder System",
+  "first_seen": "2026-12-22",
+  "id": "list:vanshb03/Summer2027-Internships:ryder-system-ai-intern-remote-united-states",
+  "location": "Remote, United States",
+  "open": true,
+  "posted": "",
+  "title": "AI Intern",
+  "url": "https://go.vansh.nyc/27a?s=y"
  },
  "list:vanshb03/Summer2027-Internships:saint-gobain-manufacturing-data-business-intelligence-intern-new-york-ny": {
   "company": "Saint-Gobain",

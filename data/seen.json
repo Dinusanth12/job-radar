@@ -290,11 +290,12 @@
   "url": "https://alayacare.com/open-positions?gh_jid=8982651002&utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:amazon-associate-delivery-consultant-intern-aws-professional-services-arlington-county-arlington-va-nyc": {
+  "closed": "2026-12-22",
   "company": "Amazon",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:amazon-associate-delivery-consultant-intern-aws-professional-services-arlington-county-arlington-va-nyc",
   "location": "Arlington County, Arlington, VA, NYC",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Associate Delivery Consultant Intern - AWS Professional Services",
   "url": "https://amazon.jobs/en/jobs/10585774/associate-delivery-consultant-intern-aws-professional-services?utm_source=Simplify&ref=Simplify"
@@ -1958,31 +1959,34 @@
   "url": "https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083/application?embed=true&utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:rivian-and-volkswagen-group-technologies-electromechanical-design-engineer-intern-vancouver-bc-canada": {
+  "closed": "2026-12-22",
   "company": "Rivian and Volkswagen Group Technologies",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:rivian-and-volkswagen-group-technologies-electromechanical-design-engineer-intern-vancouver-bc-canada",
   "location": "Vancouver, BC, Canada",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Electromechanical Design Engineer Intern",
   "url": "https://jobs.ashbyhq.com/rivianvw.tech/d7645387-e536-453b-9b15-61f071a8135b/application?embed=true&utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:rivian-and-volkswagen-group-technologies-software-engineer-intern-vehicle-controls-vancouver-bc-canada": {
+  "closed": "2026-12-22",
   "company": "Rivian and Volkswagen Group Technologies",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:rivian-and-volkswagen-group-technologies-software-engineer-intern-vehicle-controls-vancouver-bc-canada",
   "location": "Vancouver, BC, Canada",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Software Engineer Intern - Vehicle Controls",
   "url": "https://jobs.ashbyhq.com/rivianvw.tech/a4e49f0a-7e3c-40b1-95a1-28fd907526d0/application?embed=true&utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:rivian-and-volkswagen-group-technologies-software-engineering-intern-applications-infotainment-mobile-toronto-on-canada-vancouver-bc-canada": {
+  "closed": "2026-12-22",
   "company": "Rivian and Volkswagen Group Technologies",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:rivian-and-volkswagen-group-technologies-software-engineering-intern-applications-infotainment-mobile-toronto-on-canada-vancouver-bc-canada",
   "location": "Toronto, ON, Canada, Vancouver, BC, Canada",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Software Engineering Intern - Applications, Infotainment & Mobile",
   "url": "https://jobs.ashbyhq.com/rivianvw.tech/b142f138-e300-4e84-8aa5-50ed506d288b/application?embed=true&utm_source=Simplify&ref=Simplify"
@@ -2530,6 +2534,16 @@
   "title": "Wealth Management Data Analytics Internship/Co-op",
   "url": "https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Data-Analytics-InternshipCo-op-Summer-2027-ON/608855217/?ats=successfactors&utm_source=Simplify&ref=Simplify"
  },
+ "list:SimplifyJobs/Summer2027-Internships:seagate-technology-software-engineer-intern-edge-engineering-client-software-bloomington-mn-fremont-ca-shakopee-mn-remote-in-usa-longmont-co-edina-mn": {
+  "company": "Seagate Technology",
+  "first_seen": "2026-12-22",
+  "id": "list:SimplifyJobs/Summer2027-Internships:seagate-technology-software-engineer-intern-edge-engineering-client-software-bloomington-mn-fremont-ca-shakopee-mn-remote-in-usa-longmont-co-edina-mn",
+  "location": "Bloomington, MN, Fremont, CA, Shakopee, MN, Remote in USA, Longmont, CO, Edina, MN",
+  "open": true,
+  "posted": "",
+  "title": "Software Engineer Intern - Edge Engineering, Client Software",
+  "url": "https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors&utm_source=Simplify&ref=Simplify"
+ },
  "list:SimplifyJobs/Summer2027-Internships:seven-research-machine-learning-engineer-intern-nyc": {
   "company": "Seven Research",
   "first_seen": "2026-12-19",
@@ -2611,11 +2625,12 @@
   "url": "https://jobs.lever.co/syntax/75c16db8-4cfd-4d7c-98b0-c9153e2034fe/apply?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:telus-digital-software-engineering-intern-co-op-vancouver-bc-canada": {
+  "closed": "2026-12-22",
   "company": "TELUS Digital",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:telus-digital-software-engineering-intern-co-op-vancouver-bc-canada",
   "location": "Vancouver, BC, Canada",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Software Engineering Intern Co-op",
   "url": "https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2/application?embed=true&utm_source=Simplify&ref=Simplify"

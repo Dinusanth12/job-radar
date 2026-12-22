@@ -1,11 +1,19 @@
 # Job radar
 
-Last checked 2026-12-21 15:43 UTC. **683** open postings match, **683** first seen in the last 7 days.
+Last checked 2026-12-22 00:46 UTC. **687** open postings match, **687** first seen in the last 7 days.
 
 ## New in the last 7 days
 
 | Company | Role | Location | First seen |
 |---|---|---|---|
+| Ryder System | [AI Intern](https://go.vansh.nyc/27a?s=y) | Remote, United States | 2026-12-22 |
+| Royal Bank of Canada | [Quantitative Risk Intern - Group Risk Management](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404-1?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-22 |
+| Royal Bank of Canada | [GenAI Engineer Co-op](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-GenAI-Engineer-Co-op--4-months-_R-0000195701?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-22 |
+| Royal Bank of Canada | [Credit Modeling Intern - Credit Modeling & Methodology](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582-1?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-22 |
+| Royal Bank of Canada | [Credit Modeling & Methodology Intern](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-22 |
+| Port Authority NY NJ | [Business & Data Analytics Intern](https://jobs.jobvite.com/panynj/job/on9dBfw4?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-22 |
+| Insulet | [Product Analytics Intern](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171?utm_source=Simplify&ref=Simplify) | Texas, Florida, Remote in UK, Remote in Mexico, Lisbon, Portugal, Guadalajara, Jalisco, Mexico, Massachusetts, Remote in Spain | 2026-12-22 |
+| Henry Ford Health | [Product Operations Intern - Government Products](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436?utm_source=Simplify&ref=Simplify) | Remote in USA, Troy, MI | 2026-12-22 |
 | Salesforce | [AI Builder Intern](https://go.vansh.nyc/209?s=y) | New York, NY | 2026-12-21 |
 | Qualcomm | [Camera Design Implementation Intern](https://go.vansh.nyc/es?s=y) | Vancouver, BC, Canada | 2026-12-21 |
 | Qualcomm | [Camera Design Implementation Intern](https://go.vansh.nyc/ek?s=y) | Markham, ON, Canada | 2026-12-21 |
@@ -139,7 +147,7 @@ Last checked 2026-12-21 15:43 UTC. **683** open postings match, **683** first se
 | Salesforce | [Product & Program Management Intern](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1?utm_source=Simplify&ref=Simplify) | SF, NYC | 2026-12-19 |
 | SOTI | [Software Developer Intern, XSight](https://go.vansh.nyc/ZV?s=y) | Mississauga, Canada | 2026-12-19 |
 | SOTI | [Software Developer Intern](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10718?utm_source=Simplify&ref=Simplify) | Mississauga, ON, Canada | 2026-12-19 |
-| Ryan | [Software Engineer Intern](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/North-York/Summer-2027-Intern--Software-Engineering_R0020807-1?utm_source=Simplify&ref=Simplify) | North York, ON, Canada | 2026-12-19 |
+| Ryan | [Software Engineer Intern](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Summer-2027-Intern--Software-Engineering_R0020806-1?utm_source=Simplify&ref=Simplify) | North York, ON, Canada | 2026-12-19 |
 | Royal Bank of Canada | [Wealth Management Summer Data Analyst Intern](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/RICHMOND-HILL-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Data-Analyst--4-months-_R-0000195332?utm_source=Simplify&ref=Simplify) | Richmond Hill, ON, Canada | 2026-12-19 |
 | Royal Bank of Canada | [Wealth Management Intern - Technology/Developer](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752-2?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada, Vancouver, BC, Canada | 2026-12-19 |
 | Royal Bank of Canada | [Wealth Management Data Analyst Intern](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759-1?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada, Vancouver, BC, Canada | 2026-12-19 |
@@ -373,7 +381,6 @@ Last checked 2026-12-21 15:43 UTC. **683** open postings match, **683** first se
 | Lifeway | [Software Engineer Intern - Full Stack - Back-End](https://hq-lifeway.icims.com/jobs/27217/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-19 |
 | Lifeway | [Front-End Engineer Intern](https://hq-lifeway.icims.com/jobs/27216/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Nashville, TN, Remote in USA | 2026-12-19 |
 | Leidos | [Network Site Design Intern](https://go.vansh.nyc/ea?s=y) | Remote in USA | 2026-12-19 |
-| Lazard | [Data Governance Intern](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-19 |
 | Lazard | [AI Engineer Intern](https://go.vansh.nyc/1Rt?s=y) | New York, NY | 2026-12-19 |
 | LabCorp | [Bioinformatics Intern](https://go.vansh.nyc/1GM?s=y) | Westborough, MA, Remote, United States | 2026-12-19 |
 | LAXIR | [Junior Full-Stack Engineer Intern](https://go.vansh.nyc/Qx?s=y) | Remote, United States | 2026-12-19 |
@@ -464,7 +471,6 @@ Last checked 2026-12-21 15:43 UTC. **683** open postings match, **683** first se
 | Foot Locker | [GenAI & Automation Intern](https://careers.footlocker.com/jobs/76327?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-19 |
 | Fanatics | [Product Management Intern - Card Tech](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4519886009?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-19 |
 | Fanatics | [People Intelligence Intern](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4505998009?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-19 |
-| FanDuel | [Research & Insights Co-op](https://boards.greenhouse.io/embed/job_app?token=8496320&utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
 | FOX | [Technology Intern](https://go.vansh.nyc/1Rj?s=y) | New York, NY | 2026-12-19 |
 | FHLBank Chicago | [Cybersecurity Intern](https://go.vansh.nyc/1cN?s=y) | Chicago, IL | 2026-12-19 |
 | FHLBank Chicago | [Application Development Intern](https://go.vansh.nyc/196?s=y) | Chicago, IL | 2026-12-19 |
@@ -495,7 +501,6 @@ Last checked 2026-12-21 15:43 UTC. **683** open postings match, **683** first se
 | DotDash Meredith | [Cloud Platform Engineering Intern](https://go.vansh.nyc/GX?s=y) | Edmonton, Canada, Remote, Canada | 2026-12-19 |
 | DoorDash | [Software Engineer Intern](https://go.vansh.nyc/1mQ?s=y) | Toronto, Canada | 2026-12-19 |
 | Domino Data Lab | [Software Engineer Intern, Campus Recruiting](https://go.vansh.nyc/1q4?s=y) | New York, NY | 2026-12-19 |
-| DocuSign | [Software Engineer Intern 🛂](https://go.vansh.nyc/1YR?s=y) | Chicago, IL | 2026-12-19 |
 | Direct Agents | [AI Development Intern](https://go.vansh.nyc/1Oh?s=y) | New York, NY | 2026-12-19 |
 | DimeHealth AI | [Forward Deployed Engineering Intern](https://go.vansh.nyc/2r?s=y) | New York, NY | 2026-12-19 |
 | Deloitte | [Analyst Intern, Software Engineering, Innovation CoE](https://go.vansh.nyc/1XX?s=y) | Toronto, Canada | 2026-12-19 |
@@ -593,7 +598,6 @@ Last checked 2026-12-21 15:43 UTC. **683** open postings match, **683** first se
 | Birdseye Security Solutions | [Software Developer Intern](https://go.vansh.nyc/1AZ?s=y) | Mississauga, Canada | 2026-12-19 |
 | Birdseye Security Solutions | [Computer Vision Intern](https://go.vansh.nyc/1AY?s=y) | Mississauga, Canada | 2026-12-19 |
 | Birdseye Security Solutions | [AI Systems Intern](https://go.vansh.nyc/1AX?s=y) | Mississauga, Canada | 2026-12-19 |
-| Biogen | [Real World Data Analytics Intern](https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-19 |
 | BioMarin | [Data Management Science Intern](https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-19 |
 | BioMarin | [AI Data Scientist Intern](https://jobs.jobvite.com/biomarin/job/oPHcBfw3?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-19 |
 | BiblioCommons | [Junior Full-Stack Engineer Intern](https://go.vansh.nyc/1iD?s=y) | Canada | 2026-12-19 |

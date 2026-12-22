@@ -551,12 +551,11 @@
   "url": "https://jobs.ashbyhq.com/basis-research/efc50ca5-c190-4ef7-ab8a-6b7310b5dd0c/application?embed=true&utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:biogen-real-world-data-analytics-intern-remote-in-usa": {
-  "closed": "2026-12-22",
   "company": "Biogen",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:biogen-real-world-data-analytics-intern-remote-in-usa",
   "location": "Remote in USA",
-  "open": false,
+  "open": true,
   "posted": "",
   "title": "Real World Data Analytics Intern",
   "url": "https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750?utm_source=Simplify&ref=Simplify"
@@ -622,11 +621,12 @@
   "url": "https://apply.workable.com/burford-capital/j/620DED398F/apply?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:caci-software-development-engineer-intern-remote-in-usa": {
+  "closed": "2026-12-22",
   "company": "CACI",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:caci-software-development-engineer-intern-remote-in-usa",
   "location": "Remote in USA",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Software Development/Engineer Intern",
   "url": "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752?utm_source=Simplify&ref=Simplify"
@@ -1143,6 +1143,16 @@
   "title": "Software Engineer Intern",
   "url": "https://workforcenow.adp.com/job?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=9200948422178_23&utm_source=Simplify&ref=Simplify"
  },
+ "list:SimplifyJobs/Summer2027-Internships:illinois-tool-works-software-development-intern-pennsylvania-delaware-washington-dc-vermont-connecticut-florida-new-hampshire-south-carolina-georgia-virginia-rhode-island-nyc-maryland-massachusetts-north-carolina-new-jersey-louisiana": {
+  "company": "Illinois Tool Works",
+  "first_seen": "2026-12-22",
+  "id": "list:SimplifyJobs/Summer2027-Internships:illinois-tool-works-software-development-intern-pennsylvania-delaware-washington-dc-vermont-connecticut-florida-new-hampshire-south-carolina-georgia-virginia-rhode-island-nyc-maryland-massachusetts-north-carolina-new-jersey-louisiana",
+  "location": "Pennsylvania, Delaware, Washington, DC, Vermont, Connecticut, Florida, New Hampshire, South Carolina, Georgia, Virginia, Rhode Island, NYC, Maryland, Massachusetts, North Carolina, New Jersey, Louisiana",
+  "open": true,
+  "posted": "",
+  "title": "Software Development Intern",
+  "url": "https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781?utm_source=Simplify&ref=Simplify"
+ },
  "list:SimplifyJobs/Summer2027-Internships:imc-trading-research-analyst-intern-chicago-il": {
   "company": "IMC Trading",
   "first_seen": "2026-12-19",
@@ -1204,11 +1214,12 @@
   "url": "https://intercept.bamboohr.com/careers/49/?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:intercontinental-exchange-index-analyst-intern-nyc": {
+  "closed": "2026-12-22",
   "company": "Intercontinental Exchange",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:intercontinental-exchange-index-analyst-intern-nyc",
   "location": "NYC",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Index Analyst Intern",
   "url": "https://ice.jibeapply.com/jobs/14100?icims=1&utm_source=Simplify&ref=Simplify"
@@ -1928,6 +1939,16 @@
   "title": "SoC Engineering Intern",
   "url": "https://qualcomm.eightfold.ai/careers/job/446721914045?utm_source=Simplify&ref=Simplify"
  },
+ "list:SimplifyJobs/Summer2027-Internships:rally-assets-impact-analyst-intern-two-positions-available-toronto-on-canada": {
+  "company": "Rally Assets",
+  "first_seen": "2026-12-22",
+  "id": "list:SimplifyJobs/Summer2027-Internships:rally-assets-impact-analyst-intern-two-positions-available-toronto-on-canada",
+  "location": "Toronto, ON, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Impact Analyst Intern - Two positions available",
+  "url": "https://rallyassets.bamboohr.com/careers/77/?utm_source=Simplify&ref=Simplify"
+ },
  "list:SimplifyJobs/Summer2027-Internships:revantage-corporate-services-insurance-technology-ai-analytics-intern-dallas-tx-chicago-il": {
   "company": "Revantage Corporate Services",
   "first_seen": "2026-12-19",
@@ -2102,6 +2123,16 @@
   "title": "Credit Modeling & Methodology Intern",
   "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582?utm_source=Simplify&ref=Simplify"
  },
+ "list:SimplifyJobs/Summer2027-Internships:royal-bank-of-canada-data-analyst-co-op-ai-analytics-automation-toronto-on-canada": {
+  "company": "Royal Bank of Canada",
+  "first_seen": "2026-12-22",
+  "id": "list:SimplifyJobs/Summer2027-Internships:royal-bank-of-canada-data-analyst-co-op-ai-analytics-automation-toronto-on-canada",
+  "location": "Toronto, ON, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Data Analyst Co-op - AI Analytics, Automation",
+  "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Data-Analyst-Treasury-Data--AI-Analytics--and-Automation--8-Months-_R-0000195931?utm_source=Simplify&ref=Simplify"
+ },
  "list:SimplifyJobs/Summer2027-Internships:royal-bank-of-canada-data-analyst-co-op-intern-toronto-on-canada": {
   "company": "Royal Bank of Canada",
   "first_seen": "2026-12-19",
@@ -2211,6 +2242,16 @@
   "posted": "",
   "title": "Developer Co-op - Software Developer",
   "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Software-Developer--4-8-Months_R-0000194849-1?utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:royal-bank-of-canada-financial-crimes-reporting-intern-toronto-on-canada": {
+  "company": "Royal Bank of Canada",
+  "first_seen": "2026-12-22",
+  "id": "list:SimplifyJobs/Summer2027-Internships:royal-bank-of-canada-financial-crimes-reporting-intern-toronto-on-canada",
+  "location": "Toronto, ON, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Financial Crimes Reporting Intern",
+  "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027---GRM--Financial-Crimes-Reporting-Intern--4-months-_R-0000195925-1?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:royal-bank-of-canada-genai-engineer-co-op-toronto-on-canada": {
   "company": "Royal Bank of Canada",
@@ -2604,6 +2645,16 @@
   "title": "Data Analyst Intern",
   "url": "https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10361?utm_source=Simplify&ref=Simplify"
  },
+ "list:SimplifyJobs/Summer2027-Internships:sun-life-data-analyst-intern-montreal-qc-canada-toronto-on-canada-waterloo-on-canada": {
+  "company": "Sun Life",
+  "first_seen": "2026-12-22",
+  "id": "list:SimplifyJobs/Summer2027-Internships:sun-life-data-analyst-intern-montreal-qc-canada-toronto-on-canada-waterloo-on-canada",
+  "location": "Montreal, QC, Canada, Toronto, ON, Canada, Waterloo, ON, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Data Analyst Intern",
+  "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313?utm_source=Simplify&ref=Simplify"
+ },
  "list:SimplifyJobs/Summer2027-Internships:synopsys-ai-engineering-intern-mississauga-on-canada": {
   "company": "Synopsys",
   "first_seen": "2026-12-19",
@@ -2623,6 +2674,16 @@
   "posted": "",
   "title": "Index Analyst Intern",
   "url": "https://jobs.lever.co/syntax/75c16db8-4cfd-4d7c-98b0-c9153e2034fe/apply?utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:techo-bloc-data-management-intern-operations-saint-hubert-longueuil-qc-canada": {
+  "company": "Techo-Bloc",
+  "first_seen": "2026-12-22",
+  "id": "list:SimplifyJobs/Summer2027-Internships:techo-bloc-data-management-intern-operations-saint-hubert-longueuil-qc-canada",
+  "location": "Saint-Hubert, Longueuil, QC, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Data Management Intern - Operations",
+  "url": "https://jobs.smartrecruiters.com/techo-bloc/744000168564360?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:telus-digital-software-engineering-intern-co-op-vancouver-bc-canada": {
   "closed": "2026-12-22",
@@ -5046,6 +5107,16 @@
   "title": "Network Site Design Intern",
   "url": "https://go.vansh.nyc/ea?s=y"
  },
+ "list:vanshb03/Summer2027-Internships:lockheed-martin-ai-factory-apps-intern-remote-united-states": {
+  "company": "Lockheed Martin",
+  "first_seen": "2026-12-22",
+  "id": "list:vanshb03/Summer2027-Internships:lockheed-martin-ai-factory-apps-intern-remote-united-states",
+  "location": "Remote, United States",
+  "open": true,
+  "posted": "",
+  "title": "AI Factory Apps Intern",
+  "url": "https://go.vansh.nyc/27C?s=y"
+ },
  "list:vanshb03/Summer2027-Internships:lockheed-martin-data-engineer-intern-remote-united-states": {
   "company": "Lockheed Martin",
   "first_seen": "2026-12-19",
@@ -5695,6 +5766,26 @@
   "posted": "",
   "title": "Strategic Analysis & Forecasting Intern",
   "url": "https://go.vansh.nyc/23m?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:precision-drilling-corporation-data-developer-intern-calgary-canada": {
+  "company": "Precision Drilling Corporation",
+  "first_seen": "2026-12-22",
+  "id": "list:vanshb03/Summer2027-Internships:precision-drilling-corporation-data-developer-intern-calgary-canada",
+  "location": "Calgary, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Data Developer Intern",
+  "url": "https://go.vansh.nyc/27A?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:precision-drilling-corporation-software-engineering-intern-nisku-canada": {
+  "company": "Precision Drilling Corporation",
+  "first_seen": "2026-12-22",
+  "id": "list:vanshb03/Summer2027-Internships:precision-drilling-corporation-software-engineering-intern-nisku-canada",
+  "location": "Nisku, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Software Engineering Intern",
+  "url": "https://go.vansh.nyc/27B?s=y"
  },
  "list:vanshb03/Summer2027-Internships:pricewaterhousecoopers-pwc-data-engineering-intern-state-and-local-tax-salt-rosemont-il-dallas-tx-chicago-il-washington-dc-new-york-ny-houston-tx": {
   "company": "PricewaterhouseCoopers (PwC)",

@@ -361,11 +361,12 @@
   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Ottawa/Product-Engineering--Prod-Dev--Intern_R267447?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:arup-geospatial-digital-consulting-intern-nyc": {
+  "closed": "2026-12-23",
   "company": "Arup",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:arup-geospatial-digital-consulting-intern-nyc",
   "location": "NYC",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Geospatial Digital Consulting Intern",
   "url": "https://arupjobs.taleo.net/careersection/ex/jobdetail.ftl?job=NEW0002B2&utm_source=Simplify&ref=Simplify"
@@ -549,6 +550,16 @@
   "posted": "",
   "title": "Research Intern",
   "url": "https://jobs.ashbyhq.com/basis-research/efc50ca5-c190-4ef7-ab8a-6b7310b5dd0c/application?embed=true&utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:bdo-canada-technical-consulting-co-op-intern-multiple-teams-toronto-on-canada-calgary-ab-canada-oakville-on-canada-ottawa-on-canada-vancouver-bc-canada-halifax-regional-municipality-ns-canada": {
+  "company": "BDO Canada",
+  "first_seen": "2026-12-23",
+  "id": "list:SimplifyJobs/Summer2027-Internships:bdo-canada-technical-consulting-co-op-intern-multiple-teams-toronto-on-canada-calgary-ab-canada-oakville-on-canada-ottawa-on-canada-vancouver-bc-canada-halifax-regional-municipality-ns-canada",
+  "location": "Toronto, ON, Canada, Calgary, AB, Canada, Oakville, ON, Canada, Ottawa, ON, Canada, Vancouver, BC, Canada, Halifax Regional Municipality, NS, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Technical Consulting Co-op Intern - Multiple Teams",
+  "url": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:biogen-real-world-data-analytics-intern-remote-in-usa": {
   "company": "Biogen",
@@ -1496,21 +1507,23 @@
   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Ottawa-Canada/Digital-IC-Design-Intern----BS-MS--Co-Op-2027_2605648?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:mastercard-software-engineer-intern-toronto-on-canada": {
+  "closed": "2026-12-23",
   "company": "Mastercard",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:mastercard-software-engineer-intern-toronto-on-canada",
   "location": "Toronto, ON, Canada",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Software Engineer Intern",
   "url": "https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:mastercard-software-engineer-intern-vancouver-bc-canada": {
+  "closed": "2026-12-23",
   "company": "Mastercard",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:mastercard-software-engineer-intern-vancouver-bc-canada",
   "location": "Vancouver, BC, Canada",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Software Engineer Intern",
   "url": "https://mastercard.wd1.myworkdayjobs.com/Campus/job/Vancouver-Canada/Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620?utm_source=Simplify&ref=Simplify"
@@ -1766,6 +1779,16 @@
   "posted": "",
   "title": "Business & Data Analytics Intern",
   "url": "https://jobs.jobvite.com/panynj/job/on9dBfw4?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:port-authority-ny-nj-roadside-tolling-and-data-analytics-intern-nyc": {
+  "company": "Port Authority NY NJ",
+  "first_seen": "2026-12-23",
+  "id": "list:SimplifyJobs/Summer2027-Internships:port-authority-ny-nj-roadside-tolling-and-data-analytics-intern-nyc",
+  "location": "NYC",
+  "open": true,
+  "posted": "",
+  "title": "Roadside Tolling and Data Analytics Intern",
+  "url": "https://jobs.jobvite.com/panynj/job/oaMeBfwv?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:port-authority-ny-nj-summer-intern-data-analytics-business-intelligence-nyc": {
   "company": "Port Authority NY NJ",
@@ -2734,6 +2757,16 @@
   "posted": "",
   "title": "Index Analyst Intern",
   "url": "https://jobs.lever.co/syntax/75c16db8-4cfd-4d7c-98b0-c9153e2034fe/apply?utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:tarte-cosmetics-product-development-intern-nyc": {
+  "company": "tarte cosmetics",
+  "first_seen": "2026-12-23",
+  "id": "list:SimplifyJobs/Summer2027-Internships:tarte-cosmetics-product-development-intern-nyc",
+  "location": "NYC",
+  "open": true,
+  "posted": "",
+  "title": "Product Development Intern",
+  "url": "https://apply.workable.com/tarte-inc/j/5A398C1AC3/apply?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:techo-bloc-data-management-intern-operations-saint-hubert-longueuil-qc-canada": {
   "company": "Techo-Bloc",
@@ -4139,11 +4172,12 @@
   "url": "https://go.vansh.nyc/1Ju?s=y"
  },
  "list:vanshb03/Summer2027-Internships:colonist-product-developer-intern-remote-united-states-canada": {
+  "closed": "2026-12-23",
   "company": "Colonist",
   "first_seen": "2026-12-19",
   "id": "list:vanshb03/Summer2027-Internships:colonist-product-developer-intern-remote-united-states-canada",
   "location": "Remote, United States, Canada",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Product Developer Intern",
   "url": "https://go.vansh.nyc/1ek?s=y"
@@ -5070,14 +5104,25 @@
   "url": "https://go.vansh.nyc/3t?s=y"
  },
  "list:vanshb03/Summer2027-Internships:kepler-communications-inc-embedded-software-engineering-intern-toronto-canada": {
+  "closed": "2026-12-23",
   "company": "Kepler Communications Inc.",
   "first_seen": "2026-12-23",
   "id": "list:vanshb03/Summer2027-Internships:kepler-communications-inc-embedded-software-engineering-intern-toronto-canada",
   "location": "Toronto, Canada",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Embedded Software Engineering Intern",
   "url": "https://go.vansh.nyc/27O?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:kepler-communications-inc-guidance-navigation-and-control-gnc-software-intern-toronto-canada": {
+  "company": "Kepler Communications Inc.",
+  "first_seen": "2026-12-23",
+  "id": "list:vanshb03/Summer2027-Internships:kepler-communications-inc-guidance-navigation-and-control-gnc-software-intern-toronto-canada",
+  "location": "Toronto, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Guidance, Navigation and Control (GNC) Software Intern",
+  "url": "https://go.vansh.nyc/28w?s=y"
  },
  "list:vanshb03/Summer2027-Internships:keyfactor-software-development-intern-analytics-ai-remote-united-states": {
   "company": "Keyfactor",
@@ -5308,6 +5353,16 @@
   "posted": "",
   "title": "AI Development Intern, Data Services",
   "url": "https://go.vansh.nyc/1V0?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:mastercard-software-engineer-intern-vancouver-canada": {
+  "company": "Mastercard",
+  "first_seen": "2026-12-23",
+  "id": "list:vanshb03/Summer2027-Internships:mastercard-software-engineer-intern-vancouver-canada",
+  "location": "Vancouver, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Software Engineer Intern",
+  "url": "https://go.vansh.nyc/20d?s=y"
  },
  "list:vanshb03/Summer2027-Internships:member-solutions-software-developer-intern-markham-canada-remote-canada": {
   "company": "Member Solutions",
@@ -5689,6 +5744,16 @@
   "title": "Software Engineer Intern",
   "url": "https://go.vansh.nyc/1hw?s=y"
  },
+ "list:vanshb03/Summer2027-Internships:pcl-construction-student-ai-developer-intern-edmonton-canada": {
+  "company": "PCL Construction",
+  "first_seen": "2026-12-23",
+  "id": "list:vanshb03/Summer2027-Internships:pcl-construction-student-ai-developer-intern-edmonton-canada",
+  "location": "Edmonton, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Student AI Developer Intern",
+  "url": "https://go.vansh.nyc/28x?s=y"
+ },
  "list:vanshb03/Summer2027-Internships:pdt-partners-software-engineering-intern-new-york-ny": {
   "company": "PDT Partners",
   "first_seen": "2026-12-19",
@@ -5890,11 +5955,12 @@
   "url": "https://go.vansh.nyc/244?s=y"
  },
  "list:vanshb03/Summer2027-Internships:prospect-equities-backend-frontend-developer-intern-chicago-il": {
+  "closed": "2026-12-23",
   "company": "Prospect Equities",
   "first_seen": "2026-12-19",
   "id": "list:vanshb03/Summer2027-Internships:prospect-equities-backend-frontend-developer-intern-chicago-il",
   "location": "Chicago, IL",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Backend / Frontend Developer Intern",
   "url": "https://go.vansh.nyc/1ia?s=y"

@@ -1,19 +1,24 @@
 # Job radar
 
-Last checked 2026-12-23 14:01 UTC. **697** open postings match, **697** first seen in the last 7 days.
+Last checked 2026-12-23 23:12 UTC. **697** open postings match, **697** first seen in the last 7 days.
 
 ## New in the last 7 days
 
 | Company | Role | Location | First seen |
 |---|---|---|---|
+| tarte cosmetics | [Product Development Intern](https://apply.workable.com/tarte-inc/j/5A398C1AC3/apply?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-23 |
 | Rio Tinto | [Data Engineer Intern](https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056?utm_source=Simplify&ref=Simplify) | Montreal, QC, Canada, Labrador City, NL, Canada, Sept-Iles, QC, Canada | 2026-12-23 |
 | Port Authority NY NJ | [Summer Intern - Tunnel, Bridges, And Terminals, Revenue and Recovery](https://jobs.jobvite.com/panynj/job/otOeBfwQ?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-23 |
+| Port Authority NY NJ | [Roadside Tolling and Data Analytics Intern](https://jobs.jobvite.com/panynj/job/oaMeBfwv?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-23 |
+| PCL Construction | [Student AI Developer Intern](https://go.vansh.nyc/28x?s=y) | Edmonton, Canada | 2026-12-23 |
+| Mastercard | [Software Engineer Intern](https://go.vansh.nyc/20d?s=y) | Vancouver, Canada | 2026-12-23 |
 | Leidos | [AI/Automation Development Intern, Assessment & Authorization](https://go.vansh.nyc/27Q?s=y) | Remote, United States | 2026-12-23 |
-| Kepler Communications Inc. | [Embedded Software Engineering Intern](https://go.vansh.nyc/27O?s=y) | Toronto, Canada | 2026-12-23 |
+| Kepler Communications Inc. | [Guidance, Navigation and Control (GNC) Software Intern](https://go.vansh.nyc/28w?s=y) | Toronto, Canada | 2026-12-23 |
 | Infleqtion | [Quantum Software Intern](https://apply.workable.com/infleqtion/j/EB77DE8198/apply?utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-12-23 |
 | Encepta | [Data Architecture Co-op](https://encepta.bamboohr.com/careers/190/?utm_source=Simplify&ref=Simplify) | Burnaby, BC, Canada | 2026-12-23 |
 | Chubb | [Summer Intern - Analytics](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746?utm_source=Simplify&ref=Simplify) | Markham, ON, Canada | 2026-12-23 |
 | CYLNDR Studios | [Junior Developer Intern](https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153?utm_source=Simplify&ref=Simplify) | Durham, NC, NYC | 2026-12-23 |
+| BDO Canada | [Technical Consulting Co-op Intern - Multiple Teams](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada, Calgary, AB, Canada, Oakville, ON, Canada, Ottawa, ON, Canada, Vancouver, BC, Canada, Halifax Regional Municipality, NS, Canada | 2026-12-23 |
 | Techo-Bloc | [Data Management Intern - Operations](https://jobs.smartrecruiters.com/techo-bloc/744000168564360?utm_source=Simplify&ref=Simplify) | Saint-Hubert, Longueuil, QC, Canada | 2026-12-22 |
 | Sun Life | [Data Analyst Intern](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313?utm_source=Simplify&ref=Simplify) | Montreal, QC, Canada, Toronto, ON, Canada, Waterloo, ON, Canada | 2026-12-22 |
 | Seagate Technology | [Software Engineer Intern - Edge Engineering, Client Software](https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Bloomington, MN, Fremont, CA, Shakopee, MN, Remote in USA, Longmont, CO, Edina, MN | 2026-12-22 |
@@ -281,7 +286,6 @@ Last checked 2026-12-23 14:01 UTC. **697** open postings match, **697** first se
 | Q-Block Computing | [Embedded Systems Developer Intern](https://go.vansh.nyc/1Bd?s=y) | Ottawa, Canada | 2026-12-19 |
 | Publicis Groupe | [Software Engineering Intern](https://go.vansh.nyc/1P3?s=y) | Chicago, IL | 2026-12-19 |
 | Publicis Groupe | [Identity Analytics Intern](https://publicisgroupe.jibeapply.com/jobs/182970?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-12-19 |
-| Prospect Equities | [Backend / Frontend Developer Intern](https://go.vansh.nyc/1ia?s=y) | Chicago, IL | 2026-12-19 |
 | Prophet | [Software Engineer Intern, AI Foundry & Digital Growth](https://go.vansh.nyc/244?s=y) | New York, NY | 2026-12-19 |
 | Proofpoint | [Software Engineer Intern](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada, Pittsburgh, PA, Draper, UT | 2026-12-19 |
 | Proofpoint | [AI Integration Intern](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Toronto-Canada/AI-Integration-Intern_R15131?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
@@ -367,8 +371,6 @@ Last checked 2026-12-23 14:01 UTC. **697** open postings match, **697** first se
 | MerQube | [Financial Engineering Intern](https://job-boards.greenhouse.io/merqube/jobs/4734604006?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-19 |
 | Member Solutions | [Software Engineer Intern](https://go.vansh.nyc/1MV?s=y) | Remote, United States | 2026-12-19 |
 | Member Solutions | [Software Developer Intern](https://go.vansh.nyc/SK?s=y) | Markham, Canada, Remote, Canada | 2026-12-19 |
-| Mastercard | [Software Engineer Intern](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Vancouver-Canada/Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620?utm_source=Simplify&ref=Simplify) | Vancouver, BC, Canada | 2026-12-19 |
-| Mastercard | [Software Engineer Intern](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
 | Marvell | [Digital IC Design Intern Co-op - BS/MS](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Ottawa-Canada/Digital-IC-Design-Intern----BS-MS--Co-Op-2027_2605648?utm_source=Simplify&ref=Simplify) | Ottawa, ON, Canada | 2026-12-19 |
 | Marvell | [Analog Layout Intern Co-op](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Vancouver-Canada/Analog-Layout-Intern---BS---Co-Op-2027_2605773?utm_source=Simplify&ref=Simplify) | Vancouver, BC, Canada | 2026-12-19 |
 | Marmon Holdings | [ERP Data Reporting Intern](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462?utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-12-19 |
@@ -532,7 +534,6 @@ Last checked 2026-12-23 14:01 UTC. **697** open postings match, **697** first se
 | Courier Health | [Software Engineer Intern](https://go.vansh.nyc/FG?s=y) | New York, NY | 2026-12-19 |
 | Constellation Brands | [Data and AI Enablement Intern](https://go.vansh.nyc/1Bp?s=y) | Rochester, NY, Chicago, IL | 2026-12-19 |
 | Constellation Brands | [AI Innovation Intern](https://go.vansh.nyc/1iF?s=y) | Rochester, NY, Chicago, IL | 2026-12-19 |
-| Colonist | [Product Developer Intern](https://go.vansh.nyc/1ek?s=y) | Remote, United States, Canada | 2026-12-19 |
 | Coinbase | [Security Engineer Intern](https://go.vansh.nyc/1Ju?s=y) | New York, NY | 2026-12-19 |
 | Coinbase | [Forward Deployed Engineer Intern, HR Technology](https://go.vansh.nyc/Gv?s=y) | New York, NY | 2026-12-19 |
 | City of Woodstock | [GIS Co-op](https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies?utm_source=Simplify&ref=Simplify) | Woodstock, ON, Canada | 2026-12-19 |
@@ -657,7 +658,6 @@ Last checked 2026-12-23 14:01 UTC. **697** open postings match, **697** first se
 | Astera Labs | [Design Verification Engineer Intern](https://go.vansh.nyc/Fg?s=y) | Toronto, Canada | 2026-12-19 |
 | Assurant | [Software Engineer Intern](https://go.vansh.nyc/Cf?s=y) | Miami, FL, Chicago, IL, Atlanta, GA | 2026-12-19 |
 | Asana | [Software Engineer Intern](https://go.vansh.nyc/1Xk?s=y) | Vancouver, Canada | 2026-12-19 |
-| Arup | [Geospatial Digital Consulting Intern](https://arupjobs.taleo.net/careersection/ex/jobdetail.ftl?job=NEW0002B2&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-19 |
 | Ardian | [Data Scientist Intern](https://go.vansh.nyc/9B?s=y) | New York, NY | 2026-12-19 |
 | Arcesium | [Technology Operations Intern](https://go.vansh.nyc/1vQ?s=y) | New York, NY | 2026-12-19 |
 | Arcesium | [Infrastructure Engineer Intern](https://go.vansh.nyc/ga?s=y) | New York, NY | 2026-12-19 |

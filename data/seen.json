@@ -3847,11 +3847,12 @@
   "url": "https://go.vansh.nyc/1y1?s=y"
  },
  "list:vanshb03/Summer2027-Internships:capula-trading-and-research-intern-new-york-ny": {
+  "closed": "2026-12-23",
   "company": "Capula",
   "first_seen": "2026-12-19",
   "id": "list:vanshb03/Summer2027-Internships:capula-trading-and-research-intern-new-york-ny",
   "location": "New York, NY",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Trading and Research Intern",
   "url": "https://go.vansh.nyc/1S9?s=y"
@@ -4057,11 +4058,12 @@
   "url": "https://go.vansh.nyc/3a?s=y"
  },
  "list:vanshb03/Summer2027-Internships:citco-software-engineer-intern-toronto-on-canada": {
+  "closed": "2026-12-23",
   "company": "Citco",
   "first_seen": "2026-12-19",
   "id": "list:vanshb03/Summer2027-Internships:citco-software-engineer-intern-toronto-on-canada",
   "location": "Toronto, ON, Canada",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Software Engineer Intern",
   "url": "https://go.vansh.nyc/ca?s=y"

@@ -1,6 +1,6 @@
 # Job radar
 
-Last checked 2026-12-23 06:13 UTC. **699** open postings match, **699** first seen in the last 7 days.
+Last checked 2026-12-23 14:01 UTC. **697** open postings match, **697** first seen in the last 7 days.
 
 ## New in the last 7 days
 
@@ -538,7 +538,6 @@ Last checked 2026-12-23 06:13 UTC. **699** open postings match, **699** first se
 | City of Woodstock | [GIS Co-op](https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies?utm_source=Simplify&ref=Simplify) | Woodstock, ON, Canada | 2026-12-19 |
 | City of New York | [Business Analyst Intern, QA College Aide](https://go.vansh.nyc/1YJ?s=y) | New York, NY | 2026-12-19 |
 | Citi | [Markets Analyst Intern, Quantitative Analysis](https://go.vansh.nyc/1LL?s=y) | New York, NY | 2026-12-19 |
-| Citco | [Software Engineer Intern](https://go.vansh.nyc/ca?s=y) | Toronto, ON, Canada | 2026-12-19 |
 | Citadel | [Software Engineer Intern](https://go.vansh.nyc/3a?s=y) | New York, NY, Greenwich, CT, Miami, FL, Houston, TX | 2026-12-19 |
 | Cisive | [Software Developer Intern](https://go.vansh.nyc/SB?s=y) | Remote, United States | 2026-12-19 |
 | Chicago White Sox | [Research & Development Intern](https://go.vansh.nyc/1Sx?s=y) | Chicago, IL | 2026-12-19 |
@@ -558,7 +557,6 @@ Last checked 2026-12-23 06:13 UTC. **699** open postings match, **699** first se
 | Celestica | [AI Agent Developer and Sales Enablement Intern](https://go.vansh.nyc/1QW?s=y) | Remote, Canada | 2026-12-19 |
 | Cboe Global Markets | [Linux Engineer Intern](https://go.vansh.nyc/W4?s=y) | Chicago, IL, Kansas City, MO, New York, NY | 2026-12-19 |
 | CareSource | [AI Healthcare Operations Intern](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-19 |
-| Capula | [Trading and Research Intern](https://go.vansh.nyc/1S9?s=y) | New York, NY | 2026-12-19 |
 | Capital de Recherche Tower | [Software Developer Intern](https://go.vansh.nyc/1t0?s=y) | Montreal, Canada | 2026-12-19 |
 | Capital de Recherche Tower | [Machine Learning Intern](https://go.vansh.nyc/1te?s=y) | Montreal, Canada | 2026-12-19 |
 | Capital Power | [Data Science Intern](https://go.vansh.nyc/1y1?s=y) | Edmonton, Canada | 2026-12-19 |

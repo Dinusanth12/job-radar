@@ -1,11 +1,19 @@
 # Job radar
 
-Last checked 2026-12-22 23:16 UTC. **691** open postings match, **691** first seen in the last 7 days.
+Last checked 2026-12-23 06:13 UTC. **699** open postings match, **699** first seen in the last 7 days.
 
 ## New in the last 7 days
 
 | Company | Role | Location | First seen |
 |---|---|---|---|
+| Rio Tinto | [Data Engineer Intern](https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056?utm_source=Simplify&ref=Simplify) | Montreal, QC, Canada, Labrador City, NL, Canada, Sept-Iles, QC, Canada | 2026-12-23 |
+| Port Authority NY NJ | [Summer Intern - Tunnel, Bridges, And Terminals, Revenue and Recovery](https://jobs.jobvite.com/panynj/job/otOeBfwQ?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-23 |
+| Leidos | [AI/Automation Development Intern, Assessment & Authorization](https://go.vansh.nyc/27Q?s=y) | Remote, United States | 2026-12-23 |
+| Kepler Communications Inc. | [Embedded Software Engineering Intern](https://go.vansh.nyc/27O?s=y) | Toronto, Canada | 2026-12-23 |
+| Infleqtion | [Quantum Software Intern](https://apply.workable.com/infleqtion/j/EB77DE8198/apply?utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-12-23 |
+| Encepta | [Data Architecture Co-op](https://encepta.bamboohr.com/careers/190/?utm_source=Simplify&ref=Simplify) | Burnaby, BC, Canada | 2026-12-23 |
+| Chubb | [Summer Intern - Analytics](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746?utm_source=Simplify&ref=Simplify) | Markham, ON, Canada | 2026-12-23 |
+| CYLNDR Studios | [Junior Developer Intern](https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153?utm_source=Simplify&ref=Simplify) | Durham, NC, NYC | 2026-12-23 |
 | Techo-Bloc | [Data Management Intern - Operations](https://jobs.smartrecruiters.com/techo-bloc/744000168564360?utm_source=Simplify&ref=Simplify) | Saint-Hubert, Longueuil, QC, Canada | 2026-12-22 |
 | Sun Life | [Data Analyst Intern](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313?utm_source=Simplify&ref=Simplify) | Montreal, QC, Canada, Toronto, ON, Canada, Waterloo, ON, Canada | 2026-12-22 |
 | Seagate Technology | [Software Engineer Intern - Edge Engineering, Client Software](https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Bloomington, MN, Fremont, CA, Shakopee, MN, Remote in USA, Longmont, CO, Edina, MN | 2026-12-22 |

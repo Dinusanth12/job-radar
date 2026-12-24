@@ -1,12 +1,13 @@
 # Job radar
 
-Last checked 2026-12-24 06:20 UTC. **704** open postings match, **704** first seen in the last 7 days.
+Last checked 2026-12-24 18:54 UTC. **704** open postings match, **704** first seen in the last 7 days.
 
 ## New in the last 7 days
 
 | Company | Role | Location | First seen |
 |---|---|---|---|
 | TD Synnex | [AI Pioneer Intern](https://go.vansh.nyc/28E?s=y) | Mississauga, Canada | 2026-12-24 |
+| Synopsys | [AI Engineering Intern](https://go.vansh.nyc/22B?s=y) | Mississauga, Canada | 2026-12-24 |
 | Silna Health | [AI Deployment Analyst Intern](https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-24 |
 | OceanX | [Ocean Data Applications Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301906004?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-24 |
 | OceanX | [Data & AI Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301295004?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-24 |
@@ -139,7 +140,6 @@ Last checked 2026-12-24 06:20 UTC. **704** open postings match, **704** first se
 | Syntax | [Index Analyst Intern](https://jobs.lever.co/syntax/75c16db8-4cfd-4d7c-98b0-c9153e2034fe/apply?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-19 |
 | Synopsys | [Technical Engineer Intern](https://go.vansh.nyc/10b?s=y) | Ottawa, Canada | 2026-12-19 |
 | Synopsys | [Engineering Documentation and AI Automation Co-op](https://go.vansh.nyc/1uz?s=y) | Nepean, Canada | 2026-12-19 |
-| Synopsys | [AI Engineering Intern](https://synopsys.avature.net/careers/JobDetail/20043?utm_source=Simplify&ref=Simplify) | Mississauga, ON, Canada | 2026-12-19 |
 | Superhuman | [Machine Learning Research Intern](https://go.vansh.nyc/22L?s=y) | Toronto, Canada, New York, NY | 2026-12-19 |
 | Subtotal | [Software Engineer Intern](https://go.vansh.nyc/Yc?s=y) | Remote, United States | 2026-12-19 |
 | Standard Aero | [Data Analyst Intern](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10361?utm_source=Simplify&ref=Simplify) | Winnipeg, MB, Canada | 2026-12-19 |

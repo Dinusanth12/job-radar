@@ -2799,11 +2799,12 @@
   "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:synopsys-ai-engineering-intern-mississauga-on-canada": {
+  "closed": "2026-12-24",
   "company": "Synopsys",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:synopsys-ai-engineering-intern-mississauga-on-canada",
   "location": "Mississauga, ON, Canada",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "AI Engineering Intern",
   "url": "https://synopsys.avature.net/careers/JobDetail/20043?utm_source=Simplify&ref=Simplify"
@@ -6824,6 +6825,16 @@
   "posted": "",
   "title": "Machine Learning Research Intern",
   "url": "https://go.vansh.nyc/22L?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:synopsys-ai-engineering-intern-mississauga-canada": {
+  "company": "Synopsys",
+  "first_seen": "2026-12-24",
+  "id": "list:vanshb03/Summer2027-Internships:synopsys-ai-engineering-intern-mississauga-canada",
+  "location": "Mississauga, Canada",
+  "open": true,
+  "posted": "",
+  "title": "AI Engineering Intern",
+  "url": "https://go.vansh.nyc/22B?s=y"
  },
  "list:vanshb03/Summer2027-Internships:synopsys-engineering-documentation-and-ai-automation-co-op-nepean-canada": {
   "company": "Synopsys",

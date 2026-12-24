@@ -1,11 +1,18 @@
 # Job radar
 
-Last checked 2026-12-23 23:12 UTC. **697** open postings match, **697** first seen in the last 7 days.
+Last checked 2026-12-24 06:20 UTC. **704** open postings match, **704** first seen in the last 7 days.
 
 ## New in the last 7 days
 
 | Company | Role | Location | First seen |
 |---|---|---|---|
+| TD Synnex | [AI Pioneer Intern](https://go.vansh.nyc/28E?s=y) | Mississauga, Canada | 2026-12-24 |
+| Silna Health | [AI Deployment Analyst Intern](https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-24 |
+| OceanX | [Ocean Data Applications Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301906004?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-24 |
+| OceanX | [Data & AI Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301295004?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-24 |
+| Metropolitan Transportation Authority | [Ridership Analysis Modeling Intern](https://jobs.jobvite.com/metropolitantransportationauthority/job/oqTfBfwT?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-24 |
+| Kepler Communications | [Guidance, Navigation and Control Software Intern](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307/apply?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-24 |
+| Connor, Clark & Lunn Financial Group | [Investment Data Architecture Intern](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4566507009&utm_source=Simplify&ref=Simplify) | Vancouver, BC, Canada | 2026-12-24 |
 | tarte cosmetics | [Product Development Intern](https://apply.workable.com/tarte-inc/j/5A398C1AC3/apply?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-23 |
 | Rio Tinto | [Data Engineer Intern](https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056?utm_source=Simplify&ref=Simplify) | Montreal, QC, Canada, Labrador City, NL, Canada, Sept-Iles, QC, Canada | 2026-12-23 |
 | Port Authority NY NJ | [Summer Intern - Tunnel, Bridges, And Terminals, Revenue and Recovery](https://jobs.jobvite.com/panynj/job/otOeBfwQ?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-23 |

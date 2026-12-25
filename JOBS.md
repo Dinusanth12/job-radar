@@ -1,11 +1,14 @@
 # Job radar
 
-Last checked 2026-12-24 18:54 UTC. **704** open postings match, **704** first seen in the last 7 days.
+Last checked 2026-12-25 06:23 UTC. **705** open postings match, **705** first seen in the last 7 days.
 
 ## New in the last 7 days
 
 | Company | Role | Location | First seen |
 |---|---|---|---|
+| West Monroe | [Cybersecurity & Cloud and Infrastructure Consulting Intern](https://go.vansh.nyc/28T?s=y) | New York, NY | 2026-12-25 |
+| West Monroe | [Cybersecurity & Cloud and Infrastructure Consulting Intern](https://go.vansh.nyc/28V?s=y) | Chicago, IL | 2026-12-25 |
+| Type One Energy | [Computational Physicist Intern](https://ats.rippling.com/type-one-energy-group/jobs/ac9de477-1d3e-4581-85cb-6b8188da7554?utm_source=Simplify&ref=Simplify) | Vancouver, BC, Canada | 2026-12-25 |
 | TD Synnex | [AI Pioneer Intern](https://go.vansh.nyc/28E?s=y) | Mississauga, Canada | 2026-12-24 |
 | Synopsys | [AI Engineering Intern](https://go.vansh.nyc/22B?s=y) | Mississauga, Canada | 2026-12-24 |
 | Silna Health | [AI Deployment Analyst Intern](https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-24 |
@@ -484,7 +487,6 @@ Last checked 2026-12-24 18:54 UTC. **704** open postings match, **704** first se
 | Geneva Trading | [Systems Support Analyst Intern](https://job-boards.greenhouse.io/genevatrading/jobs/5242246007) | Chicago Office | 2026-12-19 |
 | Geneva Trading | [Python Developer Intern](https://job-boards.greenhouse.io/genevatrading/jobs/5242196007) | Chicago Office | 2026-12-19 |
 | General Intuition & Medal | [Technical Intern](https://go.vansh.nyc/12T?s=y) | New York, NY | 2026-12-19 |
-| Galaxy | [Risk Intern](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250062004?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-19 |
 | GEICO | [Software and AI Intern](https://go.vansh.nyc/222?s=y) | Palo Alto, CA, New York, NY, Bethesda, MD | 2026-12-19 |
 | Foot Locker | [Technology Intern, iOS Mobile Engineering](https://go.vansh.nyc/20p?s=y) | New York, NY | 2026-12-19 |
 | Foot Locker | [Technology Intern, Merchandising](https://go.vansh.nyc/20o?s=y) | New York, NY | 2026-12-19 |
@@ -656,7 +658,6 @@ Last checked 2026-12-24 18:54 UTC. **704** open postings match, **704** first se
 | BMO | [Junior Cybersecurity Intern](https://go.vansh.nyc/1NZ?s=y) | Toronto, Canada | 2026-12-19 |
 | BMO | [Database Analyst Co-op](https://go.vansh.nyc/1Mw?s=y) | Toronto, Canada | 2026-12-19 |
 | Atoms | [Software Engineer Intern](https://job-boards.greenhouse.io/cssmerge/jobs/8963704002?utm_source=Simplify&ref=Simplify) | Seattle, WA, SF, LA, NYC, Mountain View, CA | 2026-12-19 |
-| AtkinsRéalis | [Business Intelligence Intern - Digital](https://slihrms.wd3.myworkdayjobs.com/careers/job/CAQCMontral455-boul-Ren-Lvesque-Ouest/Stagiaire-en-intelligence-d-affaires--Digital_R-166691?utm_source=Simplify&ref=Simplify) | Montreal, QC, Canada | 2026-12-19 |
 | Astreya | [AI Infrastructure DC Design Intern](https://go.vansh.nyc/90?s=y) | Remote (US) | 2026-12-19 |
 | Astera Labs | [Physical Design Engineer Intern](https://go.vansh.nyc/Fq?s=y) | Toronto, Canada | 2026-12-19 |
 | Astera Labs | [Firmware Engineer Co-op](https://go.vansh.nyc/1uX?s=y) | Vancouver, Canada | 2026-12-19 |

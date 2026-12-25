@@ -382,11 +382,12 @@
   "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370&utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:atkinsr-alis-business-intelligence-intern-digital-montreal-qc-canada": {
+  "closed": "2026-12-25",
   "company": "AtkinsR\u00e9alis",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:atkinsr-alis-business-intelligence-intern-digital-montreal-qc-canada",
   "location": "Montreal, QC, Canada",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Business Intelligence Intern - Digital",
   "url": "https://slihrms.wd3.myworkdayjobs.com/careers/job/CAQCMontral455-boul-Ren-Lvesque-Ouest/Stagiaire-en-intelligence-d-affaires--Digital_R-166691?utm_source=Simplify&ref=Simplify"
@@ -994,11 +995,12 @@
   "url": "https://careers.footlocker.com/jobs/75800?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:galaxy-risk-intern-nyc": {
+  "closed": "2026-12-25",
   "company": "Galaxy",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:galaxy-risk-intern-nyc",
   "location": "NYC",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Risk Intern",
   "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250062004?utm_source=Simplify&ref=Simplify"
@@ -2949,6 +2951,16 @@
   "posted": "",
   "title": "GIS Intern",
   "url": "https://careers.trccompanies.com/jobs/28698?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:type-one-energy-computational-physicist-intern-vancouver-bc-canada": {
+  "company": "Type One Energy",
+  "first_seen": "2026-12-25",
+  "id": "list:SimplifyJobs/Summer2027-Internships:type-one-energy-computational-physicist-intern-vancouver-bc-canada",
+  "location": "Vancouver, BC, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Computational Physicist Intern",
+  "url": "https://ats.rippling.com/type-one-energy-group/jobs/ac9de477-1d3e-4581-85cb-6b8188da7554?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:underwriters-laboratories-data-science-intern-remote-in-usa": {
   "company": "Underwriters Laboratories",
@@ -7286,6 +7298,26 @@
   "posted": "",
   "title": "Full Stack Developer Intern",
   "url": "https://go.vansh.nyc/dZ?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:west-monroe-cybersecurity-cloud-and-infrastructure-consulting-intern-chicago-il": {
+  "company": "West Monroe",
+  "first_seen": "2026-12-25",
+  "id": "list:vanshb03/Summer2027-Internships:west-monroe-cybersecurity-cloud-and-infrastructure-consulting-intern-chicago-il",
+  "location": "Chicago, IL",
+  "open": true,
+  "posted": "",
+  "title": "Cybersecurity & Cloud and Infrastructure Consulting Intern",
+  "url": "https://go.vansh.nyc/28V?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:west-monroe-cybersecurity-cloud-and-infrastructure-consulting-intern-new-york-ny": {
+  "company": "West Monroe",
+  "first_seen": "2026-12-25",
+  "id": "list:vanshb03/Summer2027-Internships:west-monroe-cybersecurity-cloud-and-infrastructure-consulting-intern-new-york-ny",
+  "location": "New York, NY",
+  "open": true,
+  "posted": "",
+  "title": "Cybersecurity & Cloud and Infrastructure Consulting Intern",
+  "url": "https://go.vansh.nyc/28T?s=y"
  },
  "list:vanshb03/Summer2027-Internships:william-blair-agentic-ai-development-intern-chicago-il": {
   "company": "William Blair",

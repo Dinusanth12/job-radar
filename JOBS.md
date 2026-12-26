@@ -1,12 +1,14 @@
 # Job radar
 
-Last checked 2026-12-26 06:09 UTC. **742** open postings match, **94** first seen in the last 7 days.
+Last checked 2026-12-26 13:23 UTC. **764** open postings match, **116** first seen in the last 7 days.
 
 ## New in the last 7 days
 
 | Company | Role | Location | First seen |
 |---|---|---|---|
 | Township of Springwater | [Student – Information Technology/GIS Intern](https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3/OpportunityDetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad&utm_source=Simplify&ref=Simplify) | Minesing, ON, Canada | 2026-12-26 |
+| Take Two | [Data Intelligence Analyst Intern](https://job-boards.greenhouse.io/t2earlycareers/jobs/8494569?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-26 |
+| Take Two | [Analytics Intern](https://job-boards.greenhouse.io/t2earlycareers/jobs/8494689?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-26 |
 | Stellantis | [Planning Student Program Intern - Data Analytics](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300&utm_source=Simplify&ref=Simplify) | Auburn Hills, MI, Remote in USA | 2026-12-26 |
 | Stellantis | [North America Planning Student Program Intern - Feature Planning](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227188200&utm_source=Simplify&ref=Simplify) | Auburn Hills, MI, Remote in USA | 2026-12-26 |
 | Stellantis | [Brands Student Program Intern - Jeep](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227206500&utm_source=Simplify&ref=Simplify) | Auburn Hills, MI, Remote in USA | 2026-12-26 |
@@ -14,6 +16,17 @@ Last checked 2026-12-26 06:09 UTC. **742** open postings match, **94** first see
 | Siemens | [Software Development Intern - Simulation and Test Solutions](https://siemens.avature.net/en_US/externaljobs/JobDetail/531928?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-26 |
 | Siemens | [Infrastructure & Security Software Engineer Intern, Electronic Board Systems](https://go.vansh.nyc/29m?s=y) | Remote, United States | 2026-12-26 |
 | Siemens | [Infrastructure & Security Software Engineer Intern - Electronic Board Systems](https://siemens.avature.net/en_US/externaljobs/JobDetail/532871?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-26 |
+| Sargent & Lundy | [Software Engineer Intern - Summer 2027](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Software-Engineer-Intern--Summer-2027-_JR-2026-25889?utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-12-26 |
+| Sargent & Lundy | [AI & Automation Intern](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/AI---Automation-Intern--Summer-2027-_JR-2026-25986?utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-12-26 |
+| Price Industries | [Systems Assistant Intern](https://jobs.dayforcehcm.com/en-US/price/CANDIDATEPORTAL/jobs/5144?utm_source=Simplify&ref=Simplify) | Winnipeg, MB, Canada | 2026-12-26 |
+| Price Industries | [Embedded Systems Design Assistant Intern](https://jobs.dayforcehcm.com/en-US/price/CANDIDATEPORTAL/jobs/5168?utm_source=Simplify&ref=Simplify) | Winnipeg, MB, Canada | 2026-12-26 |
+| Price Industries | [Applications Assistant Intern](https://jobs.dayforcehcm.com/en-US/price/CANDIDATEPORTAL/jobs/5174?utm_source=Simplify&ref=Simplify) | Winnipeg, MB, Canada | 2026-12-26 |
+| Precision Drilling Corporation | [Rig Automation Software Engineer Intern](https://jobs.precisiondrilling.com/job/Nisku-Software-Engineering-Intern-AB-T9E-7Z4/1458747500/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Nisku, AB, Canada | 2026-12-26 |
+| Precision Drilling Corporation | [Energy & Emissions Intern](https://jobs.precisiondrilling.com/job/Calgary-Energy-&-Emissions-Intern-AB-T2P-1G1/1459884900/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Calgary, AB, Canada | 2026-12-26 |
+| Precision Drilling Corporation | [Drilling Engineering Intern](https://jobs.precisiondrilling.com/job/Calgary-Drilling-Engineering-Intern-AB-T2P-1G1/1458751000/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Calgary, AB, Canada | 2026-12-26 |
+| Precision Drilling Corporation | [Data Developer Intern](https://jobs.precisiondrilling.com/job/Calgary-Data-Developer-Intern-AB-T2P-1G1/1458745400/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Calgary, AB, Canada | 2026-12-26 |
+| National Basketball Players Association | [Player Operations, Research & Analytics Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6e4c144-c430-43ec-afea-c5b61d6b649d&jobId=9200918090081_12&requisitionId=9200918090081_12&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-26 |
+| National Basketball Players Association | [Data & Analytics Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6e4c144-c430-43ec-afea-c5b61d6b649d&jobId=9200917714848_157&requisitionId=9200917714848_157&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-26 |
 | Municipality of Chatham-Kent | [Student Geographic Information Systems Intern - GIS](https://recruiting.ultipro.ca/cor5101comch/JobBoard/99e5515b-9ffb-4d3b-a84e-95f953a5c0f2/OpportunityDetail?opportunityId=b3f7e1e1-ecb3-43cc-888f-e745381ea32d&utm_source=Simplify&ref=Simplify) | Chatham-Kent, ON, Canada | 2026-12-26 |
 | IBM | [Quantum Algorithms and Quantum Machine Learning Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132433&utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-12-26 |
 | IBM | [Microsoft Agentic AI Engineer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595&utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-26 |
@@ -26,6 +39,8 @@ Last checked 2026-12-26 06:09 UTC. **742** open postings match, **94** first see
 | IBM | [Application Developer Intern - Contact Centre Solutions](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149354&utm_source=Simplify&ref=Simplify) | Bedford, NS, Canada | 2026-12-26 |
 | IBM | [AI Software Engineer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214&utm_source=Simplify&ref=Simplify) | San Jose, CA, Durham, NC, NYC, Poughkeepsie, NY | 2026-12-26 |
 | IBM | [AI & Automation Data Scientist Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509&utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-26 |
+| Endeavour | [BIM & VDC AI Automation Intern](https://job-boards.greenhouse.io/summer_intern_program/jobs/4505575009?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-26 |
+| ENFOS | [Software Engineer Intern](https://job-boards.greenhouse.io/enfos/jobs/4547269009?utm_source=Simplify&ref=Simplify) | Durham, NC, Chicago, IL | 2026-12-26 |
 | District Municipality of Muskoka | [Summer Student - 911 Verification Intern - Verification](https://recruiting.ultipro.ca/DIS5101MDIM/JobBoard/94fe342c-80bc-4a0d-a1a7-2c820290d10d/OpportunityDetail?opportunityId=c1bd7ca7-1bd6-4cf7-bf62-8c5208993d62&utm_source=Simplify&ref=Simplify) | Bracebridge, ON, Canada | 2026-12-26 |
 | Deloitte | [Technology and Transformation Intern, AI and Data, Data Modernization and Migration](https://go.vansh.nyc/29U?s=y) | Montreal, Canada | 2026-12-26 |
 | Deloitte | [Technology and Transformation Intern - AI and Data, Data Modernization and Migration](https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Tech-et-Transformation-IA-et-Donn%C3%A9es-Modernisation-et-migration-des-donn%C3%A9es-Stage-2027-Montr%C3%A9al-QC-H3B-4T9/1458191400/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Montreal, QC, Canada | 2026-12-26 |
@@ -38,15 +53,22 @@ Last checked 2026-12-26 06:09 UTC. **742** open postings match, **94** first see
 | Deloitte | [Analyst Intern - Financial Engineering & Modeling](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Financial-Engineering-&-Modeling-Summer-2027-Toronto-ON-M5H-0A9/1458576700/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-26 |
 | Deloitte | [Analyst Intern - Analytic Insights](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Analytic-Insights-Summer-2027-Toronto-ON-M5H-0A9/1457358100/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-26 |
 | Dalio Family Office | [Data & AI Intern](https://go.vansh.nyc/29x?s=y) | New York, NY | 2026-12-26 |
+| Canadian National Railway | [Software Engineering Intern](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608484517/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Canada | 2026-12-26 |
+| Canadian National Railway | [Software Engineering Developer Intern](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Queb-H3B-2M9/608484617/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Canada | 2026-12-26 |
+| Canadian National Railway | [Software Engineer Intern](https://go.vansh.nyc/2ak?s=y) | Canada | 2026-12-26 |
+| Canadian National Railway | [Railcar Productivity Intern - Network Operations](https://careers.cn.ca/job/Edmonton-Intern-Productivit%C3%A9-des-wagons-Exploitation-du-r%C3%A9seau-AB-T5L-4X7/608465517/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Canada | 2026-12-26 |
+| Canadian National Railway | [Onboard and Network Developer Intern](https://careers.cn.ca/job/Montreal-Intern-Stage-Onboard-and-Network-Developer-D%C3%A9veloppeur-de-syst%C3%A8mes-de-bord-et-de-r%C3%A9seau-Queb-H3B-2M9/608482617/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Canada | 2026-12-26 |
+| Canadian National Railway | [Market Analyst Automotive Intern](https://careers.cn.ca/job/Troy-Intern-Stage-Market-Analyst-Automotive-Analyste-de-march%C3%A9-Automobile-MI-48083/608482217/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Canada | 2026-12-26 |
+| Canadian National Railway | [Energy Management Intern - Network Operations](https://careers.cn.ca/job/Montreal-Intern-Stage-Energy-Management-Network-Operations-Gestion-de-l'%C3%A9nergie-Exploitation-du-r%C3%A9seau-Queb-H3B-2M9/608466117/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Canada | 2026-12-26 |
 | BetaNXT | [Product Management Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856169709_105&requisitionId=9200856169709_105&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-26 |
 | Autodesk | [Software Developer Intern, Time Tracking](https://go.vansh.nyc/29G?s=y) | Montreal, Canada | 2026-12-26 |
 | Autodesk | [Software Developer Intern - Time Tracking](https://autodesk.eightfold.ai/careers/job/1443154567435?utm_source=Simplify&ref=Simplify) | Montreal, QC, Canada | 2026-12-26 |
 | Autodesk | [Software Developer Intern](https://autodesk.eightfold.ai/careers/job/1443153772173?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-26 |
 | Autodesk | [Cloud Developer Intern, Time Tracking](https://go.vansh.nyc/29F?s=y) | Montreal, Canada | 2026-12-26 |
 | Autodesk | [Cloud Developer Intern - Time Tracking](https://autodesk.eightfold.ai/careers/job/1443154510155?utm_source=Simplify&ref=Simplify) | Montreal, QC, Canada | 2026-12-26 |
+| Aecon Group | [GIS Analyst Co-op](https://jobs.aecon.com/job/Toronto-GIS-Analyst-Co-op-ON/609253917/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-26 |
 | West Monroe | [Cybersecurity & Cloud and Infrastructure Consulting Intern](https://go.vansh.nyc/28T?s=y) | New York, NY | 2026-12-25 |
 | West Monroe | [Cybersecurity & Cloud and Infrastructure Consulting Intern](https://go.vansh.nyc/28V?s=y) | Chicago, IL | 2026-12-25 |
-| Type One Energy | [Computational Physicist Intern](https://ats.rippling.com/type-one-energy-group/jobs/ac9de477-1d3e-4581-85cb-6b8188da7554?utm_source=Simplify&ref=Simplify) | Vancouver, BC, Canada | 2026-12-25 |
 | TD Synnex | [AI Pioneer Intern](https://go.vansh.nyc/28E?s=y) | Mississauga, Canada | 2026-12-24 |
 | Synopsys | [AI Engineering Intern](https://go.vansh.nyc/22B?s=y) | Mississauga, Canada | 2026-12-24 |
 | Silna Health | [AI Deployment Analyst Intern](https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-24 |
@@ -561,7 +583,7 @@ Last checked 2026-12-26 06:09 UTC. **742** open postings match, **94** first see
 | Eaton | [C++ Developer Intern, Research & Development Engineering](https://go.vansh.nyc/b1?s=y) | Brossard, QC, Canada | 2026-12-19 |
 | EPRI | [Energy Supply Student Internship: Data Analytics and Data Science Intern](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209?utm_source=Simplify&ref=Simplify) | Remote in USA, Charlotte, NC | 2026-12-19 |
 | ENFOS | [Software Engineer Intern](https://go.vansh.nyc/1eo?s=y) | Chicago, IL | 2026-12-19 |
-| DwyerOmega | [Applied AI Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4650662?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-19 |
+| DwyerOmega | [Applied AI Intern](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Remote---US/Applied-AI-Intern_JR_1030?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-19 |
 | Duetti | [Data Intern](https://jobs.lever.co/duetti/9db49695-8ec8-40ad-b780-c73bb4594567/apply?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-19 |
 | Draper | [Machine Intelligence Intern](https://go.vansh.nyc/1To?s=y) | Cambridge, MA, Remote, United States | 2026-12-19 |
 | DotDash Meredith | [Cloud Platform Engineering Intern](https://go.vansh.nyc/GX?s=y) | Edmonton, Canada, Remote, Canada | 2026-12-19 |

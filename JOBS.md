@@ -1,23 +1,28 @@
 # Job radar
 
-Last checked 2026-12-26 13:23 UTC. **764** open postings match, **116** first seen in the last 7 days.
+Last checked 2026-12-26 22:00 UTC. **770** open postings match, **123** first seen in the last 7 days.
 
 ## New in the last 7 days
 
 | Company | Role | Location | First seen |
 |---|---|---|---|
+| University of Phoenix | [Data Engineer Intern](https://go.vansh.nyc/23p?s=y) | Remote, United States | 2026-12-26 |
 | Township of Springwater | [Student – Information Technology/GIS Intern](https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3/OpportunityDetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad&utm_source=Simplify&ref=Simplify) | Minesing, ON, Canada | 2026-12-26 |
 | Take Two | [Data Intelligence Analyst Intern](https://job-boards.greenhouse.io/t2earlycareers/jobs/8494569?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-26 |
 | Take Two | [Analytics Intern](https://job-boards.greenhouse.io/t2earlycareers/jobs/8494689?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-26 |
 | Stellantis | [Planning Student Program Intern - Data Analytics](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300&utm_source=Simplify&ref=Simplify) | Auburn Hills, MI, Remote in USA | 2026-12-26 |
 | Stellantis | [North America Planning Student Program Intern - Feature Planning](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227188200&utm_source=Simplify&ref=Simplify) | Auburn Hills, MI, Remote in USA | 2026-12-26 |
 | Stellantis | [Brands Student Program Intern - Jeep](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227206500&utm_source=Simplify&ref=Simplify) | Auburn Hills, MI, Remote in USA | 2026-12-26 |
+| Simon-Kucher | [Data Science Intern - Elevate](https://simon-kucher.csod.com/ux/ats/careersite/6/requisition/4235/application?c=simon-kucher&utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-26 |
 | Siemens | [Software Development Intern, Simulation and Test Solutions](https://go.vansh.nyc/29l?s=y) | Remote, United States | 2026-12-26 |
 | Siemens | [Software Development Intern - Simulation and Test Solutions](https://siemens.avature.net/en_US/externaljobs/JobDetail/531928?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-26 |
 | Siemens | [Infrastructure & Security Software Engineer Intern, Electronic Board Systems](https://go.vansh.nyc/29m?s=y) | Remote, United States | 2026-12-26 |
 | Siemens | [Infrastructure & Security Software Engineer Intern - Electronic Board Systems](https://siemens.avature.net/en_US/externaljobs/JobDetail/532871?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-26 |
 | Sargent & Lundy | [Software Engineer Intern - Summer 2027](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Software-Engineer-Intern--Summer-2027-_JR-2026-25889?utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-12-26 |
+| Sargent & Lundy | [Software Engineer Intern](https://go.vansh.nyc/2aV?s=y) | Chicago, IL | 2026-12-26 |
 | Sargent & Lundy | [AI & Automation Intern](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/AI---Automation-Intern--Summer-2027-_JR-2026-25986?utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-12-26 |
+| Publishers Circulation Fulfillment | [Software Development Intern, IT](https://go.vansh.nyc/2aU?s=y) | Remote, United States | 2026-12-26 |
+| Publishers Circulation Fulfillment | [IT Intern - Software Development](https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-26 |
 | Price Industries | [Systems Assistant Intern](https://jobs.dayforcehcm.com/en-US/price/CANDIDATEPORTAL/jobs/5144?utm_source=Simplify&ref=Simplify) | Winnipeg, MB, Canada | 2026-12-26 |
 | Price Industries | [Embedded Systems Design Assistant Intern](https://jobs.dayforcehcm.com/en-US/price/CANDIDATEPORTAL/jobs/5168?utm_source=Simplify&ref=Simplify) | Winnipeg, MB, Canada | 2026-12-26 |
 | Price Industries | [Applications Assistant Intern](https://jobs.dayforcehcm.com/en-US/price/CANDIDATEPORTAL/jobs/5174?utm_source=Simplify&ref=Simplify) | Winnipeg, MB, Canada | 2026-12-26 |
@@ -28,6 +33,8 @@ Last checked 2026-12-26 13:23 UTC. **764** open postings match, **116** first se
 | National Basketball Players Association | [Player Operations, Research & Analytics Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6e4c144-c430-43ec-afea-c5b61d6b649d&jobId=9200918090081_12&requisitionId=9200918090081_12&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-26 |
 | National Basketball Players Association | [Data & Analytics Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6e4c144-c430-43ec-afea-c5b61d6b649d&jobId=9200917714848_157&requisitionId=9200917714848_157&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-26 |
 | Municipality of Chatham-Kent | [Student Geographic Information Systems Intern - GIS](https://recruiting.ultipro.ca/cor5101comch/JobBoard/99e5515b-9ffb-4d3b-a84e-95f953a5c0f2/OpportunityDetail?opportunityId=b3f7e1e1-ecb3-43cc-888f-e745381ea32d&utm_source=Simplify&ref=Simplify) | Chatham-Kent, ON, Canada | 2026-12-26 |
+| MonoSol | [Application Development Intern](https://go.vansh.nyc/2aP?s=y) | Chicago, IL | 2026-12-26 |
+| Interfor | [GIS Intern](https://interfor.csod.com/ux/ats/careersite/5/requisition/10758/application?c=interfor&utm_source=Simplify&ref=Simplify) | Castlegar, BC, Canada, Grand Forks, BC, Canada | 2026-12-26 |
 | IBM | [Quantum Algorithms and Quantum Machine Learning Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132433&utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-12-26 |
 | IBM | [Microsoft Agentic AI Engineer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595&utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-26 |
 | IBM | [Intern Applied AI Specialist - Cloud Full Stack Development](https://careers.ibm.com/en_US/careers/JobDetail?jobId=146960&utm_source=Simplify&ref=Simplify) | Bedford, NS, Canada | 2026-12-26 |
@@ -164,7 +171,6 @@ Last checked 2026-12-26 13:23 UTC. **764** open postings match, **116** first se
 | Veeda AI | [Software Engineering Intern](https://go.vansh.nyc/fr?s=y) | Toronto, Canada | 2026-12-19 |
 | Vantor | [AI Engineer Intern](https://go.vansh.nyc/13t?s=y) | Remote, United States | 2026-12-19 |
 | Upstart | [Applied Scientist Intern](https://go.vansh.nyc/1m4?s=y) | Remote, United States | 2026-12-19 |
-| University of Phoenix | [Data Engineer Intern](https://uop.avature.net/careers/JobDetail/26122?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-19 |
 | University of Phoenix | [Application Engineer Intern](https://go.vansh.nyc/20G?s=y) | Remote, United States | 2026-12-19 |
 | University Corporation for Atmospheric Research | [Student Intern](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-NSF-Unidata-Student-Intern_REQ-2026-252-1?utm_source=Simplify&ref=Simplify) | Remote in USA, Boulder, CO | 2026-12-19 |
 | United Wholesale Mortgage | [Technology Intern Program](https://go.vansh.nyc/1mx?s=y) | Remote, United States | 2026-12-19 |

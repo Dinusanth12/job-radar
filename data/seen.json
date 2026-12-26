@@ -1597,6 +1597,16 @@
   "title": "Index Analyst Intern",
   "url": "https://ice.jibeapply.com/jobs/14100?icims=1&utm_source=Simplify&ref=Simplify"
  },
+ "list:SimplifyJobs/Summer2027-Internships:interfor-gis-intern-castlegar-bc-canada-grand-forks-bc-canada": {
+  "company": "Interfor",
+  "first_seen": "2026-12-26",
+  "id": "list:SimplifyJobs/Summer2027-Internships:interfor-gis-intern-castlegar-bc-canada-grand-forks-bc-canada",
+  "location": "Castlegar, BC, Canada, Grand Forks, BC, Canada",
+  "open": true,
+  "posted": "",
+  "title": "GIS Intern",
+  "url": "https://interfor.csod.com/ux/ats/careersite/5/requisition/10758/application?c=interfor&utm_source=Simplify&ref=Simplify"
+ },
  "list:SimplifyJobs/Summer2027-Internships:invenergy-applied-ai-intern-enterprise-analytics-ai-chicago-il": {
   "company": "Invenergy",
   "first_seen": "2026-12-19",
@@ -2341,6 +2351,16 @@
   "posted": "",
   "title": "Identity Analytics Intern",
   "url": "https://publicisgroupe.jibeapply.com/jobs/182970?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:publishers-circulation-fulfillment-it-intern-software-development-remote-in-usa": {
+  "company": "Publishers Circulation Fulfillment",
+  "first_seen": "2026-12-26",
+  "id": "list:SimplifyJobs/Summer2027-Internships:publishers-circulation-fulfillment-it-intern-software-development-remote-in-usa",
+  "location": "Remote in USA",
+  "open": true,
+  "posted": "",
+  "title": "IT Intern - Software Development",
+  "url": "https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:qualcomm-ai-machine-learning-intern-interim-engineering-intern-sw-markham-on-canada": {
   "company": "Qualcomm",
@@ -3200,6 +3220,16 @@
   "title": "Applied AI Engineer Intern",
   "url": "https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f/application?embed=true&utm_source=Simplify&ref=Simplify"
  },
+ "list:SimplifyJobs/Summer2027-Internships:simon-kucher-data-science-intern-elevate-toronto-on-canada": {
+  "company": "Simon-Kucher",
+  "first_seen": "2026-12-26",
+  "id": "list:SimplifyJobs/Summer2027-Internships:simon-kucher-data-science-intern-elevate-toronto-on-canada",
+  "location": "Toronto, ON, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Data Science Intern - Elevate",
+  "url": "https://simon-kucher.csod.com/ux/ats/careersite/6/requisition/4235/application?c=simon-kucher&utm_source=Simplify&ref=Simplify"
+ },
  "list:SimplifyJobs/Summer2027-Internships:simons-foundation-software-engineer-intern-nyc": {
   "company": "Simons Foundation",
   "first_seen": "2026-12-19",
@@ -3495,11 +3525,12 @@
   "url": "https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-NSF-Unidata-Student-Intern_REQ-2026-252-1?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:university-of-phoenix-data-engineer-intern-remote-in-usa": {
+  "closed": "2026-12-26",
   "company": "University of Phoenix",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:university-of-phoenix-data-engineer-intern-remote-in-usa",
   "location": "Remote in USA",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Data Engineer Intern",
   "url": "https://uop.avature.net/careers/JobDetail/26122?utm_source=Simplify&ref=Simplify"
@@ -6109,6 +6140,16 @@
   "title": "ML Research Intern",
   "url": "https://go.vansh.nyc/5S?s=y"
  },
+ "list:vanshb03/Summer2027-Internships:monosol-application-development-intern-chicago-il": {
+  "company": "MonoSol",
+  "first_seen": "2026-12-26",
+  "id": "list:vanshb03/Summer2027-Internships:monosol-application-development-intern-chicago-il",
+  "location": "Chicago, IL",
+  "open": true,
+  "posted": "",
+  "title": "Application Development Intern",
+  "url": "https://go.vansh.nyc/2aP?s=y"
+ },
  "list:vanshb03/Summer2027-Internships:morgan-street-security-intern-chicago-il": {
   "company": "Morgan Street",
   "first_seen": "2026-12-19",
@@ -6639,6 +6680,16 @@
   "posted": "",
   "title": "Software Engineering Intern",
   "url": "https://go.vansh.nyc/1P3?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:publishers-circulation-fulfillment-software-development-intern-it-remote-united-states": {
+  "company": "Publishers Circulation Fulfillment",
+  "first_seen": "2026-12-26",
+  "id": "list:vanshb03/Summer2027-Internships:publishers-circulation-fulfillment-software-development-intern-it-remote-united-states",
+  "location": "Remote, United States",
+  "open": true,
+  "posted": "",
+  "title": "Software Development Intern, IT",
+  "url": "https://go.vansh.nyc/2aU?s=y"
  },
  "list:vanshb03/Summer2027-Internships:q-block-computing-embedded-systems-developer-intern-ottawa-canada": {
   "company": "Q-Block Computing",
@@ -7220,6 +7271,16 @@
   "title": "AI Builder Intern",
   "url": "https://go.vansh.nyc/209?s=y"
  },
+ "list:vanshb03/Summer2027-Internships:sargent-lundy-software-engineer-intern-chicago-il": {
+  "company": "Sargent & Lundy",
+  "first_seen": "2026-12-26",
+  "id": "list:vanshb03/Summer2027-Internships:sargent-lundy-software-engineer-intern-chicago-il",
+  "location": "Chicago, IL",
+  "open": true,
+  "posted": "",
+  "title": "Software Engineer Intern",
+  "url": "https://go.vansh.nyc/2aV?s=y"
+ },
  "list:vanshb03/Summer2027-Internships:scale-ai-machine-learning-research-intern-new-york-ny-san-francisco-ca": {
   "company": "Scale AI",
   "first_seen": "2026-12-19",
@@ -7779,6 +7840,16 @@
   "posted": "",
   "title": "Application Engineer Intern",
   "url": "https://go.vansh.nyc/20G?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:university-of-phoenix-data-engineer-intern-remote-united-states": {
+  "company": "University of Phoenix",
+  "first_seen": "2026-12-26",
+  "id": "list:vanshb03/Summer2027-Internships:university-of-phoenix-data-engineer-intern-remote-united-states",
+  "location": "Remote, United States",
+  "open": true,
+  "posted": "",
+  "title": "Data Engineer Intern",
+  "url": "https://go.vansh.nyc/23p?s=y"
  },
  "list:vanshb03/Summer2027-Internships:upstart-applied-scientist-intern-remote-united-states": {
   "company": "Upstart",

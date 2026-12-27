@@ -1,12 +1,15 @@
 # Job radar
 
-Last checked 2026-12-27 05:57 UTC. **770** open postings match, **116** first seen in the last 7 days.
+Last checked 2026-12-27 13:35 UTC. **765** open postings match, **119** first seen in the last 7 days.
 
 ## New in the last 7 days
 
 | Company | Role | Location | First seen |
 |---|---|---|---|
 | Revantage Corporate Services | [Insurance Technology & AI Analytics Intern](https://go.vansh.nyc/Y7?s=y) | Dallas, TX, Chicago, IL | 2026-12-27 |
+| CLEAR | [Product Intern - Travel](https://job-boards.greenhouse.io/clear/jobs/8507148?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-27 |
+| CLEAR | [Product Intern](https://job-boards.greenhouse.io/clear/jobs/8507034?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-27 |
+| CLEAR | [Engineering Intern](https://job-boards.greenhouse.io/clear/jobs/8501848?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-27 |
 | CLEAR | [Conversational AI & Member Experience Intern](https://job-boards.greenhouse.io/clear/jobs/8507036?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-27 |
 | University of Phoenix | [Data Engineer Intern](https://go.vansh.nyc/23p?s=y) | Remote, United States | 2026-12-26 |
 | Township of Springwater | [Student – Information Technology/GIS Intern](https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3/OpportunityDetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad&utm_source=Simplify&ref=Simplify) | Minesing, ON, Canada | 2026-12-26 |
@@ -693,8 +696,6 @@ Last checked 2026-12-27 05:57 UTC. **770** open postings match, **116** first se
 | BioMarin | [Data Management Science Intern](https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-19 |
 | BioMarin | [AI Data Scientist Intern](https://jobs.jobvite.com/biomarin/job/oPHcBfw3?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-19 |
 | BiblioCommons | [Junior Full-Stack Engineer Intern](https://go.vansh.nyc/1iD?s=y) | Canada | 2026-12-19 |
-| Beli | [Software Engineer Intern](https://go.vansh.nyc/11T?s=y) | New York, NY | 2026-12-19 |
-| Beli | [Data Science Intern](https://go.vansh.nyc/11U?s=y) | New York, NY | 2026-12-19 |
 | Bedrock Robotics | [Software Engineer Intern, Fleet Platform](https://go.vansh.nyc/1eL?s=y) | New York, NY | 2026-12-19 |
 | Bayesian Health | [Data Science Intern](https://go.vansh.nyc/1W6?s=y) | Remote, United States | 2026-12-19 |
 | Bask Health | [Software Engineer Intern](https://go.vansh.nyc/1vw?s=y) | Remote, United States | 2026-12-19 |
@@ -708,19 +709,13 @@ Last checked 2026-12-27 05:57 UTC. **770** open postings match, **116** first se
 | Barry's | [Undergraduate Summer Scholar Intern - Data Analyst](https://ats.rippling.com/barrys-careers/jobs/1205224b-cfd0-4b9e-afc1-fc041da94c7f?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-19 |
 | Barclays | [Markets Quantitative Analyst Intern](https://go.vansh.nyc/1LV?s=y) | New York, NY | 2026-12-19 |
 | Bank of Montreal | [Software Developer Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
-| Bank of Montreal | [Regulatory Data Analyst Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860?utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-12-19 |
-| Bank of Montreal | [Product Associate Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Product-Associate--Summer-2027--Co-op-Internship----4-Months_R260031145-2?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
 | Bank of Montreal | [Junior Software Developer Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
 | Bank of Montreal | [Junior Mainframe Developer Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
 | Bank of Montreal | [Global Markets Technical Analyst Intern](https://go.vansh.nyc/1N1?s=y) | New York, NY | 2026-12-19 |
 | Bank of Montreal | [Data Scientist Intern Co-op](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
 | Bank of Montreal | [Data Science Analyst Co-op, Audit AI & Analytics](https://go.vansh.nyc/1N4?s=y) | Toronto, Canada | 2026-12-19 |
-| Bank of Montreal | [Data Science Analyst Co-op Intern - Audit AI & Analytics](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
-| Bank of Montreal | [Data Analyst Intern Co-op](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
 | Bank of Montreal | [Data Analyst Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
 | Bank of Montreal | [Cloud Business & Strategy Analytics Analyst Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
-| Bank of Montreal | [Business Analyst Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168-3?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
-| Bank of Montreal | [Agile Center of Excellence Co-op Intern - 4 Months](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148-3?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
 | Bank of China USA | [Information/Cybersecurity Intern, ADC/RSD](https://go.vansh.nyc/1ON?s=y) | New York, NY | 2026-12-19 |
 | BNSF Railway | [Tech Intern](https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Remote in USA, Fort Worth, TX | 2026-12-19 |
 | BMO | [Software Developer Co-op](https://go.vansh.nyc/1Mv?s=y) | Toronto, Canada | 2026-12-19 |

@@ -443,21 +443,23 @@
   "url": "https://autodesk.eightfold.ai/careers/job/1443153772173?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-agile-center-of-excellence-co-op-intern-4-months-toronto-on-canada": {
+  "closed": "2026-12-27",
   "company": "Bank of Montreal",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-agile-center-of-excellence-co-op-intern-4-months-toronto-on-canada",
   "location": "Toronto, ON, Canada",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Agile Center of Excellence Co-op Intern - 4 Months",
   "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148-3?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-business-analyst-co-op-intern-toronto-on-canada": {
+  "closed": "2026-12-27",
   "company": "Bank of Montreal",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-business-analyst-co-op-intern-toronto-on-canada",
   "location": "Toronto, ON, Canada",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Business Analyst Co-op Intern",
   "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168-3?utm_source=Simplify&ref=Simplify"
@@ -483,21 +485,23 @@
   "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-data-analyst-intern-co-op-toronto-on-canada": {
+  "closed": "2026-12-27",
   "company": "Bank of Montreal",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-data-analyst-intern-co-op-toronto-on-canada",
   "location": "Toronto, ON, Canada",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Data Analyst Intern Co-op",
   "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-data-science-analyst-co-op-intern-audit-ai-analytics-toronto-on-canada": {
+  "closed": "2026-12-27",
   "company": "Bank of Montreal",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-data-science-analyst-co-op-intern-audit-ai-analytics-toronto-on-canada",
   "location": "Toronto, ON, Canada",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Data Science Analyst Co-op Intern - Audit AI & Analytics",
   "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932?utm_source=Simplify&ref=Simplify"
@@ -533,21 +537,23 @@
   "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-product-associate-co-op-intern-toronto-on-canada": {
+  "closed": "2026-12-27",
   "company": "Bank of Montreal",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-product-associate-co-op-intern-toronto-on-canada",
   "location": "Toronto, ON, Canada",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Product Associate Co-op Intern",
   "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Product-Associate--Summer-2027--Co-op-Internship----4-Months_R260031145-2?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-regulatory-data-analyst-co-op-intern-chicago-il": {
+  "closed": "2026-12-27",
   "company": "Bank of Montreal",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-regulatory-data-analyst-co-op-intern-chicago-il",
   "location": "Chicago, IL",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Regulatory Data Analyst Co-op Intern",
   "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860?utm_source=Simplify&ref=Simplify"
@@ -913,6 +919,36 @@
   "posted": "",
   "title": "Conversational AI & Member Experience Intern",
   "url": "https://job-boards.greenhouse.io/clear/jobs/8507036?utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:clear-engineering-intern-nyc": {
+  "company": "CLEAR",
+  "first_seen": "2026-12-27",
+  "id": "list:SimplifyJobs/Summer2027-Internships:clear-engineering-intern-nyc",
+  "location": "NYC",
+  "open": true,
+  "posted": "",
+  "title": "Engineering Intern",
+  "url": "https://job-boards.greenhouse.io/clear/jobs/8501848?utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:clear-product-intern-nyc": {
+  "company": "CLEAR",
+  "first_seen": "2026-12-27",
+  "id": "list:SimplifyJobs/Summer2027-Internships:clear-product-intern-nyc",
+  "location": "NYC",
+  "open": true,
+  "posted": "",
+  "title": "Product Intern",
+  "url": "https://job-boards.greenhouse.io/clear/jobs/8507034?utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:clear-product-intern-travel-nyc": {
+  "company": "CLEAR",
+  "first_seen": "2026-12-27",
+  "id": "list:SimplifyJobs/Summer2027-Internships:clear-product-intern-travel-nyc",
+  "location": "NYC",
+  "open": true,
+  "posted": "",
+  "title": "Product Intern - Travel",
+  "url": "https://job-boards.greenhouse.io/clear/jobs/8507148?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:connor-clark-lunn-financial-group-investment-data-architecture-intern-vancouver-bc-canada": {
   "company": "Connor, Clark & Lunn Financial Group",
@@ -4138,21 +4174,23 @@
   "url": "https://go.vansh.nyc/1eL?s=y"
  },
  "list:vanshb03/Summer2027-Internships:beli-data-science-intern-new-york-ny": {
+  "closed": "2026-12-27",
   "company": "Beli",
   "first_seen": "2026-12-19",
   "id": "list:vanshb03/Summer2027-Internships:beli-data-science-intern-new-york-ny",
   "location": "New York, NY",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Data Science Intern",
   "url": "https://go.vansh.nyc/11U?s=y"
  },
  "list:vanshb03/Summer2027-Internships:beli-software-engineer-intern-new-york-ny": {
+  "closed": "2026-12-27",
   "company": "Beli",
   "first_seen": "2026-12-19",
   "id": "list:vanshb03/Summer2027-Internships:beli-software-engineer-intern-new-york-ny",
   "location": "New York, NY",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Software Engineer Intern",
   "url": "https://go.vansh.nyc/11T?s=y"

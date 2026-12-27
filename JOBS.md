@@ -1,11 +1,13 @@
 # Job radar
 
-Last checked 2026-12-26 22:00 UTC. **770** open postings match, **123** first seen in the last 7 days.
+Last checked 2026-12-27 05:57 UTC. **770** open postings match, **116** first seen in the last 7 days.
 
 ## New in the last 7 days
 
 | Company | Role | Location | First seen |
 |---|---|---|---|
+| Revantage Corporate Services | [Insurance Technology & AI Analytics Intern](https://go.vansh.nyc/Y7?s=y) | Dallas, TX, Chicago, IL | 2026-12-27 |
+| CLEAR | [Conversational AI & Member Experience Intern](https://job-boards.greenhouse.io/clear/jobs/8507036?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-27 |
 | University of Phoenix | [Data Engineer Intern](https://go.vansh.nyc/23p?s=y) | Remote, United States | 2026-12-26 |
 | Township of Springwater | [Student – Information Technology/GIS Intern](https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3/OpportunityDetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad&utm_source=Simplify&ref=Simplify) | Minesing, ON, Canada | 2026-12-26 |
 | Take Two | [Data Intelligence Analyst Intern](https://job-boards.greenhouse.io/t2earlycareers/jobs/8494569?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-26 |
@@ -120,6 +122,11 @@ Last checked 2026-12-26 22:00 UTC. **770** open postings match, **123** first se
 | Qualcomm | [Camera Design Implementation Intern](https://go.vansh.nyc/ek?s=y) | Markham, ON, Canada | 2026-12-21 |
 | AbbVie | [Undergraduate Business Technology Solutions Intern, Data & Software Engineering](https://go.vansh.nyc/26u?s=y) | North Chicago, IL | 2026-12-21 |
 | AbbVie | [Business Technology Solutions Intern - Data & Software Engineering, Undergraduate](https://jobs.smartrecruiters.com/AbbVie/3743990017553036?utm_source=Simplify&ref=Simplify) | North Chicago, IL | 2026-12-21 |
+
+## Still open
+
+| Company | Role | Location | First seen |
+|---|---|---|---|
 | Unanet | [AI Data Strategy Intern](https://go.vansh.nyc/26h?s=y) | Remote, United States | 2026-12-20 |
 | Unanet | [AI Builder Intern](https://go.vansh.nyc/26g?s=y) | Remote, United States | 2026-12-20 |
 | Saint-Gobain | [Manufacturing Data & Business Intelligence Intern](https://go.vansh.nyc/26p?s=y) | New York, NY | 2026-12-20 |
@@ -129,11 +136,6 @@ Last checked 2026-12-26 22:00 UTC. **770** open postings match, **123** first se
 | Chicago Transit Authority | [Safety Computer Asset/Data Analysis Intern](https://go.vansh.nyc/26m?s=y) | Chicago, IL | 2026-12-20 |
 | Chicago Transit Authority | [Project and Data Analytics Intern](https://go.vansh.nyc/26o?s=y) | Chicago, IL | 2026-12-20 |
 | Asana | [Software Engineer Intern](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370&utm_source=Simplify&ref=Simplify) | Vancouver, BC, Canada | 2026-12-20 |
-
-## Still open
-
-| Company | Role | Location | First seen |
-|---|---|---|---|
 | iHeartMedia | [Sales Research Insights Intern](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Sales-Research-Insights-Intern_Req39769-3?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-19 |
 | iHeartMedia | [Digital Product Management Intern](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-19 |
 | iCapital Network | [SI and Annuities Intern](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958714002?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-19 |
@@ -299,7 +301,6 @@ Last checked 2026-12-26 22:00 UTC. **770** open postings match, **123** first se
 | Rivian and Volkswagen Group Technologies | [Data Engineering Intern - AI & Analytics](https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083/application?embed=true&utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
 | Ritual | [Software Engineer Intern](https://go.vansh.nyc/1oJ?s=y) | Remote, United States | 2026-12-19 |
 | Riot Games | [Data Engineer Intern](https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716&utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-19 |
-| Revantage Corporate Services | [Insurance Technology & AI Analytics Intern](https://revantage.wd1.myworkdayjobs.com/Revantage/job/Chicago-IL/Insurance-Technology---AI-Analytics-Intern--Summer-2027_JR104539?utm_source=Simplify&ref=Simplify) | Dallas, TX, Chicago, IL | 2026-12-19 |
 | Rescale | [Software Engineer Intern, Agent Platform](https://go.vansh.nyc/1Yq?s=y) | Remote, United States | 2026-12-19 |
 | Rescale | [Software Engineer Intern, AI](https://go.vansh.nyc/1Sy?s=y) | Remote, United States | 2026-12-19 |
 | Ramp | [Software Engineering Intern, Frontend](https://jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74) | New York, NY (HQ) / Remote | 2026-12-19 |
@@ -706,7 +707,6 @@ Last checked 2026-12-26 22:00 UTC. **770** open postings match, **123** first se
 | Basis Research Institute | [Research Intern](https://jobs.ashbyhq.com/basis-research/efc50ca5-c190-4ef7-ab8a-6b7310b5dd0c/application?embed=true&utm_source=Simplify&ref=Simplify) | Cambridge, MA, NYC | 2026-12-19 |
 | Barry's | [Undergraduate Summer Scholar Intern - Data Analyst](https://ats.rippling.com/barrys-careers/jobs/1205224b-cfd0-4b9e-afc1-fc041da94c7f?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-19 |
 | Barclays | [Markets Quantitative Analyst Intern](https://go.vansh.nyc/1LV?s=y) | New York, NY | 2026-12-19 |
-| Bank of Montreal | [Valuation Product Controls Analyst Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
 | Bank of Montreal | [Software Developer Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
 | Bank of Montreal | [Regulatory Data Analyst Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860?utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-12-19 |
 | Bank of Montreal | [Product Associate Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Product-Associate--Summer-2027--Co-op-Internship----4-Months_R260031145-2?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |

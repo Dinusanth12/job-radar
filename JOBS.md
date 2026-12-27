@@ -1,6 +1,6 @@
 # Job radar
 
-Last checked 2026-12-27 13:35 UTC. **765** open postings match, **119** first seen in the last 7 days.
+Last checked 2026-12-27 22:26 UTC. **765** open postings match, **119** first seen in the last 7 days.
 
 ## New in the last 7 days
 

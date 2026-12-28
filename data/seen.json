@@ -69,6 +69,16 @@
   "title": "Software Engineering Intern, Android",
   "url": "https://jobs.ashbyhq.com/ramp/fcf118cc-521a-4a62-9d13-945e5b6e3cb8"
  },
+ "ashby:voleon:0aecd38f-0338-4772-9523-99308a90a980": {
+  "company": "Voleon",
+  "first_seen": "2026-12-28",
+  "id": "ashby:voleon:0aecd38f-0338-4772-9523-99308a90a980",
+  "location": "Berkeley, CA / Remote",
+  "open": true,
+  "posted": "2026-12-28",
+  "title": "Operations Associate Intern",
+  "url": "https://jobs.ashbyhq.com/voleon/0aecd38f-0338-4772-9523-99308a90a980"
+ },
  "ashby:voleon:e182a100-56cb-4949-9f33-3c26786b41d9": {
   "company": "Voleon",
   "first_seen": "2026-12-19",
@@ -299,6 +309,16 @@
   "title": "Fullstack Developer Intern",
   "url": "https://alayacare.com/open-positions?gh_jid=8982651002&utm_source=Simplify&ref=Simplify"
  },
+ "list:SimplifyJobs/Summer2027-Internships:all-purpose-student-researcher-application-intern-sf-nyc": {
+  "company": "All Purpose",
+  "first_seen": "2026-12-28",
+  "id": "list:SimplifyJobs/Summer2027-Internships:all-purpose-student-researcher-application-intern-sf-nyc",
+  "location": "SF, NYC",
+  "open": true,
+  "posted": "",
+  "title": "Student Researcher Application Intern",
+  "url": "https://jobs.ashbyhq.com/allpurpose/e345d985-1d90-481b-a0c2-71bca08796fe/application?embed=true&utm_source=Simplify&ref=Simplify"
+ },
  "list:SimplifyJobs/Summer2027-Internships:amazon-associate-delivery-consultant-intern-aws-professional-services-arlington-county-arlington-va-nyc": {
   "closed": "2026-12-22",
   "company": "Amazon",
@@ -369,6 +389,26 @@
   "posted": "",
   "title": "Product Engineer Intern - Product Development",
   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Ottawa/Product-Engineering--Prod-Dev--Intern_R267447?utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:arc-resources-enablement-and-reporting-summer-student-intern-calgary-ab-canada": {
+  "company": "ARC Resources",
+  "first_seen": "2026-12-28",
+  "id": "list:SimplifyJobs/Summer2027-Internships:arc-resources-enablement-and-reporting-summer-student-intern-calgary-ab-canada",
+  "location": "Calgary, AB, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Enablement and Reporting Summer Student Intern",
+  "url": "https://careers.arcresources.com/job/Calgary-Enablement-and-Reporting-Summer-Student-Albe/606242117/?ats=successfactors&utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:arc-resources-information-management-summer-intern-calgary-ab-canada": {
+  "company": "ARC Resources",
+  "first_seen": "2026-12-28",
+  "id": "list:SimplifyJobs/Summer2027-Internships:arc-resources-information-management-summer-intern-calgary-ab-canada",
+  "location": "Calgary, AB, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Information Management Summer Intern",
+  "url": "https://careers.arcresources.com/job/Calgary-Information-Management-Summer-Student-Albe/606071117/?ats=successfactors&utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:arup-geospatial-digital-consulting-intern-nyc": {
   "closed": "2026-12-23",
@@ -453,6 +493,26 @@
   "title": "Agile Center of Excellence Co-op Intern - 4 Months",
   "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148-3?utm_source=Simplify&ref=Simplify"
  },
+ "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-agile-center-of-excellence-co-op-intern-toronto-on-canada": {
+  "company": "Bank of Montreal",
+  "first_seen": "2026-12-28",
+  "id": "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-agile-center-of-excellence-co-op-intern-toronto-on-canada",
+  "location": "Toronto, ON, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Agile Center of Excellence Co-op Intern",
+  "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148?utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-business-analyst-co-op-intern-summer-2027-4-months-toronto-on-canada": {
+  "company": "Bank of Montreal",
+  "first_seen": "2026-12-28",
+  "id": "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-business-analyst-co-op-intern-summer-2027-4-months-toronto-on-canada",
+  "location": "Toronto, ON, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Business Analyst Co-op Intern - Summer 2027, 4 Months",
+  "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168?utm_source=Simplify&ref=Simplify"
+ },
  "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-business-analyst-co-op-intern-toronto-on-canada": {
   "closed": "2026-12-27",
   "company": "Bank of Montreal",
@@ -465,15 +525,14 @@
   "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168-3?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-cloud-business-strategy-analytics-analyst-co-op-intern-toronto-on-canada": {
-  "closed": "2026-12-28",
   "company": "Bank of Montreal",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-cloud-business-strategy-analytics-analyst-co-op-intern-toronto-on-canada",
   "location": "Toronto, ON, Canada",
-  "open": false,
+  "open": true,
   "posted": "",
   "title": "Cloud Business & Strategy Analytics Analyst Co-op Intern",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621?utm_source=Simplify&ref=Simplify"
+  "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621-1?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-data-analyst-co-op-intern-toronto-on-canada": {
   "company": "Bank of Montreal",
@@ -483,7 +542,7 @@
   "open": true,
   "posted": "",
   "title": "Data Analyst Co-op Intern",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707?utm_source=Simplify&ref=Simplify"
+  "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707-1?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-data-analyst-intern-co-op-toronto-on-canada": {
   "closed": "2026-12-27",
@@ -508,26 +567,24 @@
   "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-data-scientist-intern-co-op-toronto-on-canada": {
-  "closed": "2026-12-28",
   "company": "Bank of Montreal",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-data-scientist-intern-co-op-toronto-on-canada",
   "location": "Toronto, ON, Canada",
-  "open": false,
+  "open": true,
   "posted": "",
   "title": "Data Scientist Intern Co-op",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703?utm_source=Simplify&ref=Simplify"
+  "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703-1?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-junior-mainframe-developer-co-op-intern-toronto-on-canada": {
-  "closed": "2026-12-28",
   "company": "Bank of Montreal",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-junior-mainframe-developer-co-op-intern-toronto-on-canada",
   "location": "Toronto, ON, Canada",
-  "open": false,
+  "open": true,
   "posted": "",
   "title": "Junior Mainframe Developer Co-op Intern",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620?utm_source=Simplify&ref=Simplify"
+  "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620-1?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-junior-software-developer-co-op-intern-toronto-on-canada": {
   "company": "Bank of Montreal",
@@ -537,18 +594,27 @@
   "open": true,
   "posted": "",
   "title": "Junior Software Developer Co-op Intern",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565?utm_source=Simplify&ref=Simplify"
+  "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565-1?utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-product-and-strategy-intern-co-op-toronto-on-canada": {
+  "company": "Bank of Montreal",
+  "first_seen": "2026-12-28",
+  "id": "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-product-and-strategy-intern-co-op-toronto-on-canada",
+  "location": "Toronto, ON, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Product and Strategy Intern Co-op",
+  "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Product-and-Strategy-Intern--Summer-2027--Co-op-Internship----4-months_R260034601?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-product-associate-co-op-intern-toronto-on-canada": {
-  "closed": "2026-12-27",
   "company": "Bank of Montreal",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-product-associate-co-op-intern-toronto-on-canada",
   "location": "Toronto, ON, Canada",
-  "open": false,
+  "open": true,
   "posted": "",
   "title": "Product Associate Co-op Intern",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Product-Associate--Summer-2027--Co-op-Internship----4-Months_R260031145-2?utm_source=Simplify&ref=Simplify"
+  "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Product-Associate--Summer-2027--Co-op-Internship----4-Months_R260031145-3?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-regulatory-data-analyst-co-op-intern-chicago-il": {
   "closed": "2026-12-27",
@@ -569,7 +635,7 @@
   "open": true,
   "posted": "",
   "title": "Software Developer Co-op Intern",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568?utm_source=Simplify&ref=Simplify"
+  "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602-1?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-valuation-product-controls-analyst-co-op-intern-toronto-on-canada": {
   "closed": "2026-12-27",
@@ -611,6 +677,26 @@
   "posted": "",
   "title": "Technical Consulting Co-op Intern - Multiple Teams",
   "url": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558?utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:beli-data-science-intern-nyc": {
+  "company": "Beli",
+  "first_seen": "2026-12-28",
+  "id": "list:SimplifyJobs/Summer2027-Internships:beli-data-science-intern-nyc",
+  "location": "NYC",
+  "open": true,
+  "posted": "",
+  "title": "Data Science Intern",
+  "url": "https://jobs.ashbyhq.com/beli/25876312-d48f-4464-bf22-3080b0ed9187/application?embed=true&utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:beli-software-engineer-intern-nyc": {
+  "company": "Beli",
+  "first_seen": "2026-12-28",
+  "id": "list:SimplifyJobs/Summer2027-Internships:beli-software-engineer-intern-nyc",
+  "location": "NYC",
+  "open": true,
+  "posted": "",
+  "title": "Software Engineer Intern",
+  "url": "https://jobs.ashbyhq.com/beli/6650a9e5-30e8-4742-979c-7bc3efe0845b/application?embed=true&utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:betanxt-product-management-intern-nyc": {
   "company": "BetaNXT",
@@ -773,6 +859,16 @@
   "title": "Software Engineering Intern",
   "url": "https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608484517/?ats=successfactors&utm_source=Simplify&ref=Simplify"
  },
+ "list:SimplifyJobs/Summer2027-Internships:canadian-tire-digital-customer-experience-student-intern-oakville-on-canada": {
+  "company": "Canadian Tire",
+  "first_seen": "2026-12-28",
+  "id": "list:SimplifyJobs/Summer2027-Internships:canadian-tire-digital-customer-experience-student-intern-oakville-on-canada",
+  "location": "Oakville, ON, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Digital Customer Experience Student Intern",
+  "url": "https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Oakville-ON/Digital-Customer-Experience-Student---Summer-2027--4-months-_JR168644?utm_source=Simplify&ref=Simplify"
+ },
  "list:SimplifyJobs/Summer2027-Internships:cantor-fitzgerald-fpga-technology-intern-nyc": {
   "company": "Cantor Fitzgerald",
   "first_seen": "2026-12-19",
@@ -852,6 +948,16 @@
   "posted": "",
   "title": "Full Stack Software Engineer Intern",
   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273?utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:caresource-2027-summer-internship-it-encounter-modernization-and-automation-remote-in-usa": {
+  "company": "CareSource",
+  "first_seen": "2026-12-28",
+  "id": "list:SimplifyJobs/Summer2027-Internships:caresource-2027-summer-internship-it-encounter-modernization-and-automation-remote-in-usa",
+  "location": "Remote in USA",
+  "open": true,
+  "posted": "",
+  "title": "2027 Summer Internship - IT Encounter modernization and Automation",
+  "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:caresource-ai-healthcare-operations-intern-remote-in-usa": {
   "company": "CareSource",
@@ -972,6 +1078,16 @@
   "posted": "",
   "title": "Junior Developer Intern",
   "url": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153?utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:cypherpunk-software-engineer-intern-nyc": {
+  "company": "Cypherpunk",
+  "first_seen": "2026-12-28",
+  "id": "list:SimplifyJobs/Summer2027-Internships:cypherpunk-software-engineer-intern-nyc",
+  "location": "NYC",
+  "open": true,
+  "posted": "",
+  "title": "Software Engineer Intern",
+  "url": "https://jobs.ashbyhq.com/cypherpunk/79b9582a-87bb-4540-86b9-06d2b4f30df5/application?embed=true&utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:deloitte-analyst-intern-analytic-insights-toronto-on-canada": {
   "company": "Deloitte",
@@ -1747,6 +1863,26 @@
   "title": "AI Builder Intern/Co-op",
   "url": "https://careers.kpmg.ca/jobs/38679?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify"
  },
+ "list:SimplifyJobs/Summer2027-Internships:lactalis-category-management-and-data-analysis-intern-8-months-longueuil-qc-canada": {
+  "company": "Lactalis",
+  "first_seen": "2026-12-28",
+  "id": "list:SimplifyJobs/Summer2027-Internships:lactalis-category-management-and-data-analysis-intern-8-months-longueuil-qc-canada",
+  "location": "Longueuil, QC, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Category Management and Data Analysis Intern - 8 months",
+  "url": "https://jobs.lactalisexperience.fr/LactalisCanada/job/Longueuil-DC-Stagiaire-en-gestion-des-cat%C3%A9gories-et-analyse-de-donn%C3%A9es-%C3%89t%C3%A9-2027-(8-mois)-Queb-J4G-2V2/1468422433/?ats=successfactors&utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:lactalis-category-management-insights-intern-longueuil-qc-canada": {
+  "company": "Lactalis",
+  "first_seen": "2026-12-28",
+  "id": "list:SimplifyJobs/Summer2027-Internships:lactalis-category-management-insights-intern-longueuil-qc-canada",
+  "location": "Longueuil, QC, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Category Management & Insights Intern",
+  "url": "https://jobs.lactalisexperience.fr/LactalisCanada/job/Longueuil-DC-Category-Management-&-Insights-Intern-Summer-2027-8-months-Queb-J4G-2V2/1468422533/?ats=successfactors&utm_source=Simplify&ref=Simplify"
+ },
  "list:SimplifyJobs/Summer2027-Internships:lazard-data-governance-intern-nyc": {
   "closed": "2026-12-22",
   "company": "Lazard",
@@ -1877,6 +2013,16 @@
   "posted": "",
   "title": "ERP Data Reporting Intern",
   "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462?utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:mars-discovery-district-content-intern-toronto-on-canada": {
+  "company": "MaRS Discovery District",
+  "first_seen": "2026-12-28",
+  "id": "list:SimplifyJobs/Summer2027-Internships:mars-discovery-district-content-intern-toronto-on-canada",
+  "location": "Toronto, ON, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Content Intern",
+  "url": "https://marsdd.bamboohr.com/careers/141/?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:marvell-analog-layout-intern-co-op-vancouver-bc-canada": {
   "company": "Marvell",
@@ -2232,6 +2378,16 @@
   "title": "Business & Data Analytics Intern",
   "url": "https://jobs.jobvite.com/panynj/job/on9dBfw4?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify"
  },
+ "list:SimplifyJobs/Summer2027-Internships:port-authority-ny-nj-revenue-recovery-intern-nyc": {
+  "company": "Port Authority NY NJ",
+  "first_seen": "2026-12-28",
+  "id": "list:SimplifyJobs/Summer2027-Internships:port-authority-ny-nj-revenue-recovery-intern-nyc",
+  "location": "NYC",
+  "open": true,
+  "posted": "",
+  "title": "Revenue & Recovery Intern",
+  "url": "https://jobs.jobvite.com/panynj/job/ohOeBfwE?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify"
+ },
  "list:SimplifyJobs/Summer2027-Internships:port-authority-ny-nj-roadside-tolling-and-data-analytics-intern-nyc": {
   "company": "Port Authority NY NJ",
   "first_seen": "2026-12-23",
@@ -2291,6 +2447,16 @@
   "posted": "",
   "title": "Summer Intern - Tunnel, Bridges, And Terminals, Revenue and Recovery",
   "url": "https://jobs.jobvite.com/panynj/job/otOeBfwQ?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:port-authority-ny-nj-technology-data-analytics-intern-nyc": {
+  "company": "Port Authority NY NJ",
+  "first_seen": "2026-12-28",
+  "id": "list:SimplifyJobs/Summer2027-Internships:port-authority-ny-nj-technology-data-analytics-intern-nyc",
+  "location": "NYC",
+  "open": true,
+  "posted": "",
+  "title": "Technology & Data Analytics Intern",
+  "url": "https://jobs.jobvite.com/panynj/job/ocNeBfwy?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:precision-drilling-corporation-data-developer-intern-calgary-ab-canada": {
   "company": "Precision Drilling Corporation",
@@ -3110,6 +3276,16 @@
   "title": "Wealth Management Technology/Developer Intern",
   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752?utm_source=Simplify&ref=Simplify"
  },
+ "list:SimplifyJobs/Summer2027-Internships:rwe-ai-engineer-intern-austin-tx-chicago-il": {
+  "company": "RWE",
+  "first_seen": "2026-12-28",
+  "id": "list:SimplifyJobs/Summer2027-Internships:rwe-ai-engineer-intern-austin-tx-chicago-il",
+  "location": "Austin, TX, Chicago, IL",
+  "open": true,
+  "posted": "",
+  "title": "AI Engineer Intern",
+  "url": "https://jobs.rwe.com/RWE/job/Austin-AI-Engineer-Intern,-Summer-2027-TX-78702/1462720233/?ats=successfactors&utm_source=Simplify&ref=Simplify"
+ },
  "list:SimplifyJobs/Summer2027-Internships:ryan-software-engineer-intern-north-york-on-canada": {
   "closed": "2026-12-28",
   "company": "Ryan",
@@ -3434,6 +3610,16 @@
   "title": "Software Engineering Intern Co-op",
   "url": "https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2/application?embed=true&utm_source=Simplify&ref=Simplify"
  },
+ "list:SimplifyJobs/Summer2027-Internships:terraform-power-performance-engineering-intern-nyc": {
+  "company": "TerraForm Power",
+  "first_seen": "2026-12-28",
+  "id": "list:SimplifyJobs/Summer2027-Internships:terraform-power-performance-engineering-intern-nyc",
+  "location": "NYC",
+  "open": true,
+  "posted": "",
+  "title": "Performance Engineering Intern",
+  "url": "https://recruiting.ultipro.com/BRO5000/JobBoard/8a85f2ba-487c-4082-bfb9-ef9393d416f4/OpportunityDetail?opportunityId=5a95900a-03d5-4572-8cd8-3d0e14eae5f8&utm_source=Simplify&ref=Simplify"
+ },
  "list:SimplifyJobs/Summer2027-Internships:the-clearing-house-chips-tech-intern-winston-salem-nc-nyc": {
   "company": "The Clearing House",
   "first_seen": "2026-12-19",
@@ -3515,6 +3701,46 @@
   "title": "Human Resources Data & Analytics Intern",
   "url": "https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301987?utm_source=Simplify&ref=Simplify"
  },
+ "list:SimplifyJobs/Summer2027-Internships:trans-mountain-indigenous-relations-summer-student-intern-calgary-ab-canada": {
+  "company": "Trans Mountain",
+  "first_seen": "2026-12-28",
+  "id": "list:SimplifyJobs/Summer2027-Internships:trans-mountain-indigenous-relations-summer-student-intern-calgary-ab-canada",
+  "location": "Calgary, AB, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Indigenous Relations Summer Student Intern",
+  "url": "https://careers.transmountain.com/job/Calgary-Indigenous-Relations,-Summer-Student-Albe/1291849547/?ats=successfactors&utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:trans-mountain-it-enablement-innovation-intern-calgary-ab-canada": {
+  "company": "Trans Mountain",
+  "first_seen": "2026-12-28",
+  "id": "list:SimplifyJobs/Summer2027-Internships:trans-mountain-it-enablement-innovation-intern-calgary-ab-canada",
+  "location": "Calgary, AB, Canada",
+  "open": true,
+  "posted": "",
+  "title": "IT Enablement & Innovation Intern",
+  "url": "https://careers.transmountain.com/job/Calgary-IT-Enablement-&-Innovation,-Summer-Student-Albe/1291874447/?ats=successfactors&utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:trans-mountain-it-optimization-and-innovation-intern-calgary-ab-canada": {
+  "company": "Trans Mountain",
+  "first_seen": "2026-12-28",
+  "id": "list:SimplifyJobs/Summer2027-Internships:trans-mountain-it-optimization-and-innovation-intern-calgary-ab-canada",
+  "location": "Calgary, AB, Canada",
+  "open": true,
+  "posted": "",
+  "title": "IT Optimization and Innovation Intern",
+  "url": "https://careers.transmountain.com/job/Calgary-Optimisation-IT-et-innovation,-emploi-d'%C3%A9t%C3%A9-Albe/1291874347/?ats=successfactors&utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:trans-mountain-student-intern-indigenous-relations-calgary-ab-canada": {
+  "company": "Trans Mountain",
+  "first_seen": "2026-12-28",
+  "id": "list:SimplifyJobs/Summer2027-Internships:trans-mountain-student-intern-indigenous-relations-calgary-ab-canada",
+  "location": "Calgary, AB, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Student Intern - Indigenous Relations",
+  "url": "https://careers.transmountain.com/job/Calgary-%C3%89tudiant(e)-d'%C3%A9t%C3%A9,-Relations-avec-les-Autochtones-Albe/1291849447/?ats=successfactors&utm_source=Simplify&ref=Simplify"
+ },
  "list:SimplifyJobs/Summer2027-Internships:transunion-data-analyst-intern-chicago-il": {
   "company": "TransUnion",
   "first_seen": "2026-12-19",
@@ -3557,11 +3783,12 @@
   "url": "https://ats.rippling.com/type-one-energy-group/jobs/ac9de477-1d3e-4581-85cb-6b8188da7554?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:underwriters-laboratories-data-science-intern-remote-in-usa": {
+  "closed": "2026-12-28",
   "company": "Underwriters Laboratories",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:underwriters-laboratories-data-science-intern-remote-in-usa",
   "location": "Remote in USA",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Data Science Intern",
   "url": "https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1?utm_source=Simplify&ref=Simplify"
@@ -3917,6 +4144,36 @@
   "title": "Linux Intern",
   "url": "https://go.vansh.nyc/eN?s=y"
  },
+ "list:vanshb03/Summer2027-Internships:arc-resources-data-services-co-op-calgary-canada": {
+  "company": "ARC Resources",
+  "first_seen": "2026-12-28",
+  "id": "list:vanshb03/Summer2027-Internships:arc-resources-data-services-co-op-calgary-canada",
+  "location": "Calgary, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Data Services Co-op",
+  "url": "https://go.vansh.nyc/2bv?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:arc-resources-enablement-and-reporting-intern-calgary-canada": {
+  "company": "ARC Resources",
+  "first_seen": "2026-12-28",
+  "id": "list:vanshb03/Summer2027-Internships:arc-resources-enablement-and-reporting-intern-calgary-canada",
+  "location": "Calgary, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Enablement and Reporting Intern",
+  "url": "https://go.vansh.nyc/2bt?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:arc-resources-information-management-intern-calgary-canada": {
+  "company": "ARC Resources",
+  "first_seen": "2026-12-28",
+  "id": "list:vanshb03/Summer2027-Internships:arc-resources-information-management-intern-calgary-canada",
+  "location": "Calgary, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Information Management Intern",
+  "url": "https://go.vansh.nyc/2bu?s=y"
+ },
  "list:vanshb03/Summer2027-Internships:arcesium-infrastructure-engineer-intern-new-york-ny": {
   "company": "Arcesium",
   "first_seen": "2026-12-19",
@@ -4269,6 +4526,16 @@
   "title": "Software Engineering Intern",
   "url": "https://go.vansh.nyc/1MB?s=y"
  },
+ "list:vanshb03/Summer2027-Internships:blackstone-investment-data-science-analyst-intern-new-york-ny": {
+  "company": "Blackstone",
+  "first_seen": "2026-12-28",
+  "id": "list:vanshb03/Summer2027-Internships:blackstone-investment-data-science-analyst-intern-new-york-ny",
+  "location": "New York, NY",
+  "open": true,
+  "posted": "",
+  "title": "Investment Data Science Analyst Intern",
+  "url": "https://go.vansh.nyc/2bq?s=y"
+ },
  "list:vanshb03/Summer2027-Internships:blinqlabs-java-web-development-intern-remote-united-states": {
   "company": "BlinqLABS",
   "first_seen": "2026-12-19",
@@ -4589,6 +4856,16 @@
   "posted": "",
   "title": "Trading and Research Intern",
   "url": "https://go.vansh.nyc/1S9?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:caresource-it-encounter-modernization-and-automation-intern-remote-united-states": {
+  "company": "CareSource",
+  "first_seen": "2026-12-28",
+  "id": "list:vanshb03/Summer2027-Internships:caresource-it-encounter-modernization-and-automation-intern-remote-united-states",
+  "location": "Remote, United States",
+  "open": true,
+  "posted": "",
+  "title": "IT Encounter Modernization and Automation Intern",
+  "url": "https://go.vansh.nyc/2bs?s=y"
  },
  "list:vanshb03/Summer2027-Internships:cboe-global-markets-linux-engineer-intern-chicago-il-kansas-city-mo-new-york-ny": {
   "company": "Cboe Global Markets",
@@ -7326,11 +7603,12 @@
   "url": "https://go.vansh.nyc/27a?s=y"
  },
  "list:vanshb03/Summer2027-Internships:saint-gobain-manufacturing-data-business-intelligence-intern-new-york-ny": {
+  "closed": "2026-12-28",
   "company": "Saint-Gobain",
   "first_seen": "2026-12-20",
   "id": "list:vanshb03/Summer2027-Internships:saint-gobain-manufacturing-data-business-intelligence-intern-new-york-ny",
   "location": "New York, NY",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Manufacturing Data & Business Intelligence Intern",
   "url": "https://go.vansh.nyc/26p?s=y"
@@ -7344,6 +7622,16 @@
   "posted": "",
   "title": "AI Builder Intern",
   "url": "https://go.vansh.nyc/209?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:sargent-lundy-cyber-security-intern-chicago-il": {
+  "company": "Sargent & Lundy",
+  "first_seen": "2026-12-28",
+  "id": "list:vanshb03/Summer2027-Internships:sargent-lundy-cyber-security-intern-chicago-il",
+  "location": "Chicago, IL",
+  "open": true,
+  "posted": "",
+  "title": "Cyber Security Intern \ud83d\udec2",
+  "url": "https://go.vansh.nyc/2bn?s=y"
  },
  "list:vanshb03/Summer2027-Internships:sargent-lundy-software-engineer-intern-chicago-il": {
   "company": "Sargent & Lundy",
@@ -7876,24 +8164,36 @@
   "url": "https://go.vansh.nyc/DO?s=y"
  },
  "list:vanshb03/Summer2027-Internships:unanet-ai-builder-intern-remote-united-states": {
+  "closed": "2026-12-28",
   "company": "Unanet",
   "first_seen": "2026-12-20",
   "id": "list:vanshb03/Summer2027-Internships:unanet-ai-builder-intern-remote-united-states",
   "location": "Remote, United States",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "AI Builder Intern",
   "url": "https://go.vansh.nyc/26g?s=y"
  },
  "list:vanshb03/Summer2027-Internships:unanet-ai-data-strategy-intern-remote-united-states": {
+  "closed": "2026-12-28",
   "company": "Unanet",
   "first_seen": "2026-12-20",
   "id": "list:vanshb03/Summer2027-Internships:unanet-ai-data-strategy-intern-remote-united-states",
   "location": "Remote, United States",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "AI Data Strategy Intern",
   "url": "https://go.vansh.nyc/26h?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:underwriters-laboratories-data-science-intern-remote-united-states": {
+  "company": "Underwriters Laboratories",
+  "first_seen": "2026-12-28",
+  "id": "list:vanshb03/Summer2027-Internships:underwriters-laboratories-data-science-intern-remote-united-states",
+  "location": "Remote, United States",
+  "open": true,
+  "posted": "",
+  "title": "Data Science Intern",
+  "url": "https://go.vansh.nyc/1Uy?s=y"
  },
  "list:vanshb03/Summer2027-Internships:united-wholesale-mortgage-technology-intern-program-remote-united-states": {
   "company": "United Wholesale Mortgage",

@@ -341,11 +341,12 @@
   "url": "https://amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:amazon-junior-software-development-engineer-intern-jr-developer-program-nyc": {
+  "closed": "2026-12-29",
   "company": "Amazon",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:amazon-junior-software-development-engineer-intern-jr-developer-program-nyc",
   "location": "NYC",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
   "url": "https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program?utm_source=Simplify&ref=Simplify"
@@ -1058,6 +1059,16 @@
   "posted": "",
   "title": "Product Intern - Travel",
   "url": "https://job-boards.greenhouse.io/clear/jobs/8507148?utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:codal-full-stack-software-engineer-intern-chicago-il": {
+  "company": "Codal",
+  "first_seen": "2026-12-29",
+  "id": "list:SimplifyJobs/Summer2027-Internships:codal-full-stack-software-engineer-intern-chicago-il",
+  "location": "Chicago, IL",
+  "open": true,
+  "posted": "",
+  "title": "Full Stack Software Engineer Intern",
+  "url": "http://codal.jobs/?gh_jid=5520773008&utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:connor-clark-lunn-financial-group-investment-data-architecture-intern-vancouver-bc-canada": {
   "company": "Connor, Clark & Lunn Financial Group",
@@ -2126,6 +2137,16 @@
   "title": "Software Developer Intern",
   "url": "https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/apply?utm_source=Simplify&ref=Simplify"
  },
+ "list:SimplifyJobs/Summer2027-Internships:mobius-logic-computational-research-autonomous-systems-intern-remote-in-usa": {
+  "company": "Mobius Logic",
+  "first_seen": "2026-12-29",
+  "id": "list:SimplifyJobs/Summer2027-Internships:mobius-logic-computational-research-autonomous-systems-intern-remote-in-usa",
+  "location": "Remote in USA",
+  "open": true,
+  "posted": "",
+  "title": "Computational Research & Autonomous Systems Intern",
+  "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755845?utm_source=Simplify&ref=Simplify"
+ },
  "list:SimplifyJobs/Summer2027-Internships:municipality-of-chatham-kent-student-geographic-information-systems-intern-gis-chatham-kent-on-canada": {
   "company": "Municipality of Chatham-Kent",
   "first_seen": "2026-12-26",
@@ -2418,6 +2439,16 @@
   "title": "Summer Intern - Data Analytics & Digital Products",
   "url": "https://jobs.jobvite.com/panynj/job/ok3dBfwV?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify"
  },
+ "list:SimplifyJobs/Summer2027-Internships:port-authority-ny-nj-summer-intern-e-zpass-customer-service-data-analytics-nyc": {
+  "company": "Port Authority NY NJ",
+  "first_seen": "2026-12-29",
+  "id": "list:SimplifyJobs/Summer2027-Internships:port-authority-ny-nj-summer-intern-e-zpass-customer-service-data-analytics-nyc",
+  "location": "NYC",
+  "open": true,
+  "posted": "",
+  "title": "Summer Intern - E-ZPass Customer Service & Data Analytics",
+  "url": "https://jobs.jobvite.com/panynj/job/oYNeBfwk?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify"
+ },
  "list:SimplifyJobs/Summer2027-Internships:port-authority-ny-nj-summer-intern-regional-planning-nyc": {
   "company": "Port Authority NY NJ",
   "first_seen": "2026-12-19",
@@ -2631,11 +2662,12 @@
   "url": "https://qualcomm.eightfold.ai/careers/job/446721829462?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:qualcomm-deep-learning-research-intern-embodied-ai-interim-engineering-intern-systems-markham-on-canada": {
+  "closed": "2026-12-29",
   "company": "Qualcomm",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:qualcomm-deep-learning-research-intern-embodied-ai-interim-engineering-intern-systems-markham-on-canada",
   "location": "Markham, ON, Canada",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Deep Learning Research Intern - Embodied AI - Interim Engineering Intern - Systems",
   "url": "https://qualcomm.eightfold.ai/careers/job/446721858024?utm_source=Simplify&ref=Simplify"
@@ -5119,11 +5151,12 @@
   "url": "https://go.vansh.nyc/1TO?s=y"
  },
  "list:vanshb03/Summer2027-Internships:cna-insurance-software-engineering-intern-technology-chicago-il": {
+  "closed": "2026-12-29",
   "company": "CNA Insurance",
   "first_seen": "2026-12-19",
   "id": "list:vanshb03/Summer2027-Internships:cna-insurance-software-engineering-intern-technology-chicago-il",
   "location": "Chicago, IL",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Software Engineering Intern, Technology \ud83d\udec2",
   "url": "https://go.vansh.nyc/1c9?s=y"
@@ -6900,6 +6933,16 @@
   "posted": "",
   "title": "Software Engineer Intern",
   "url": "https://go.vansh.nyc/9m?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:port-authority-ny-nj-customer-service-data-analytics-intern-e-zpass-new-york-ny": {
+  "company": "Port Authority NY NJ",
+  "first_seen": "2026-12-29",
+  "id": "list:vanshb03/Summer2027-Internships:port-authority-ny-nj-customer-service-data-analytics-intern-e-zpass-new-york-ny",
+  "location": "New York, NY",
+  "open": true,
+  "posted": "",
+  "title": "Customer Service & Data Analytics Intern, E-ZPass",
+  "url": "https://go.vansh.nyc/2cg?s=y"
  },
  "list:vanshb03/Summer2027-Internships:port-authority-ny-nj-data-analytics-and-business-intelligence-intern-new-york-ny": {
   "company": "Port Authority NY NJ",

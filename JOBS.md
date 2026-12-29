@@ -1,15 +1,26 @@
 # Job radar
 
-Last checked 2026-12-29 07:21 UTC. **793** open postings match, **131** first seen in the last 7 days.
+Last checked 2026-12-29 20:07 UTC. **800** open postings match, **139** first seen in the last 7 days.
 
 ## New in the last 7 days
 
 | Company | Role | Location | First seen |
 |---|---|---|---|
+| Turner & Townsend | [Digital Co-op](https://go.vansh.nyc/2cw?s=y) | Toronto, Canada | 2026-12-29 |
+| Salesforce | [Product Management Intern - Product Management](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management_JR367659-1?utm_source=Simplify&ref=Simplify) | SF, NYC | 2026-12-29 |
 | Port Authority NY NJ | [Summer Intern - E-ZPass Customer Service & Data Analytics](https://jobs.jobvite.com/panynj/job/oYNeBfwk?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-29 |
+| Port Authority NY NJ | [Roadside Tolling and Data Analytics Intern](https://go.vansh.nyc/28q?s=y) | New York, NY | 2026-12-29 |
 | Port Authority NY NJ | [Customer Service & Data Analytics Intern, E-ZPass](https://go.vansh.nyc/2cg?s=y) | New York, NY | 2026-12-29 |
+| OMERS | [Software Engineer Co-op](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Software-Engineer--Summer-2027--4-Months-_JR-8655?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-29 |
+| OMERS | [Investment Data Operations Analyst Intern](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student-Analyst--Investment-Data-Operations--Summer-2027--4-Months-_JR-8649?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-29 |
+| OMERS | [Full-Stack Developer Intern](https://omers.wd3.myworkdayjobs.com/omers_external/job/Head-Office-Toronto/Student--Full-Stack-Developer--Summer-2027--4-Months-_JR-8654?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-29 |
+| OMERS | [Data Engineering Student Intern - Analytics & AI, 8 Months](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Engineering--Analytics---AI--Summer-2027--8-Months-_JR-8653?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-29 |
+| OMERS | [Data Analyst Intern - Capital Market Finance](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Analyst---Capital-Market-Finance--Summer-2027--8-Months-_JR-8648?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-29 |
 | Mobius Logic | [Computational Research & Autonomous Systems Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755845?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-29 |
 | Codal | [Full Stack Software Engineer Intern](http://codal.jobs/?gh_jid=5520773008&utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-12-29 |
+| Co-operators | [Systems Developer Intern, Digital Technology](https://go.vansh.nyc/2cs?s=y) | Guelph, Canada | 2026-12-29 |
+| Bank of Montreal | [Valuation Product Controls Analyst Co-op Intern - Summer 2027, 8 Months](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874-1?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-29 |
+| Altis | [Software Engineering Intern](https://jobs.ashbyhq.com/altis/f791ece4-24ba-4c08-bdad-6f2e5a6c90d7/application?embed=true&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-29 |
 | Voleon | [Operations Associate Intern](https://jobs.ashbyhq.com/voleon/0aecd38f-0338-4772-9523-99308a90a980) | Berkeley, CA / Remote | 2026-12-28 |
 | Underwriters Laboratories | [Data Science Intern](https://go.vansh.nyc/1Uy?s=y) | Remote, United States | 2026-12-28 |
 | Trans Mountain | [Student Intern - Indigenous Relations](https://careers.transmountain.com/job/Calgary-%C3%89tudiant(e)-d'%C3%A9t%C3%A9,-Relations-avec-les-Autochtones-Albe/1291849447/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Calgary, AB, Canada | 2026-12-28 |
@@ -21,13 +32,11 @@ Last checked 2026-12-29 07:21 UTC. **793** open postings match, **131** first se
 | Ryan | [Software Engineer Intern](https://go.vansh.nyc/1mO?s=y) | North York, Canada | 2026-12-28 |
 | RWE | [AI Engineer Intern](https://jobs.rwe.com/RWE/job/Austin-AI-Engineer-Intern,-Summer-2027-TX-78702/1462720233/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Austin, TX, Chicago, IL | 2026-12-28 |
 | Port Authority NY NJ | [Technology & Data Analytics Intern](https://jobs.jobvite.com/panynj/job/ocNeBfwy?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-28 |
-| Port Authority NY NJ | [Revenue & Recovery Intern](https://jobs.jobvite.com/panynj/job/ohOeBfwE?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-28 |
 | MaRS Discovery District | [Content Intern](https://marsdd.bamboohr.com/careers/141/?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-28 |
 | Lactalis | [Category Management and Data Analysis Intern - 8 months](https://jobs.lactalisexperience.fr/LactalisCanada/job/Longueuil-DC-Stagiaire-en-gestion-des-cat%C3%A9gories-et-analyse-de-donn%C3%A9es-%C3%89t%C3%A9-2027-(8-mois)-Queb-J4G-2V2/1468422433/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Longueuil, QC, Canada | 2026-12-28 |
 | Lactalis | [Category Management & Insights Intern](https://jobs.lactalisexperience.fr/LactalisCanada/job/Longueuil-DC-Category-Management-&-Insights-Intern-Summer-2027-8-months-Queb-J4G-2V2/1468422533/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Longueuil, QC, Canada | 2026-12-28 |
 | Cypherpunk | [Software Engineer Intern](https://jobs.ashbyhq.com/cypherpunk/79b9582a-87bb-4540-86b9-06d2b4f30df5/application?embed=true&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-28 |
 | CareSource | [IT Encounter Modernization and Automation Intern](https://go.vansh.nyc/2bs?s=y) | Remote, United States | 2026-12-28 |
-| CareSource | [2027 Summer Internship - IT Encounter modernization and Automation](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-28 |
 | Canadian Tire | [Digital Customer Experience Student Intern](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Oakville-ON/Digital-Customer-Experience-Student---Summer-2027--4-months-_JR168644?utm_source=Simplify&ref=Simplify) | Oakville, ON, Canada | 2026-12-28 |
 | Blackstone | [Investment Data Science Analyst Intern](https://go.vansh.nyc/2bq?s=y) | New York, NY | 2026-12-28 |
 | Beli | [Software Engineer Intern](https://jobs.ashbyhq.com/beli/6650a9e5-30e8-4742-979c-7bc3efe0845b/application?embed=true&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-28 |
@@ -127,7 +136,6 @@ Last checked 2026-12-29 07:21 UTC. **793** open postings match, **131** first se
 | tarte cosmetics | [Product Development Intern](https://apply.workable.com/tarte-inc/j/5A398C1AC3/apply?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-23 |
 | Rio Tinto | [Data Engineer Intern](https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056?utm_source=Simplify&ref=Simplify) | Montreal, QC, Canada, Labrador City, NL, Canada, Sept-Iles, QC, Canada | 2026-12-23 |
 | Port Authority NY NJ | [Summer Intern - Tunnel, Bridges, And Terminals, Revenue and Recovery](https://jobs.jobvite.com/panynj/job/otOeBfwQ?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-23 |
-| Port Authority NY NJ | [Roadside Tolling and Data Analytics Intern](https://jobs.jobvite.com/panynj/job/oaMeBfwv?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-23 |
 | PCL Construction | [Student AI Developer Intern](https://go.vansh.nyc/28x?s=y) | Edmonton, Canada | 2026-12-23 |
 | Mastercard | [Software Engineer Intern](https://go.vansh.nyc/20d?s=y) | Vancouver, Canada | 2026-12-23 |
 | Leidos | [AI/Automation Development Intern, Assessment & Authorization](https://go.vansh.nyc/27Q?s=y) | Remote, United States | 2026-12-23 |
@@ -281,7 +289,6 @@ Last checked 2026-12-29 07:21 UTC. **793** open postings match, **131** first se
 | Schonfeld | [2027 Compensation Accounting Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8171705) | New York, New York, United States | 2026-12-19 |
 | Schonfeld | [2027 Business Analytics Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8171703) | New York, New York, United States | 2026-12-19 |
 | Scale AI | [Machine Learning Research Intern](https://go.vansh.nyc/br?s=y) | New York, NY, San Francisco, CA | 2026-12-19 |
-| Santander | [Digital Product Management & Transformation Intern](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856?utm_source=Simplify&ref=Simplify) | Miami, FL, NYC | 2026-12-19 |
 | Salesforce | [Product & Program Management Intern](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1?utm_source=Simplify&ref=Simplify) | SF, NYC | 2026-12-19 |
 | SOTI | [Software Developer Intern, XSight](https://go.vansh.nyc/ZV?s=y) | Mississauga, Canada | 2026-12-19 |
 | SOTI | [Software Developer Intern](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10718?utm_source=Simplify&ref=Simplify) | Mississauga, ON, Canada | 2026-12-19 |
@@ -669,7 +676,6 @@ Last checked 2026-12-29 07:21 UTC. **793** open postings match, **131** first se
 | Celestica | [AI Agent Developer and Sales Enablement Intern - Growth Enablement / Commercial Excellence](https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern,-AI-Agent-Developer-and-Sales-Enablement-ON/1460765233/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Ontario, Canada | 2026-12-19 |
 | Celestica | [AI Agent Developer and Sales Enablement Intern](https://go.vansh.nyc/1QW?s=y) | Remote, Canada | 2026-12-19 |
 | Cboe Global Markets | [Linux Engineer Intern](https://go.vansh.nyc/W4?s=y) | Chicago, IL, Kansas City, MO, New York, NY | 2026-12-19 |
-| CareSource | [AI Healthcare Operations Intern](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-19 |
 | Capital de Recherche Tower | [Software Developer Intern](https://go.vansh.nyc/1t0?s=y) | Montreal, Canada | 2026-12-19 |
 | Capital de Recherche Tower | [Machine Learning Intern](https://go.vansh.nyc/1te?s=y) | Montreal, Canada | 2026-12-19 |
 | Capital Power | [Data Science Intern](https://go.vansh.nyc/1y1?s=y) | Edmonton, Canada | 2026-12-19 |
@@ -743,7 +749,8 @@ Last checked 2026-12-29 07:21 UTC. **793** open postings match, **131** first se
 | Bank of Montreal | [Global Markets Technical Analyst Intern](https://go.vansh.nyc/1N1?s=y) | New York, NY | 2026-12-19 |
 | Bank of Montreal | [Data Scientist Intern Co-op](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703-1?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
 | Bank of Montreal | [Data Science Analyst Co-op, Audit AI & Analytics](https://go.vansh.nyc/1N4?s=y) | Toronto, Canada | 2026-12-19 |
-| Bank of Montreal | [Data Analyst Co-op Intern](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707-1?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
+| Bank of Montreal | [Data Science Analyst Co-op Intern - Audit AI & Analytics](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932-1?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
+| Bank of Montreal | [Data Analyst Co-op Intern](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930-1?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
 | Bank of Montreal | [Cloud Business & Strategy Analytics Analyst Co-op Intern](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621-1?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
 | Bank of China USA | [Information/Cybersecurity Intern, ADC/RSD](https://go.vansh.nyc/1ON?s=y) | New York, NY | 2026-12-19 |
 | BNSF Railway | [Tech Intern](https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Remote in USA, Fort Worth, TX | 2026-12-19 |

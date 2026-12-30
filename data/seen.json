@@ -372,11 +372,12 @@
   "url": "https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:amazon-software-engineer-intern-machine-learning-automated-reasoning-boston-ma-seattle-wa-austin-tx-irvine-ca-arlington-county-arlington-va-nyc-bellevue-wa-sunnyvale-ca-san-diego-ca": {
+  "closed": "2026-12-30",
   "company": "Amazon",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:amazon-software-engineer-intern-machine-learning-automated-reasoning-boston-ma-seattle-wa-austin-tx-irvine-ca-arlington-county-arlington-va-nyc-bellevue-wa-sunnyvale-ca-san-diego-ca",
   "location": "Boston, MA, Seattle, WA, Austin, TX, Irvine, CA, Arlington County, Arlington, VA, NYC, Bellevue, WA, Sunnyvale, CA, San Diego, CA",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Software Engineer Intern - Machine Learning/Automated Reasoning",
   "url": "https://amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027?utm_source=Simplify&ref=Simplify"
@@ -980,6 +981,16 @@
   "title": "2027 Summer Internship - IT Encounter modernization and Automation",
   "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786?utm_source=Simplify&ref=Simplify"
  },
+ "list:SimplifyJobs/Summer2027-Internships:caresource-2027-summer-internship-quality-and-performance-outcomes-remote-in-usa": {
+  "company": "CareSource",
+  "first_seen": "2026-12-30",
+  "id": "list:SimplifyJobs/Summer2027-Internships:caresource-2027-summer-internship-quality-and-performance-outcomes-remote-in-usa",
+  "location": "Remote in USA",
+  "open": true,
+  "posted": "",
+  "title": "2027 Summer Internship - Quality and Performance Outcomes",
+  "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Quality-and-Performance-Outcomes_R14177?utm_source=Simplify&ref=Simplify"
+ },
  "list:SimplifyJobs/Summer2027-Internships:caresource-ai-healthcare-operations-intern-remote-in-usa": {
   "closed": "2026-12-29",
   "company": "CareSource",
@@ -990,6 +1001,16 @@
   "posted": "",
   "title": "AI Healthcare Operations Intern",
   "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126?utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:caresource-data-science-intern-remote-in-usa": {
+  "company": "CareSource",
+  "first_seen": "2026-12-30",
+  "id": "list:SimplifyJobs/Summer2027-Internships:caresource-data-science-intern-remote-in-usa",
+  "location": "Remote in USA",
+  "open": true,
+  "posted": "",
+  "title": "Data Science Intern",
+  "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Data-Science-Intern_R14306?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:celestica-ai-agent-developer-and-sales-enablement-intern-growth-enablement-commercial-excellence-ontario-canada": {
   "company": "Celestica",
@@ -1806,11 +1827,12 @@
   "url": "https://interfor.csod.com/ux/ats/careersite/5/requisition/10758/application?c=interfor&utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:invenergy-applied-ai-intern-enterprise-analytics-ai-chicago-il": {
+  "closed": "2026-12-30",
   "company": "Invenergy",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:invenergy-applied-ai-intern-enterprise-analytics-ai-chicago-il",
   "location": "Chicago, IL",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Applied AI Intern - Enterprise Analytics & AI",
   "url": "https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1?utm_source=Simplify&ref=Simplify"
@@ -1965,6 +1987,26 @@
   "posted": "",
   "title": "Product Management Intern - Festiverse - College Associate",
   "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/New-York-NY-USA/Product-Management---Festiverse--College-Associate_JR-94753?utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:loop-ai-software-engineer-intern-chicago-il": {
+  "company": "Loop",
+  "first_seen": "2026-12-30",
+  "id": "list:SimplifyJobs/Summer2027-Internships:loop-ai-software-engineer-intern-chicago-il",
+  "location": "Chicago, IL",
+  "open": true,
+  "posted": "",
+  "title": "AI Software Engineer Intern",
+  "url": "https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1?utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:loop-ai-software-engineer-intern-nyc": {
+  "company": "Loop",
+  "first_seen": "2026-12-30",
+  "id": "list:SimplifyJobs/Summer2027-Internships:loop-ai-software-engineer-intern-nyc",
+  "location": "NYC",
+  "open": true,
+  "posted": "",
+  "title": "AI Software Engineer Intern",
+  "url": "https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:mackenzie-investments-ai-program-intern-ontario-canada": {
   "company": "Mackenzie Investments",
@@ -2725,11 +2767,12 @@
   "url": "https://qualcomm.eightfold.ai/careers/job/446721678727?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:qualcomm-camera-hw-asic-verification-intern-vancouver-bc-canada": {
+  "closed": "2026-12-30",
   "company": "Qualcomm",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:qualcomm-camera-hw-asic-verification-intern-vancouver-bc-canada",
   "location": "Vancouver, BC, Canada",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Camera HW ASIC Verification Intern",
   "url": "https://qualcomm.eightfold.ai/careers/job/446721829462?utm_source=Simplify&ref=Simplify"
@@ -3414,11 +3457,12 @@
   "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:salesforce-product-management-intern-product-management-sf-nyc": {
+  "closed": "2026-12-30",
   "company": "Salesforce",
   "first_seen": "2026-12-29",
   "id": "list:SimplifyJobs/Summer2027-Internships:salesforce-product-management-intern-product-management-sf-nyc",
   "location": "SF, NYC",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Product Management Intern - Product Management",
   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management_JR367659-1?utm_source=Simplify&ref=Simplify"
@@ -4211,11 +4255,12 @@
   "url": "https://go.vansh.nyc/VV?s=y"
  },
  "list:vanshb03/Summer2027-Internships:aptiv-cloud-software-engineer-intern-kanata-canada-ottawa-canada": {
+  "closed": "2026-12-30",
   "company": "Aptiv",
   "first_seen": "2026-12-19",
   "id": "list:vanshb03/Summer2027-Internships:aptiv-cloud-software-engineer-intern-kanata-canada-ottawa-canada",
   "location": "Kanata, Canada, Ottawa, Canada",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Cloud Software Engineer Intern",
   "url": "https://go.vansh.nyc/hZ?s=y"
@@ -5797,6 +5842,16 @@
   "title": "Technical Intern",
   "url": "https://go.vansh.nyc/12T?s=y"
  },
+ "list:vanshb03/Summer2027-Internships:glydways-autonomy-software-engineering-intern-remote-united-states": {
+  "company": "Glydways",
+  "first_seen": "2026-12-30",
+  "id": "list:vanshb03/Summer2027-Internships:glydways-autonomy-software-engineering-intern-remote-united-states",
+  "location": "Remote, United States",
+  "open": true,
+  "posted": "",
+  "title": "Autonomy Software Engineering Intern",
+  "url": "https://go.vansh.nyc/2cQ?s=y"
+ },
  "list:vanshb03/Summer2027-Internships:grey-state-apparel-data-analyst-intern-new-york-ny": {
   "company": "Grey State Apparel",
   "first_seen": "2026-12-19",
@@ -5828,11 +5883,12 @@
   "url": "https://go.vansh.nyc/1R8?s=y"
  },
  "list:vanshb03/Summer2027-Internships:hcsc-product-engineer-intern-chicago-il-richardson-tx": {
+  "closed": "2026-12-30",
   "company": "HCSC",
   "first_seen": "2026-12-19",
   "id": "list:vanshb03/Summer2027-Internships:hcsc-product-engineer-intern-chicago-il-richardson-tx",
   "location": "Chicago, IL, Richardson, TX",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Product Engineer Intern",
   "url": "https://go.vansh.nyc/T7?s=y"
@@ -6908,6 +6964,26 @@
   "title": "Software Engineer Intern",
   "url": "https://go.vansh.nyc/1hw?s=y"
  },
+ "list:vanshb03/Summer2027-Internships:pcl-construction-data-science-intern-edmonton-canada": {
+  "company": "PCL Construction",
+  "first_seen": "2026-12-30",
+  "id": "list:vanshb03/Summer2027-Internships:pcl-construction-data-science-intern-edmonton-canada",
+  "location": "Edmonton, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Data Science Intern",
+  "url": "https://go.vansh.nyc/2cE?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:pcl-construction-software-developer-intern-edmonton-canada": {
+  "company": "PCL Construction",
+  "first_seen": "2026-12-30",
+  "id": "list:vanshb03/Summer2027-Internships:pcl-construction-software-developer-intern-edmonton-canada",
+  "location": "Edmonton, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Software Developer Intern",
+  "url": "https://go.vansh.nyc/2cD?s=y"
+ },
  "list:vanshb03/Summer2027-Internships:pcl-construction-student-ai-developer-intern-edmonton-canada": {
   "company": "PCL Construction",
   "first_seen": "2026-12-23",
@@ -7309,6 +7385,16 @@
   "title": "Camera Design Implementation Intern",
   "url": "https://go.vansh.nyc/es?s=y"
  },
+ "list:vanshb03/Summer2027-Internships:qualcomm-camera-hw-asic-verification-intern-vancouver-canada": {
+  "company": "Qualcomm",
+  "first_seen": "2026-12-30",
+  "id": "list:vanshb03/Summer2027-Internships:qualcomm-camera-hw-asic-verification-intern-vancouver-canada",
+  "location": "Vancouver, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Camera HW ASIC Verification Intern",
+  "url": "https://go.vansh.nyc/11z?s=y"
+ },
  "list:vanshb03/Summer2027-Internships:qualcomm-camera-systems-intern-vancouver-canada": {
   "company": "Qualcomm",
   "first_seen": "2026-12-19",
@@ -7598,6 +7684,16 @@
   "posted": "",
   "title": "Verification Engineer Intern",
   "url": "https://go.vansh.nyc/1bu?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:qualitest-enablement-intern-ai-center-of-excellence-remote-united-states": {
+  "company": "Qualitest",
+  "first_seen": "2026-12-30",
+  "id": "list:vanshb03/Summer2027-Internships:qualitest-enablement-intern-ai-center-of-excellence-remote-united-states",
+  "location": "Remote, United States",
+  "open": true,
+  "posted": "",
+  "title": "Enablement Intern, AI Center of Excellence",
+  "url": "https://go.vansh.nyc/2cO?s=y"
  },
  "list:vanshb03/Summer2027-Internships:qube-research-and-technologies-fpga-engineering-intern-new-york-ny": {
   "company": "Qube Research and Technologies",

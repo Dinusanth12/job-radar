@@ -1,13 +1,21 @@
 # Job radar
 
-Last checked 2026-12-29 20:07 UTC. **800** open postings match, **139** first seen in the last 7 days.
+Last checked 2026-12-30 06:46 UTC. **803** open postings match, **135** first seen in the last 7 days.
 
 ## New in the last 7 days
 
 | Company | Role | Location | First seen |
 |---|---|---|---|
+| Qualitest | [Enablement Intern, AI Center of Excellence](https://go.vansh.nyc/2cO?s=y) | Remote, United States | 2026-12-30 |
+| Qualcomm | [Camera HW ASIC Verification Intern](https://go.vansh.nyc/11z?s=y) | Vancouver, Canada | 2026-12-30 |
+| PCL Construction | [Software Developer Intern](https://go.vansh.nyc/2cD?s=y) | Edmonton, Canada | 2026-12-30 |
+| PCL Construction | [Data Science Intern](https://go.vansh.nyc/2cE?s=y) | Edmonton, Canada | 2026-12-30 |
+| Loop | [AI Software Engineer Intern](https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1?utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-12-30 |
+| Loop | [AI Software Engineer Intern](https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-30 |
+| Glydways | [Autonomy Software Engineering Intern](https://go.vansh.nyc/2cQ?s=y) | Remote, United States | 2026-12-30 |
+| CareSource | [Data Science Intern](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Data-Science-Intern_R14306?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-30 |
+| CareSource | [2027 Summer Internship - Quality and Performance Outcomes](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Quality-and-Performance-Outcomes_R14177?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-30 |
 | Turner & Townsend | [Digital Co-op](https://go.vansh.nyc/2cw?s=y) | Toronto, Canada | 2026-12-29 |
-| Salesforce | [Product Management Intern - Product Management](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management_JR367659-1?utm_source=Simplify&ref=Simplify) | SF, NYC | 2026-12-29 |
 | Port Authority NY NJ | [Summer Intern - E-ZPass Customer Service & Data Analytics](https://jobs.jobvite.com/panynj/job/oYNeBfwk?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-29 |
 | Port Authority NY NJ | [Roadside Tolling and Data Analytics Intern](https://go.vansh.nyc/28q?s=y) | New York, NY | 2026-12-29 |
 | Port Authority NY NJ | [Customer Service & Data Analytics Intern, E-ZPass](https://go.vansh.nyc/2cg?s=y) | New York, NY | 2026-12-29 |
@@ -133,6 +141,11 @@ Last checked 2026-12-29 20:07 UTC. **800** open postings match, **139** first se
 | Metropolitan Transportation Authority | [Ridership Analysis Modeling Intern](https://jobs.jobvite.com/metropolitantransportationauthority/job/oqTfBfwT?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-24 |
 | Kepler Communications | [Guidance, Navigation and Control Software Intern](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307/apply?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-24 |
 | Connor, Clark & Lunn Financial Group | [Investment Data Architecture Intern](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4566507009&utm_source=Simplify&ref=Simplify) | Vancouver, BC, Canada | 2026-12-24 |
+
+## Still open
+
+| Company | Role | Location | First seen |
+|---|---|---|---|
 | tarte cosmetics | [Product Development Intern](https://apply.workable.com/tarte-inc/j/5A398C1AC3/apply?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-23 |
 | Rio Tinto | [Data Engineer Intern](https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056?utm_source=Simplify&ref=Simplify) | Montreal, QC, Canada, Labrador City, NL, Canada, Sept-Iles, QC, Canada | 2026-12-23 |
 | Port Authority NY NJ | [Summer Intern - Tunnel, Bridges, And Terminals, Revenue and Recovery](https://jobs.jobvite.com/panynj/job/otOeBfwQ?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-23 |
@@ -145,11 +158,6 @@ Last checked 2026-12-29 20:07 UTC. **800** open postings match, **139** first se
 | Chubb | [Summer Intern - Analytics](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746?utm_source=Simplify&ref=Simplify) | Markham, ON, Canada | 2026-12-23 |
 | CYLNDR Studios | [Junior Developer Intern](https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153?utm_source=Simplify&ref=Simplify) | Durham, NC, NYC | 2026-12-23 |
 | BDO Canada | [Technical Consulting Co-op Intern - Multiple Teams](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada, Calgary, AB, Canada, Oakville, ON, Canada, Ottawa, ON, Canada, Vancouver, BC, Canada, Halifax Regional Municipality, NS, Canada | 2026-12-23 |
-
-## Still open
-
-| Company | Role | Location | First seen |
-|---|---|---|---|
 | Techo-Bloc | [Data Management Intern - Operations](https://jobs.smartrecruiters.com/techo-bloc/744000168564360?utm_source=Simplify&ref=Simplify) | Saint-Hubert, Longueuil, QC, Canada | 2026-12-22 |
 | Sun Life | [Data Analyst Intern](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313?utm_source=Simplify&ref=Simplify) | Montreal, QC, Canada, Toronto, ON, Canada, Waterloo, ON, Canada | 2026-12-22 |
 | Seagate Technology | [Software Engineer Intern - Edge Engineering, Client Software](https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Bloomington, MN, Fremont, CA, Shakopee, MN, Remote in USA, Longmont, CO, Edina, MN | 2026-12-22 |
@@ -389,7 +397,6 @@ Last checked 2026-12-29 20:07 UTC. **800** open postings match, **139** first se
 | Qualcomm | [Deep Learning Research Intern, Embodied AI Systems](https://go.vansh.nyc/ZM?s=y) | Markham, Canada | 2026-12-19 |
 | Qualcomm | [Deep Learning Research Intern](https://qualcomm.eightfold.ai/careers/job/446721913898?utm_source=Simplify&ref=Simplify) | Markham, ON, Canada | 2026-12-19 |
 | Qualcomm | [Camera Systems Intern](https://go.vansh.nyc/11v?s=y) | Vancouver, Canada | 2026-12-19 |
-| Qualcomm | [Camera HW ASIC Verification Intern](https://qualcomm.eightfold.ai/careers/job/446721829462?utm_source=Simplify&ref=Simplify) | Vancouver, BC, Canada | 2026-12-19 |
 | Qualcomm | [Camera Design Engineering Intern](https://go.vansh.nyc/Yi?s=y) | Vancouver, Canada | 2026-12-19 |
 | Qualcomm | [Automotive Engineering Intern](https://go.vansh.nyc/aW?s=y) | Markham, ON, Canada | 2026-12-19 |
 | Qualcomm | [Applied AI Engineering Intern, Hardware Systems](https://go.vansh.nyc/et?s=y) | Vancouver, BC, Canada | 2026-12-19 |
@@ -552,7 +559,6 @@ Last checked 2026-12-29 20:07 UTC. **800** open postings match, **139** first se
 | Invenergy | [Data Engineer Intern, Operations Engineering](https://go.vansh.nyc/1Zy?s=y) | Chicago, IL | 2026-12-19 |
 | Invenergy | [Data Engineer Intern - Operations Engineering](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1?utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-12-19 |
 | Invenergy | [Applied AI Intern, Enterprise Analytics & AI](https://go.vansh.nyc/1ZE?s=y) | Chicago, IL | 2026-12-19 |
-| Invenergy | [Applied AI Intern - Enterprise Analytics & AI](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1?utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-12-19 |
 | Intercept | [Solutions Engineer Co-op](https://intercept.bamboohr.com/careers/49/?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
 | Intercept | [Product Co-op](https://intercept.bamboohr.com/careers/48/?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
 | Intercept | [Analytics & Intelligence Co-op](https://intercept.bamboohr.com/careers/50/?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
@@ -589,7 +595,6 @@ Last checked 2026-12-29 20:07 UTC. **800** open postings match, **139** first se
 | Headlands Technologies | [Quantitative Researcher – New Grad](https://job-boards.greenhouse.io/headlandstechnologiesllc/jobs/4227566009) | Amsterdam; Chicago; London; New York | 2026-12-19 |
 | Headlands Technologies | [C++ Software Developer - New Grad](https://job-boards.greenhouse.io/headlandstechnologiesllc/jobs/4336806009) | Amsterdam; Chicago | 2026-12-19 |
 | HUB International | [AI Engineering Intern](https://go.vansh.nyc/1vr?s=y) | Chicago, IL | 2026-12-19 |
-| HCSC | [Product Engineer Intern](https://go.vansh.nyc/T7?s=y) | Chicago, IL, Richardson, TX | 2026-12-19 |
 | HCSC | [Infrastructure Engineer Intern](https://go.vansh.nyc/1R8?s=y) | Chicago, IL, Richardson, TX | 2026-12-19 |
 | HCSC | [Cybersecurity Operations Intern](https://go.vansh.nyc/11Z?s=y) | Chicago, IL | 2026-12-19 |
 | Grey State Apparel | [Data Analyst Intern](https://go.vansh.nyc/1qN?s=y) | New York, NY | 2026-12-19 |
@@ -774,13 +779,11 @@ Last checked 2026-12-29 20:07 UTC. **800** open postings match, **139** first se
 | Aptiv | [Linux Engineering Intern](https://go.vansh.nyc/eM?s=y) | Kanata, Canada | 2026-12-19 |
 | Aptiv | [HVP/Certification Engineer Intern](https://go.vansh.nyc/f8?s=y) | Kanata, Canada | 2026-12-19 |
 | Aptiv | [Engineering Intern](https://go.vansh.nyc/i0?s=y) | Kanata, Canada, Ottawa, Canada | 2026-12-19 |
-| Aptiv | [Cloud Software Engineer Intern](https://go.vansh.nyc/hZ?s=y) | Kanata, Canada, Ottawa, Canada | 2026-12-19 |
 | Apple Bank | [Information Security Intern 🛂](https://go.vansh.nyc/VV?s=y) | New York, NY | 2026-12-19 |
 | Analog Devices | [Product Engineer Intern - Product Development](https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Ottawa/Product-Engineering--Prod-Dev--Intern_R267447?utm_source=Simplify&ref=Simplify) | Ottawa, ON, Canada | 2026-12-19 |
 | Analog Devices | [Embedded Software Engineer Intern](https://go.vansh.nyc/Jm?s=y) | Toronto, Canada, Vancouver, Canada | 2026-12-19 |
 | Amgen | [Graduate Intern](https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Grad-Intern---R-D-TSRS-Data-Sciences-Operations---Analytic--Summer-2027-_R-260585?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-19 |
 | American Express | [AI Engineer Intern, Enterprise Technology Services 🛂](https://go.vansh.nyc/7c?s=y) | New York, NY | 2026-12-19 |
-| Amazon | [Software Engineer Intern - Machine Learning/Automated Reasoning](https://amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027?utm_source=Simplify&ref=Simplify) | Boston, MA, Seattle, WA, Austin, TX, Irvine, CA, Arlington County, Arlington, VA, NYC, Bellevue, WA, Sunnyvale, CA, San Diego, CA | 2026-12-19 |
 | Amazon | [Software Development Engineer Intern](https://go.vansh.nyc/IN?s=y) | Vancouver, Canada | 2026-12-19 |
 | Amazon | [Robotics Software Development Engineer Intern](https://go.vansh.nyc/1Ws?s=y) | Toronto, Canada | 2026-12-19 |
 | Amazon | [Machine Learning Systems Software Development Engineer Intern, Annapurna Labs](https://go.vansh.nyc/MP?s=y) | Toronto, Canada | 2026-12-19 |

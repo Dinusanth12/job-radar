@@ -515,6 +515,16 @@
   "title": "Agile Center of Excellence Co-op Intern",
   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148?utm_source=Simplify&ref=Simplify"
  },
+ "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-business-analyst-co-op-intern-data-and-change-management-toronto-on-canada": {
+  "company": "Bank of Montreal",
+  "first_seen": "2026-12-30",
+  "id": "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-business-analyst-co-op-intern-data-and-change-management-toronto-on-canada",
+  "location": "Toronto, ON, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Business Analyst Co-op Intern - Data and Change Management",
+  "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Data-and-Change-Management--Summer-2027--Co-op-Internship----4-Months_R260035196-1?utm_source=Simplify&ref=Simplify"
+ },
  "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-business-analyst-co-op-intern-summer-2027-4-months-toronto-on-canada": {
   "company": "Bank of Montreal",
   "first_seen": "2026-12-28",
@@ -8197,11 +8207,12 @@
   "url": "https://go.vansh.nyc/19b?s=y"
  },
  "list:vanshb03/Summer2027-Internships:telus-digital-software-engineering-co-op-vancouver-canada": {
+  "closed": "2026-12-30",
   "company": "TELUS Digital",
   "first_seen": "2026-12-19",
   "id": "list:vanshb03/Summer2027-Internships:telus-digital-software-engineering-co-op-vancouver-canada",
   "location": "Vancouver, Canada",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Software Engineering Co-op",
   "url": "https://go.vansh.nyc/hb?s=y"

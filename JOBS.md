@@ -1,6 +1,6 @@
 # Job radar
 
-Last checked 2026-12-30 06:46 UTC. **803** open postings match, **135** first seen in the last 7 days.
+Last checked 2026-12-30 19:41 UTC. **803** open postings match, **136** first seen in the last 7 days.
 
 ## New in the last 7 days
 
@@ -15,6 +15,7 @@ Last checked 2026-12-30 06:46 UTC. **803** open postings match, **135** first se
 | Glydways | [Autonomy Software Engineering Intern](https://go.vansh.nyc/2cQ?s=y) | Remote, United States | 2026-12-30 |
 | CareSource | [Data Science Intern](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Data-Science-Intern_R14306?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-30 |
 | CareSource | [2027 Summer Internship - Quality and Performance Outcomes](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Quality-and-Performance-Outcomes_R14177?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-30 |
+| Bank of Montreal | [Business Analyst Co-op Intern - Data and Change Management](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Data-and-Change-Management--Summer-2027--Co-op-Internship----4-Months_R260035196-1?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-30 |
 | Turner & Townsend | [Digital Co-op](https://go.vansh.nyc/2cw?s=y) | Toronto, Canada | 2026-12-29 |
 | Port Authority NY NJ | [Summer Intern - E-ZPass Customer Service & Data Analytics](https://jobs.jobvite.com/panynj/job/oYNeBfwk?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-29 |
 | Port Authority NY NJ | [Roadside Tolling and Data Analytics Intern](https://go.vansh.nyc/28q?s=y) | New York, NY | 2026-12-29 |
@@ -261,7 +262,6 @@ Last checked 2026-12-30 06:46 UTC. **803** open postings match, **135** first se
 | Talos | [Software Engineer Intern, Dealer](https://go.vansh.nyc/1kX?s=y) | New York, NY | 2026-12-19 |
 | TRC Companies | [GIS Intern](https://careers.trccompanies.com/jobs/28698?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Seattle, WA, Houston, TX, Lakewood, CO, Raleigh, NC, Chicago, IL, Phoenix, AZ | 2026-12-19 |
 | TP-ICAP | [Business Management & Analytics Intern](https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/New-York/Liquidnet-Business-Management---Analytics-Summer-Internship_R6050?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-19 |
-| TELUS Digital | [Software Engineering Co-op](https://go.vansh.nyc/hb?s=y) | Vancouver, Canada | 2026-12-19 |
 | Syntax | [Index Analyst Intern](https://jobs.lever.co/syntax/75c16db8-4cfd-4d7c-98b0-c9153e2034fe/apply?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-19 |
 | Synopsys | [Technical Engineer Intern](https://go.vansh.nyc/10b?s=y) | Ottawa, Canada | 2026-12-19 |
 | Synopsys | [Engineering Documentation and AI Automation Co-op](https://go.vansh.nyc/1uz?s=y) | Nepean, Canada | 2026-12-19 |

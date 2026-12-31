@@ -219,6 +219,66 @@
   "title": "RDQA External Partner Oversight Intern",
   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017292445?utm_source=Simplify&ref=Simplify"
  },
+ "list:SimplifyJobs/Summer2027-Internships:activision-blizzard-data-analytics-co-op-data-analytics-vancouver-bc-canada": {
+  "company": "Activision-Blizzard",
+  "first_seen": "2026-12-31",
+  "id": "list:SimplifyJobs/Summer2027-Internships:activision-blizzard-data-analytics-co-op-data-analytics-vancouver-bc-canada",
+  "location": "Vancouver, BC, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Data Analytics Co-op - Data Analytics",
+  "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Data-Analytics---Demonware--Vancouver-_R028406?utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:activision-blizzard-engine-programming-intern-montreal-qc-canada": {
+  "company": "Activision-Blizzard",
+  "first_seen": "2026-12-31",
+  "id": "list:SimplifyJobs/Summer2027-Internships:activision-blizzard-engine-programming-intern-montreal-qc-canada",
+  "location": "Montreal, QC, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Engine Programming Intern",
+  "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Montreal---Activision--Beenox/Beenox-Stage-t-2027---Stagiaire-Programmation-de-Moteur_R028420?utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:activision-blizzard-gameplay-programmer-intern-montreal-qc-canada": {
+  "company": "Activision-Blizzard",
+  "first_seen": "2026-12-31",
+  "id": "list:SimplifyJobs/Summer2027-Internships:activision-blizzard-gameplay-programmer-intern-montreal-qc-canada",
+  "location": "Montreal, QC, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Gameplay Programmer Intern",
+  "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Montreal---Activision--Beenox/Beenox-Stage-t-2027---Programmation-en-Jouabilit_R028424?utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:activision-blizzard-programming-and-automation-intern-qu-bec-city-qc-canada": {
+  "company": "Activision-Blizzard",
+  "first_seen": "2026-12-31",
+  "id": "list:SimplifyJobs/Summer2027-Internships:activision-blizzard-programming-and-automation-intern-qu-bec-city-qc-canada",
+  "location": "Qu\u00e9bec City, QC, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Programming and Automation Intern",
+  "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Quebec/Beenox-t-2027---Stagiaire-en-programmation-et-automatisation_R028425-1?utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:activision-blizzard-software-engineering-co-op-software-development-vancouver-bc-canada": {
+  "company": "Activision-Blizzard",
+  "first_seen": "2026-12-31",
+  "id": "list:SimplifyJobs/Summer2027-Internships:activision-blizzard-software-engineering-co-op-software-development-vancouver-bc-canada",
+  "location": "Vancouver, BC, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Software Engineering Co-op - Software Development",
+  "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Vancouver-_R028404?utm_source=Simplify&ref=Simplify"
+ },
+ "list:SimplifyJobs/Summer2027-Internships:activision-blizzard-ui-programming-intern-qu-bec-city-qc-canada": {
+  "company": "Activision-Blizzard",
+  "first_seen": "2026-12-31",
+  "id": "list:SimplifyJobs/Summer2027-Internships:activision-blizzard-ui-programming-intern-qu-bec-city-qc-canada",
+  "location": "Qu\u00e9bec City, QC, Canada",
+  "open": true,
+  "posted": "",
+  "title": "UI Programming Intern",
+  "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Quebec/Stage-Beenox-t-2027---Stagiaire-en-programmation-UI_R028423?utm_source=Simplify&ref=Simplify"
+ },
  "list:SimplifyJobs/Summer2027-Internships:acuity-insurance-software-engineer-intern-remote-in-usa-sheboygan-wi": {
   "company": "Acuity Insurance",
   "first_seen": "2026-12-19",
@@ -362,11 +422,12 @@
   "url": "https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:amazon-junior-software-development-engineer-intern-jr-developer-program-vancouver-bc-canada": {
+  "closed": "2026-12-31",
   "company": "Amazon",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:amazon-junior-software-development-engineer-intern-jr-developer-program-vancouver-bc-canada",
   "location": "Vancouver, BC, Canada",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
   "url": "https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program?utm_source=Simplify&ref=Simplify"
@@ -523,7 +584,7 @@
   "open": true,
   "posted": "",
   "title": "Business Analyst Co-op Intern - Data and Change Management",
-  "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Data-and-Change-Management--Summer-2027--Co-op-Internship----4-Months_R260035196-1?utm_source=Simplify&ref=Simplify"
+  "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Business-Analyst--Data-and-Change-Management--Summer-2027--Co-op-Internship----4-Months_R260035196?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:bank-of-montreal-business-analyst-co-op-intern-summer-2027-4-months-toronto-on-canada": {
   "company": "Bank of Montreal",
@@ -901,11 +962,12 @@
   "url": "https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Oakville-ON/Digital-Customer-Experience-Student---Summer-2027--4-months-_JR168644?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:cantor-fitzgerald-fpga-technology-intern-nyc": {
+  "closed": "2026-12-31",
   "company": "Cantor Fitzgerald",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:cantor-fitzgerald-fpga-technology-intern-nyc",
   "location": "NYC",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "FPGA Technology Intern",
   "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250628?utm_source=Simplify&ref=Simplify"
@@ -1013,11 +1075,12 @@
   "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:caresource-data-science-intern-remote-in-usa": {
+  "closed": "2026-12-31",
   "company": "CareSource",
   "first_seen": "2026-12-30",
   "id": "list:SimplifyJobs/Summer2027-Internships:caresource-data-science-intern-remote-in-usa",
   "location": "Remote in USA",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Data Science Intern",
   "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Data-Science-Intern_R14306?utm_source=Simplify&ref=Simplify"
@@ -3963,6 +4026,16 @@
   "title": "Data Science Intern",
   "url": "https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1?utm_source=Simplify&ref=Simplify"
  },
+ "list:SimplifyJobs/Summer2027-Internships:united-airlines-digital-technology-intern-houston-tx-chicago-il": {
+  "company": "United Airlines",
+  "first_seen": "2026-12-31",
+  "id": "list:SimplifyJobs/Summer2027-Internships:united-airlines-digital-technology-intern-houston-tx-chicago-il",
+  "location": "Houston, TX, Chicago, IL",
+  "open": true,
+  "posted": "",
+  "title": "Digital Technology Intern",
+  "url": "https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Intern---Digital-Technology--Summer-2027-_WHQ00026602?utm_source=Simplify&ref=Simplify"
+ },
  "list:SimplifyJobs/Summer2027-Internships:university-corporation-for-atmospheric-research-student-intern-remote-in-usa-boulder-co": {
   "company": "University Corporation for Atmospheric Research",
   "first_seen": "2026-12-19",
@@ -4053,6 +4126,26 @@
   "posted": "",
   "title": "Undergraduate Business Technology Solutions Intern, Data & Software Engineering",
   "url": "https://go.vansh.nyc/26u?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:activision-blizzard-data-analytics-co-op-vancouver-canada": {
+  "company": "Activision Blizzard",
+  "first_seen": "2026-12-31",
+  "id": "list:vanshb03/Summer2027-Internships:activision-blizzard-data-analytics-co-op-vancouver-canada",
+  "location": "Vancouver, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Data Analytics Co-op",
+  "url": "https://go.vansh.nyc/2dz?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:activision-blizzard-software-engineering-co-op-vancouver-canada": {
+  "company": "Activision Blizzard",
+  "first_seen": "2026-12-31",
+  "id": "list:vanshb03/Summer2027-Internships:activision-blizzard-software-engineering-co-op-vancouver-canada",
+  "location": "Vancouver, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Software Engineering Co-op",
+  "url": "https://go.vansh.nyc/2dA?s=y"
  },
  "list:vanshb03/Summer2027-Internships:addepar-ai-engineering-intern-new-york-ny": {
   "company": "Addepar",
@@ -5412,11 +5505,12 @@
   "url": "https://go.vansh.nyc/1cm?s=y"
  },
  "list:vanshb03/Summer2027-Internships:dalio-family-office-data-ai-intern-new-york-ny": {
+  "closed": "2026-12-31",
   "company": "Dalio Family Office",
   "first_seen": "2026-12-26",
   "id": "list:vanshb03/Summer2027-Internships:dalio-family-office-data-ai-intern-new-york-ny",
   "location": "New York, NY",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Data & AI Intern",
   "url": "https://go.vansh.nyc/29x?s=y"
@@ -6304,11 +6398,12 @@
   "url": "https://go.vansh.nyc/9d?s=y"
  },
  "list:vanshb03/Summer2027-Internships:jpmorganchase-machine-learning-intern-nlp-new-york-ny": {
+  "closed": "2026-12-31",
   "company": "JPMorganChase",
   "first_seen": "2026-12-19",
   "id": "list:vanshb03/Summer2027-Internships:jpmorganchase-machine-learning-intern-nlp-new-york-ny",
   "location": "New York, NY",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Machine Learning Intern, NLP",
   "url": "https://go.vansh.nyc/bI?s=y"
@@ -6573,6 +6668,16 @@
   "posted": "",
   "title": "AI Development Intern, Data Services",
   "url": "https://go.vansh.nyc/1V0?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:marvell-digital-ic-design-co-op-ottawa-canada": {
+  "company": "Marvell",
+  "first_seen": "2026-12-31",
+  "id": "list:vanshb03/Summer2027-Internships:marvell-digital-ic-design-co-op-ottawa-canada",
+  "location": "Ottawa, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Digital IC Design Co-op",
+  "url": "https://go.vansh.nyc/2dH?s=y"
  },
  "list:vanshb03/Summer2027-Internships:mastercard-software-engineer-intern-vancouver-canada": {
   "company": "Mastercard",
@@ -7145,11 +7250,12 @@
   "url": "https://go.vansh.nyc/22U?s=y"
  },
  "list:vanshb03/Summer2027-Internships:port-authority-ny-nj-data-analytics-business-intelligence-intern-new-york-ny": {
+  "closed": "2026-12-31",
   "company": "Port Authority NY NJ",
   "first_seen": "2026-12-19",
   "id": "list:vanshb03/Summer2027-Internships:port-authority-ny-nj-data-analytics-business-intelligence-intern-new-york-ny",
   "location": "New York, NY",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Data Analytics & Business Intelligence Intern",
   "url": "https://go.vansh.nyc/23l?s=y"
@@ -7704,6 +7810,16 @@
   "posted": "",
   "title": "Enablement Intern, AI Center of Excellence",
   "url": "https://go.vansh.nyc/2cO?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:qualitest-software-development-intern-remote-united-states": {
+  "company": "Qualitest",
+  "first_seen": "2026-12-31",
+  "id": "list:vanshb03/Summer2027-Internships:qualitest-software-development-intern-remote-united-states",
+  "location": "Remote, United States",
+  "open": true,
+  "posted": "",
+  "title": "Software Development Intern",
+  "url": "https://go.vansh.nyc/2dy?s=y"
  },
  "list:vanshb03/Summer2027-Internships:qube-research-and-technologies-fpga-engineering-intern-new-york-ny": {
   "company": "Qube Research and Technologies",

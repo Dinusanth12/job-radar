@@ -1175,6 +1175,16 @@
   "title": "Product Intern - Travel",
   "url": "https://job-boards.greenhouse.io/clear/jobs/8507148?utm_source=Simplify&ref=Simplify"
  },
+ "list:SimplifyJobs/Summer2027-Internships:cnh-industrial-geomatics-engineer-intern-calgary-ab-canada": {
+  "company": "CNH Industrial",
+  "first_seen": "2026-12-31",
+  "id": "list:SimplifyJobs/Summer2027-Internships:cnh-industrial-geomatics-engineer-intern-calgary-ab-canada",
+  "location": "Calgary, AB, Canada",
+  "open": true,
+  "posted": "",
+  "title": "Geomatics Engineer Intern",
+  "url": "https://join.cnh.com/job/Calgary-Geomatics-Engineer-Intern-AB/1367232055/?ats=successfactors&utm_source=Simplify&ref=Simplify"
+ },
  "list:SimplifyJobs/Summer2027-Internships:codal-full-stack-software-engineer-intern-chicago-il": {
   "company": "Codal",
   "first_seen": "2026-12-29",
@@ -3177,11 +3187,12 @@
   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713-1?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:royal-bank-of-canada-data-analyst-intern-toronto-on-canada": {
+  "closed": "2026-12-31",
   "company": "Royal Bank of Canada",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:royal-bank-of-canada-data-analyst-intern-toronto-on-canada",
   "location": "Toronto, ON, Canada",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Data Analyst Intern",
   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Insurance--Summer-Data-Analyst--4-months-_R-0000195187?utm_source=Simplify&ref=Simplify"
@@ -3477,11 +3488,12 @@
   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752-2?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:royal-bank-of-canada-wealth-management-summer-data-analyst-intern-richmond-hill-on-canada": {
+  "closed": "2026-12-31",
   "company": "Royal Bank of Canada",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:royal-bank-of-canada-wealth-management-summer-data-analyst-intern-richmond-hill-on-canada",
   "location": "Richmond Hill, ON, Canada",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Wealth Management Summer Data Analyst Intern",
   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/RICHMOND-HILL-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Data-Analyst--4-months-_R-0000195332?utm_source=Simplify&ref=Simplify"
@@ -4047,12 +4059,11 @@
   "url": "https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-NSF-Unidata-Student-Intern_REQ-2026-252-1?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:university-of-phoenix-data-engineer-intern-remote-in-usa": {
-  "closed": "2026-12-26",
   "company": "University of Phoenix",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:university-of-phoenix-data-engineer-intern-remote-in-usa",
   "location": "Remote in USA",
-  "open": false,
+  "open": true,
   "posted": "",
   "title": "Data Engineer Intern",
   "url": "https://uop.avature.net/careers/JobDetail/26122?utm_source=Simplify&ref=Simplify"

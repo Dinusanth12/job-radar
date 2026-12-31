@@ -1,6 +1,6 @@
 # Job radar
 
-Last checked 2026-12-31 06:44 UTC. **808** open postings match, **137** first seen in the last 7 days.
+Last checked 2026-12-31 19:57 UTC. **808** open postings match, **138** first seen in the last 7 days.
 
 ## New in the last 7 days
 
@@ -9,6 +9,7 @@ Last checked 2026-12-31 06:44 UTC. **808** open postings match, **137** first se
 | United Airlines | [Digital Technology Intern](https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Intern---Digital-Technology--Summer-2027-_WHQ00026602?utm_source=Simplify&ref=Simplify) | Houston, TX, Chicago, IL | 2026-12-31 |
 | Qualitest | [Software Development Intern](https://go.vansh.nyc/2dy?s=y) | Remote, United States | 2026-12-31 |
 | Marvell | [Digital IC Design Co-op](https://go.vansh.nyc/2dH?s=y) | Ottawa, Canada | 2026-12-31 |
+| CNH Industrial | [Geomatics Engineer Intern](https://join.cnh.com/job/Calgary-Geomatics-Engineer-Intern-AB/1367232055/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Calgary, AB, Canada | 2026-12-31 |
 | Activision-Blizzard | [UI Programming Intern](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Quebec/Stage-Beenox-t-2027---Stagiaire-en-programmation-UI_R028423?utm_source=Simplify&ref=Simplify) | Québec City, QC, Canada | 2026-12-31 |
 | Activision-Blizzard | [Software Engineering Co-op - Software Development](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Vancouver-_R028404?utm_source=Simplify&ref=Simplify) | Vancouver, BC, Canada | 2026-12-31 |
 | Activision-Blizzard | [Programming and Automation Intern](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Quebec/Beenox-t-2027---Stagiaire-en-programmation-et-automatisation_R028425-1?utm_source=Simplify&ref=Simplify) | Québec City, QC, Canada | 2026-12-31 |
@@ -234,6 +235,7 @@ Last checked 2026-12-31 06:44 UTC. **808** open postings match, **137** first se
 | Veeda AI | [Software Engineering Intern](https://go.vansh.nyc/fr?s=y) | Toronto, Canada | 2026-12-19 |
 | Vantor | [AI Engineer Intern](https://go.vansh.nyc/13t?s=y) | Remote, United States | 2026-12-19 |
 | Upstart | [Applied Scientist Intern](https://go.vansh.nyc/1m4?s=y) | Remote, United States | 2026-12-19 |
+| University of Phoenix | [Data Engineer Intern](https://uop.avature.net/careers/JobDetail/26122?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-19 |
 | University of Phoenix | [Application Engineer Intern](https://go.vansh.nyc/20G?s=y) | Remote, United States | 2026-12-19 |
 | University Corporation for Atmospheric Research | [Student Intern](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-NSF-Unidata-Student-Intern_REQ-2026-252-1?utm_source=Simplify&ref=Simplify) | Remote in USA, Boulder, CO | 2026-12-19 |
 | United Wholesale Mortgage | [Technology Intern Program](https://go.vansh.nyc/1mx?s=y) | Remote, United States | 2026-12-19 |
@@ -309,7 +311,6 @@ Last checked 2026-12-31 06:44 UTC. **808** open postings match, **137** first se
 | Salesforce | [Product & Program Management Intern](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1?utm_source=Simplify&ref=Simplify) | SF, NYC | 2026-12-19 |
 | SOTI | [Software Developer Intern, XSight](https://go.vansh.nyc/ZV?s=y) | Mississauga, Canada | 2026-12-19 |
 | SOTI | [Software Developer Intern](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10718?utm_source=Simplify&ref=Simplify) | Mississauga, ON, Canada | 2026-12-19 |
-| Royal Bank of Canada | [Wealth Management Summer Data Analyst Intern](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/RICHMOND-HILL-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Data-Analyst--4-months-_R-0000195332?utm_source=Simplify&ref=Simplify) | Richmond Hill, ON, Canada | 2026-12-19 |
 | Royal Bank of Canada | [Wealth Management Intern - Technology/Developer](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752-2?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada, Vancouver, BC, Canada | 2026-12-19 |
 | Royal Bank of Canada | [Wealth Management Data Analyst Intern](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759-1?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada, Vancouver, BC, Canada | 2026-12-19 |
 | Royal Bank of Canada | [Technology Intern - Developer](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752-1?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
@@ -339,7 +340,6 @@ Last checked 2026-12-31 06:44 UTC. **808** open postings match, **137** first se
 | Royal Bank of Canada | [Data Analyst Intern - Personal Banking](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713-1?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
 | Royal Bank of Canada | [Data Analyst Intern - CLAO - 8 Months](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CLAO--Data-Analyst-Intern--8-Months-_R-0000195050?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
 | Royal Bank of Canada | [Data Analyst Intern - CLAO](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CLAO--Data-Analyst-Intern--8-Months-_R-0000195050-1?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
-| Royal Bank of Canada | [Data Analyst Intern](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Insurance--Summer-Data-Analyst--4-months-_R-0000195187?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
 | Royal Bank of Canada | [Data Analyst Co-op Intern](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Intern--4-Months-_R-0000194150-1?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
 | Royal Bank of Canada | [Capital Markets Intern - Quantitative Technology Services, Software Developer](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037?utm_source=Simplify&ref=Simplify) | Bedford, NS, Canada | 2026-12-19 |
 | Royal Bank of Canada | [Capital Markets Co-op - QTS, Software Developer](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037-1?utm_source=Simplify&ref=Simplify) | Bedford, NS, Canada | 2026-12-19 |

@@ -1,6 +1,6 @@
 # Job radar
 
-Last checked 2026-12-31 19:57 UTC. **808** open postings match, **138** first seen in the last 7 days.
+Last checked 2027-01-01 07:11 UTC. **803** open postings match, **136** first seen in the last 7 days.
 
 ## New in the last 7 days
 
@@ -142,13 +142,13 @@ Last checked 2026-12-31 19:57 UTC. **808** open postings match, **138** first se
 | Autodesk | [Cloud Developer Intern, Time Tracking](https://go.vansh.nyc/29F?s=y) | Montreal, Canada | 2026-12-26 |
 | Autodesk | [Cloud Developer Intern - Time Tracking](https://autodesk.eightfold.ai/careers/job/1443154510155?utm_source=Simplify&ref=Simplify) | Montreal, QC, Canada | 2026-12-26 |
 | Aecon Group | [GIS Analyst Co-op](https://jobs.aecon.com/job/Toronto-GIS-Analyst-Co-op-ON/609253917/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-26 |
-| West Monroe | [Cybersecurity & Cloud and Infrastructure Consulting Intern](https://go.vansh.nyc/28T?s=y) | New York, NY | 2026-12-25 |
-| West Monroe | [Cybersecurity & Cloud and Infrastructure Consulting Intern](https://go.vansh.nyc/28V?s=y) | Chicago, IL | 2026-12-25 |
 
 ## Still open
 
 | Company | Role | Location | First seen |
 |---|---|---|---|
+| West Monroe | [Cybersecurity & Cloud and Infrastructure Consulting Intern](https://go.vansh.nyc/28T?s=y) | New York, NY | 2026-12-25 |
+| West Monroe | [Cybersecurity & Cloud and Infrastructure Consulting Intern](https://go.vansh.nyc/28V?s=y) | Chicago, IL | 2026-12-25 |
 | TD Synnex | [AI Pioneer Intern](https://go.vansh.nyc/28E?s=y) | Mississauga, Canada | 2026-12-24 |
 | Synopsys | [AI Engineering Intern](https://go.vansh.nyc/22B?s=y) | Mississauga, Canada | 2026-12-24 |
 | Silna Health | [AI Deployment Analyst Intern](https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-24 |
@@ -485,7 +485,6 @@ Last checked 2026-12-31 19:57 UTC. **808** open postings match, **138** first se
 | NVIDIA | [Software Engineer Intern, Simulation Technology](https://go.vansh.nyc/1LG?s=y) | Santa Clara, CA, Canada, United States | 2026-12-19 |
 | NVIDIA | [Software Engineer Intern, AI Inference Systems](https://go.vansh.nyc/1PF?s=y) | Remote, Canada | 2026-12-19 |
 | NVIDIA | [Software Engineer Intern - AI Inference Systems](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447?utm_source=Simplify&ref=Simplify) | Canada, Remote in Canada | 2026-12-19 |
-| NVIDIA | [Math Libraries Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Math-Libraries-Intern--cuEST---Summer-2027_JR2028449?utm_source=Simplify&ref=Simplify) | Canada, Santa Clara, CA, United States | 2026-12-19 |
 | NVIDIA | [Industrial Automation and Simulation Intern, Omniverse Product Management](https://go.vansh.nyc/22b?s=y) | Canada, Santa Clara, CA, United States | 2026-12-19 |
 | NVIDIA | [Industrial Automation and Simulation Intern - Omniverse Product Management](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977?utm_source=Simplify&ref=Simplify) | Canada, Santa Clara, CA, United States | 2026-12-19 |
 | NVIDIA | [Developer Technology Intern](https://go.vansh.nyc/1LH?s=y) | Santa Clara, CA, Canada, United States | 2026-12-19 |
@@ -667,7 +666,6 @@ Last checked 2026-12-31 19:57 UTC. **808** open postings match, **138** first se
 | Constellation Brands | [AI Innovation Intern](https://go.vansh.nyc/1iF?s=y) | Rochester, NY, Chicago, IL | 2026-12-19 |
 | Coinbase | [Security Engineer Intern](https://go.vansh.nyc/1Ju?s=y) | New York, NY | 2026-12-19 |
 | Coinbase | [Forward Deployed Engineer Intern, HR Technology](https://go.vansh.nyc/Gv?s=y) | New York, NY | 2026-12-19 |
-| City of Woodstock | [GIS Co-op](https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies?utm_source=Simplify&ref=Simplify) | Woodstock, ON, Canada | 2026-12-19 |
 | City of New York | [Business Analyst Intern, QA College Aide](https://go.vansh.nyc/1YJ?s=y) | New York, NY | 2026-12-19 |
 | Citi | [Markets Analyst Intern, Quantitative Analysis](https://go.vansh.nyc/1LL?s=y) | New York, NY | 2026-12-19 |
 | Citadel | [Software Engineer Intern](https://go.vansh.nyc/3a?s=y) | New York, NY, Greenwich, CT, Miami, FL, Houston, TX | 2026-12-19 |
@@ -709,12 +707,9 @@ Last checked 2026-12-31 19:57 UTC. **808** open postings match, **138** first se
 | Capital One | [Backend Software Engineer Intern - Customer Acquisitions App Experience](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-19 |
 | Capcom | [Data Science & Business Analytics Intern](https://go.vansh.nyc/1Sh?s=y) | San Francisco, CA, Remote, United States | 2026-12-19 |
 | Canadian Solar | [Data Engineering Intern](https://go.vansh.nyc/1G8?s=y) | Kitchener, Canada | 2026-12-19 |
-| Camping World | [BI & AI Analyst Intern](https://go.vansh.nyc/1M2?s=y) | Chicago, IL | 2026-12-19 |
 | Camping World | [AI Intern](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Lincolnshire-IL/AI-Intern_26_09088?utm_source=Simplify&ref=Simplify) | Chicago, IL, Lincolnshire, IL | 2026-12-19 |
 | CWAN | [Software Development Intern](https://go.vansh.nyc/1cm?s=y) | Chicago, IL | 2026-12-19 |
-| CVS Health | [Software Engineering: Data & Intelligence Intern, Innovation & Technology](https://go.vansh.nyc/fn?s=y) | New York, NY | 2026-12-19 |
 | CVS Health | [Software Engineering Intern, Data & Intelligence](https://go.vansh.nyc/gu?s=y) | New York, NY | 2026-12-19 |
-| CVS Health | [Data Science Intern, Innovation & Technology](https://go.vansh.nyc/fm?s=y) | New York, NY | 2026-12-19 |
 | CME Group | [Data & Analytics Intern 🛂](https://go.vansh.nyc/1TO?s=y) | Chicago, IL | 2026-12-19 |
 | CME Group | [Cyber Defense Monitoring Intern 🛂](https://go.vansh.nyc/1NG?s=y) | Chicago, IL | 2026-12-19 |
 | CAE | [Full Stack Developer Intern, Training Center Operations Experience](https://go.vansh.nyc/F1?s=y) | Montreal, Canada | 2026-12-19 |

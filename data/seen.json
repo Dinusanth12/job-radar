@@ -1126,11 +1126,12 @@
   "url": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:city-of-woodstock-gis-co-op-woodstock-on-canada": {
+  "closed": "2027-01-01",
   "company": "City of Woodstock",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:city-of-woodstock-gis-co-op-woodstock-on-canada",
   "location": "Woodstock, ON, Canada",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "GIS Co-op",
   "url": "https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies?utm_source=Simplify&ref=Simplify"
@@ -2404,11 +2405,12 @@
   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:nvidia-math-libraries-intern-canada-santa-clara-ca-united-states": {
+  "closed": "2027-01-01",
   "company": "NVIDIA",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:nvidia-math-libraries-intern-canada-santa-clara-ca-united-states",
   "location": "Canada, Santa Clara, CA, United States",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Math Libraries Intern",
   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Math-Libraries-Intern--cuEST---Summer-2027_JR2028449?utm_source=Simplify&ref=Simplify"
@@ -4962,11 +4964,12 @@
   "url": "https://go.vansh.nyc/F1?s=y"
  },
  "list:vanshb03/Summer2027-Internships:camping-world-bi-ai-analyst-intern-chicago-il": {
+  "closed": "2027-01-01",
   "company": "Camping World",
   "first_seen": "2026-12-19",
   "id": "list:vanshb03/Summer2027-Internships:camping-world-bi-ai-analyst-intern-chicago-il",
   "location": "Chicago, IL",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "BI & AI Analyst Intern",
   "url": "https://go.vansh.nyc/1M2?s=y"
@@ -5476,21 +5479,23 @@
   "url": "https://go.vansh.nyc/FG?s=y"
  },
  "list:vanshb03/Summer2027-Internships:cvs-health-data-science-intern-innovation-technology-new-york-ny": {
+  "closed": "2027-01-01",
   "company": "CVS Health",
   "first_seen": "2026-12-19",
   "id": "list:vanshb03/Summer2027-Internships:cvs-health-data-science-intern-innovation-technology-new-york-ny",
   "location": "New York, NY",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Data Science Intern, Innovation & Technology",
   "url": "https://go.vansh.nyc/fm?s=y"
  },
  "list:vanshb03/Summer2027-Internships:cvs-health-software-engineering-data-intelligence-intern-innovation-technology-new-york-ny": {
+  "closed": "2027-01-01",
   "company": "CVS Health",
   "first_seen": "2026-12-19",
   "id": "list:vanshb03/Summer2027-Internships:cvs-health-software-engineering-data-intelligence-intern-innovation-technology-new-york-ny",
   "location": "New York, NY",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Software Engineering: Data & Intelligence Intern, Innovation & Technology",
   "url": "https://go.vansh.nyc/fn?s=y"

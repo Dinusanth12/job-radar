@@ -1,11 +1,12 @@
 # Job radar
 
-Last checked 2027-01-01 07:11 UTC. **803** open postings match, **136** first seen in the last 7 days.
+Last checked 2027-01-01 19:59 UTC. **803** open postings match, **136** first seen in the last 7 days.
 
 ## New in the last 7 days
 
 | Company | Role | Location | First seen |
 |---|---|---|---|
+| ASTM International | [Product Management Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_1&requisitionId=9202099531856_1&utm_source=Simplify&ref=Simplify) | Remote in USA | 2027-01-01 |
 | United Airlines | [Digital Technology Intern](https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Intern---Digital-Technology--Summer-2027-_WHQ00026602?utm_source=Simplify&ref=Simplify) | Houston, TX, Chicago, IL | 2026-12-31 |
 | Qualitest | [Software Development Intern](https://go.vansh.nyc/2dy?s=y) | Remote, United States | 2026-12-31 |
 | Marvell | [Digital IC Design Co-op](https://go.vansh.nyc/2dH?s=y) | Ottawa, Canada | 2026-12-31 |
@@ -91,7 +92,6 @@ Last checked 2027-01-01 07:11 UTC. **803** open postings match, **136** first se
 | Sargent & Lundy | [Software Engineer Intern](https://go.vansh.nyc/2aV?s=y) | Chicago, IL | 2026-12-26 |
 | Sargent & Lundy | [AI & Automation Intern](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/AI---Automation-Intern--Summer-2027-_JR-2026-25986?utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-12-26 |
 | Publishers Circulation Fulfillment | [Software Development Intern, IT](https://go.vansh.nyc/2aU?s=y) | Remote, United States | 2026-12-26 |
-| Publishers Circulation Fulfillment | [IT Intern - Software Development](https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-26 |
 | Price Industries | [Systems Assistant Intern](https://jobs.dayforcehcm.com/en-US/price/CANDIDATEPORTAL/jobs/5144?utm_source=Simplify&ref=Simplify) | Winnipeg, MB, Canada | 2026-12-26 |
 | Price Industries | [Embedded Systems Design Assistant Intern](https://jobs.dayforcehcm.com/en-US/price/CANDIDATEPORTAL/jobs/5168?utm_source=Simplify&ref=Simplify) | Winnipeg, MB, Canada | 2026-12-26 |
 | Price Industries | [Applications Assistant Intern](https://jobs.dayforcehcm.com/en-US/price/CANDIDATEPORTAL/jobs/5174?utm_source=Simplify&ref=Simplify) | Winnipeg, MB, Canada | 2026-12-26 |
@@ -496,7 +496,6 @@ Last checked 2027-01-01 07:11 UTC. **803** open postings match, **136** first se
 | Mistral AI | [Applied Scientist Intern](https://go.vansh.nyc/1ZT?s=y) | San Francisco, CA, Palo Alto, CA, New York, NY | 2026-12-19 |
 | Mirego | [Software Developer Intern](https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/apply?utm_source=Simplify&ref=Simplify) | Montreal, QC, Canada, Québec City, QC, Canada | 2026-12-19 |
 | Millennium | [Quantitative Developer Intern](https://go.vansh.nyc/7g?s=y) | New York, NY | 2026-12-19 |
-| Microsoft | [Software Engineer Intern - CoreAI](https://apply.careers.microsoft.com/careers/job/1970393557114913?utm_source=Simplify&ref=Simplify) | SF, Redmond, WA, NYC | 2026-12-19 |
 | Metropolitan Transportation Authority | [Open Data Engineer Intern](https://jobs.jobvite.com/metropolitantransportationauthority/job/otDdBfwE?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-19 |
 | Mesirow | [Software Developer Intern, IT](https://go.vansh.nyc/1Fw?s=y) | Chicago, IL | 2026-12-19 |
 | Mesirow | [Software Developer Intern - IT](https://recruiting2.ultipro.com/mes1003mfac/JobBoard/69451223-cdce-4faf-9407-23a2cd5ac83b/OpportunityDetail?opportunityId=fff73393-2657-4159-86d3-5a04f5767214&utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-12-19 |
@@ -666,6 +665,7 @@ Last checked 2027-01-01 07:11 UTC. **803** open postings match, **136** first se
 | Constellation Brands | [AI Innovation Intern](https://go.vansh.nyc/1iF?s=y) | Rochester, NY, Chicago, IL | 2026-12-19 |
 | Coinbase | [Security Engineer Intern](https://go.vansh.nyc/1Ju?s=y) | New York, NY | 2026-12-19 |
 | Coinbase | [Forward Deployed Engineer Intern, HR Technology](https://go.vansh.nyc/Gv?s=y) | New York, NY | 2026-12-19 |
+| City of Woodstock | [GIS Co-op](https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies?utm_source=Simplify&ref=Simplify) | Woodstock, ON, Canada | 2026-12-19 |
 | City of New York | [Business Analyst Intern, QA College Aide](https://go.vansh.nyc/1YJ?s=y) | New York, NY | 2026-12-19 |
 | Citi | [Markets Analyst Intern, Quantitative Analysis](https://go.vansh.nyc/1LL?s=y) | New York, NY | 2026-12-19 |
 | Citadel | [Software Engineer Intern](https://go.vansh.nyc/3a?s=y) | New York, NY, Greenwich, CT, Miami, FL, Houston, TX | 2026-12-19 |

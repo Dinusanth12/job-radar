@@ -504,6 +504,16 @@
   "title": "Software Engineer Intern",
   "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370&utm_source=Simplify&ref=Simplify"
  },
+ "list:SimplifyJobs/Summer2027-Internships:astm-international-product-management-intern-remote-in-usa": {
+  "company": "ASTM International",
+  "first_seen": "2027-01-01",
+  "id": "list:SimplifyJobs/Summer2027-Internships:astm-international-product-management-intern-remote-in-usa",
+  "location": "Remote in USA",
+  "open": true,
+  "posted": "",
+  "title": "Product Management Intern",
+  "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_1&requisitionId=9202099531856_1&utm_source=Simplify&ref=Simplify"
+ },
  "list:SimplifyJobs/Summer2027-Internships:atkinsr-alis-business-intelligence-intern-digital-montreal-qc-canada": {
   "closed": "2026-12-25",
   "company": "AtkinsR\u00e9alis",
@@ -1126,12 +1136,11 @@
   "url": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:city-of-woodstock-gis-co-op-woodstock-on-canada": {
-  "closed": "2027-01-01",
   "company": "City of Woodstock",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:city-of-woodstock-gis-co-op-woodstock-on-canada",
   "location": "Woodstock, ON, Canada",
-  "open": false,
+  "open": true,
   "posted": "",
   "title": "GIS Co-op",
   "url": "https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies?utm_source=Simplify&ref=Simplify"
@@ -2265,11 +2274,12 @@
   "url": "https://jobs.jobvite.com/metropolitantransportationauthority/job/oqTfBfwT?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:microsoft-software-engineer-intern-coreai-sf-redmond-wa-nyc": {
+  "closed": "2027-01-01",
   "company": "Microsoft",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:microsoft-software-engineer-intern-coreai-sf-redmond-wa-nyc",
   "location": "SF, Redmond, WA, NYC",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Software Engineer Intern - CoreAI",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913?utm_source=Simplify&ref=Simplify"
@@ -2800,11 +2810,12 @@
   "url": "https://publicisgroupe.jibeapply.com/jobs/182970?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:publishers-circulation-fulfillment-it-intern-software-development-remote-in-usa": {
+  "closed": "2027-01-01",
   "company": "Publishers Circulation Fulfillment",
   "first_seen": "2026-12-26",
   "id": "list:SimplifyJobs/Summer2027-Internships:publishers-circulation-fulfillment-it-intern-software-development-remote-in-usa",
   "location": "Remote in USA",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "IT Intern - Software Development",
   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470?utm_source=Simplify&ref=Simplify"

@@ -6028,11 +6028,12 @@
   "url": "https://go.vansh.nyc/T7?s=y"
  },
  "list:vanshb03/Summer2027-Internships:headstarter-software-engineering-intern-agents-fe-new-york-ny": {
+  "closed": "2027-01-02",
   "company": "Headstarter",
   "first_seen": "2026-12-19",
   "id": "list:vanshb03/Summer2027-Internships:headstarter-software-engineering-intern-agents-fe-new-york-ny",
   "location": "New York, NY",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Software Engineering Intern, Agents & FE",
   "url": "https://go.vansh.nyc/1qO?s=y"

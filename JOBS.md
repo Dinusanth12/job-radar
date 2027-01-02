@@ -1,6 +1,6 @@
 # Job radar
 
-Last checked 2027-01-02 06:42 UTC. **801** open postings match, **71** first seen in the last 7 days.
+Last checked 2027-01-02 18:32 UTC. **800** open postings match, **71** first seen in the last 7 days.
 
 ## New in the last 7 days
 
@@ -594,7 +594,6 @@ Last checked 2027-01-02 06:42 UTC. **801** open postings match, **71** first see
 | HighTower Advisors | [Advisor Products and Enablement Intern](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9294?utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-12-19 |
 | Helcim | [Software Intern](https://helcim.careers.hibob.com/jobs/dceff776-a311-4c0f-80e4-c93f6a5ab314?utm_source=Simplify&ref=Simplify) | Calgary, AB, Canada | 2026-12-19 |
 | Healthpeak Properties | [Forward Deployed Software Engineer Intern](https://go.vansh.nyc/aJ?s=y) | NYC | 2026-12-19 |
-| Headstarter | [Software Engineering Intern, Agents & FE](https://go.vansh.nyc/1qO?s=y) | New York, NY | 2026-12-19 |
 | Headlands Technologies | [Quantitative Researcher – New Grad](https://job-boards.greenhouse.io/headlandstechnologiesllc/jobs/4227566009) | Amsterdam; Chicago; London; New York | 2026-12-19 |
 | Headlands Technologies | [C++ Software Developer - New Grad](https://job-boards.greenhouse.io/headlandstechnologiesllc/jobs/4336806009) | Amsterdam; Chicago | 2026-12-19 |
 | HUB International | [AI Engineering Intern](https://go.vansh.nyc/1vr?s=y) | Chicago, IL | 2026-12-19 |

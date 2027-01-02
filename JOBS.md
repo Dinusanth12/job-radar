@@ -1,11 +1,12 @@
 # Job radar
 
-Last checked 2027-01-01 19:59 UTC. **803** open postings match, **136** first seen in the last 7 days.
+Last checked 2027-01-02 06:42 UTC. **801** open postings match, **71** first seen in the last 7 days.
 
 ## New in the last 7 days
 
 | Company | Role | Location | First seen |
 |---|---|---|---|
+| Qualcomm | [SoC Engineering Intern](https://go.vansh.nyc/1a0?s=y) | Markham, Canada | 2027-01-02 |
 | ASTM International | [Product Management Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_1&requisitionId=9202099531856_1&utm_source=Simplify&ref=Simplify) | Remote in USA | 2027-01-01 |
 | United Airlines | [Digital Technology Intern](https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Intern---Digital-Technology--Summer-2027-_WHQ00026602?utm_source=Simplify&ref=Simplify) | Houston, TX, Chicago, IL | 2026-12-31 |
 | Qualitest | [Software Development Intern](https://go.vansh.nyc/2dy?s=y) | Remote, United States | 2026-12-31 |
@@ -76,6 +77,11 @@ Last checked 2027-01-01 19:59 UTC. **803** open postings match, **136** first se
 | CLEAR | [Product Intern](https://job-boards.greenhouse.io/clear/jobs/8507034?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-27 |
 | CLEAR | [Engineering Intern](https://job-boards.greenhouse.io/clear/jobs/8501848?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-27 |
 | CLEAR | [Conversational AI & Member Experience Intern](https://job-boards.greenhouse.io/clear/jobs/8507036?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-27 |
+
+## Still open
+
+| Company | Role | Location | First seen |
+|---|---|---|---|
 | University of Phoenix | [Data Engineer Intern](https://go.vansh.nyc/23p?s=y) | Remote, United States | 2026-12-26 |
 | Township of Springwater | [Student – Information Technology/GIS Intern](https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3/OpportunityDetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad&utm_source=Simplify&ref=Simplify) | Minesing, ON, Canada | 2026-12-26 |
 | Take Two | [Data Intelligence Analyst Intern](https://job-boards.greenhouse.io/t2earlycareers/jobs/8494569?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-26 |
@@ -142,11 +148,6 @@ Last checked 2027-01-01 19:59 UTC. **803** open postings match, **136** first se
 | Autodesk | [Cloud Developer Intern, Time Tracking](https://go.vansh.nyc/29F?s=y) | Montreal, Canada | 2026-12-26 |
 | Autodesk | [Cloud Developer Intern - Time Tracking](https://autodesk.eightfold.ai/careers/job/1443154510155?utm_source=Simplify&ref=Simplify) | Montreal, QC, Canada | 2026-12-26 |
 | Aecon Group | [GIS Analyst Co-op](https://jobs.aecon.com/job/Toronto-GIS-Analyst-Co-op-ON/609253917/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-26 |
-
-## Still open
-
-| Company | Role | Location | First seen |
-|---|---|---|---|
 | West Monroe | [Cybersecurity & Cloud and Infrastructure Consulting Intern](https://go.vansh.nyc/28T?s=y) | New York, NY | 2026-12-25 |
 | West Monroe | [Cybersecurity & Cloud and Infrastructure Consulting Intern](https://go.vansh.nyc/28V?s=y) | Chicago, IL | 2026-12-25 |
 | TD Synnex | [AI Pioneer Intern](https://go.vansh.nyc/28E?s=y) | Mississauga, Canada | 2026-12-24 |
@@ -235,7 +236,6 @@ Last checked 2027-01-01 19:59 UTC. **803** open postings match, **136** first se
 | Veeda AI | [Software Engineering Intern](https://go.vansh.nyc/fr?s=y) | Toronto, Canada | 2026-12-19 |
 | Vantor | [AI Engineer Intern](https://go.vansh.nyc/13t?s=y) | Remote, United States | 2026-12-19 |
 | Upstart | [Applied Scientist Intern](https://go.vansh.nyc/1m4?s=y) | Remote, United States | 2026-12-19 |
-| University of Phoenix | [Data Engineer Intern](https://uop.avature.net/careers/JobDetail/26122?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-19 |
 | University of Phoenix | [Application Engineer Intern](https://go.vansh.nyc/20G?s=y) | Remote, United States | 2026-12-19 |
 | University Corporation for Atmospheric Research | [Student Intern](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-NSF-Unidata-Student-Intern_REQ-2026-252-1?utm_source=Simplify&ref=Simplify) | Remote in USA, Boulder, CO | 2026-12-19 |
 | United Wholesale Mortgage | [Technology Intern Program](https://go.vansh.nyc/1mx?s=y) | Remote, United States | 2026-12-19 |
@@ -376,7 +376,6 @@ Last checked 2027-01-01 19:59 UTC. **803** open postings match, **136** first se
 | Qualcomm | [Software Engineering Intern](https://go.vansh.nyc/Rs?s=y) | San Diego, CA, Austin, TX, Boxborough, MA, United States, Tempe, AZ, Irvine, CA, Louisville, KY, New York, NY | 2026-12-19 |
 | Qualcomm | [Soft IP Engineer Co-op](https://go.vansh.nyc/10m?s=y) | Ottawa, Canada | 2026-12-19 |
 | Qualcomm | [Soft IP ASIC Engineer Intern](https://go.vansh.nyc/DS?s=y) | Ottawa, Canada | 2026-12-19 |
-| Qualcomm | [SoC Engineering Intern](https://qualcomm.eightfold.ai/careers/job/446721914045?utm_source=Simplify&ref=Simplify) | Markham, ON, Canada | 2026-12-19 |
 | Qualcomm | [Silicon Engineering Intern](https://go.vansh.nyc/DT?s=y) | Toronto, Canada | 2026-12-19 |
 | Qualcomm | [Sensors Subsystem Engineering Intern, Multiple Teams](https://go.vansh.nyc/Iw?s=y) | Markham, Canada | 2026-12-19 |
 | Qualcomm | [QDSP Hardware Physical Design Intern](https://go.vansh.nyc/c9?s=y) | Markham, ON, Canada | 2026-12-19 |
@@ -404,7 +403,6 @@ Last checked 2027-01-01 19:59 UTC. **803** open postings match, **136** first se
 | Qualcomm | [Design Automation & Quality Assurance Engineering Intern](https://go.vansh.nyc/RC?s=y) | Ottawa, Canada | 2026-12-19 |
 | Qualcomm | [Deep Learning Research Intern, Interim Engineering Systems](https://go.vansh.nyc/Yh?s=y) | Markham, Canada | 2026-12-19 |
 | Qualcomm | [Deep Learning Research Intern, Embodied AI Systems](https://go.vansh.nyc/ZM?s=y) | Markham, Canada | 2026-12-19 |
-| Qualcomm | [Deep Learning Research Intern](https://qualcomm.eightfold.ai/careers/job/446721913898?utm_source=Simplify&ref=Simplify) | Markham, ON, Canada | 2026-12-19 |
 | Qualcomm | [Camera Systems Intern](https://go.vansh.nyc/11v?s=y) | Vancouver, Canada | 2026-12-19 |
 | Qualcomm | [Camera Design Engineering Intern](https://go.vansh.nyc/Yi?s=y) | Vancouver, Canada | 2026-12-19 |
 | Qualcomm | [Automotive Engineering Intern](https://go.vansh.nyc/aW?s=y) | Markham, ON, Canada | 2026-12-19 |

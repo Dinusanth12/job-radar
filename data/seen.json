@@ -2885,11 +2885,12 @@
   "url": "https://qualcomm.eightfold.ai/careers/job/446721858024?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:qualcomm-deep-learning-research-intern-markham-on-canada": {
+  "closed": "2027-01-02",
   "company": "Qualcomm",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:qualcomm-deep-learning-research-intern-markham-on-canada",
   "location": "Markham, ON, Canada",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Deep Learning Research Intern",
   "url": "https://qualcomm.eightfold.ai/careers/job/446721913898?utm_source=Simplify&ref=Simplify"
@@ -2945,11 +2946,12 @@
   "url": "https://qualcomm.eightfold.ai/careers/job/446722198182?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:qualcomm-soc-engineering-intern-markham-on-canada": {
+  "closed": "2027-01-02",
   "company": "Qualcomm",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:qualcomm-soc-engineering-intern-markham-on-canada",
   "location": "Markham, ON, Canada",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "SoC Engineering Intern",
   "url": "https://qualcomm.eightfold.ai/careers/job/446721914045?utm_source=Simplify&ref=Simplify"
@@ -4072,11 +4074,12 @@
   "url": "https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-NSF-Unidata-Student-Intern_REQ-2026-252-1?utm_source=Simplify&ref=Simplify"
  },
  "list:SimplifyJobs/Summer2027-Internships:university-of-phoenix-data-engineer-intern-remote-in-usa": {
+  "closed": "2027-01-02",
   "company": "University of Phoenix",
   "first_seen": "2026-12-19",
   "id": "list:SimplifyJobs/Summer2027-Internships:university-of-phoenix-data-engineer-intern-remote-in-usa",
   "location": "Remote in USA",
-  "open": true,
+  "open": false,
   "posted": "",
   "title": "Data Engineer Intern",
   "url": "https://uop.avature.net/careers/JobDetail/26122?utm_source=Simplify&ref=Simplify"
@@ -7767,6 +7770,16 @@
   "posted": "",
   "title": "Silicon Engineering Intern",
   "url": "https://go.vansh.nyc/DT?s=y"
+ },
+ "list:vanshb03/Summer2027-Internships:qualcomm-soc-engineering-intern-markham-canada": {
+  "company": "Qualcomm",
+  "first_seen": "2027-01-02",
+  "id": "list:vanshb03/Summer2027-Internships:qualcomm-soc-engineering-intern-markham-canada",
+  "location": "Markham, Canada",
+  "open": true,
+  "posted": "",
+  "title": "SoC Engineering Intern",
+  "url": "https://go.vansh.nyc/1a0?s=y"
  },
  "list:vanshb03/Summer2027-Internships:qualcomm-soft-ip-asic-engineer-intern-ottawa-canada": {
   "company": "Qualcomm",
